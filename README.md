@@ -1,6 +1,6 @@
 # Memoria de trabajo · panorama y acción
 
-[Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/)
+[Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/) · [Manual rápido de usuario](https://germaquintana.github.io/Metacanon_dashborad/manual.html)
 
 Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.2; corte de datos 01-12-2026, America/Santiago.
 

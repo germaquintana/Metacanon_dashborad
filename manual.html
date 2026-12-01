@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b43">
+<meta name="description" content="Manual rápido del dashboard de Memoria de trabajo: atención diaria, filtros, mapa, fichas y Trello.">
+<title>Memoria de trabajo · Manual rápido</title>
+<link rel="stylesheet" href="styles.css?v=1.0.2">
+<style>
+.manual{max-width:960px;margin:auto;min-height:0}.manual .panel{margin:20px 0}.manual li{line-height:1.65;margin:8px 0}.manual h2{margin-bottom:12px}.manual .route{display:block;padding:12px 16px;border-left:3px solid #148571;background:#eaf6f1;border-radius:6px;line-height:1.7}.manual table{width:100%;border-collapse:collapse;font-size:.94rem}.manual td,.manual th{text-align:left;vertical-align:top;padding:11px 8px;border-bottom:1px solid #dce5e7;line-height:1.5}.manual th:first-child{width:31%}.manual .quick-actions{display:flex;gap:10px;flex-wrap:wrap}.manual .small{margin-bottom:0}@media(max-width:600px){.topbar{padding-bottom:12px}.manual table{font-size:.875rem}.manual th:first-child{width:36%}.manual .panel{padding:16px}}@media print{.topbar,footer,.quick-actions{display:none}.manual{max-width:none;padding:0}.manual .panel{break-inside:avoid;border:0;padding:0;margin:16px 0}body{background:white;color:#172c36}h1{font-size:24px}.manual table{font-size:11px}.manual li,.manual p{font-size:11px;line-height:1.4}.notice{background:white;border:1px solid #ccc}}
+</style>
+</head>
+<body>
+<a class="skip" href="#manual">Ir al manual</a>
+<header class="topbar"><a class="brand" href="./#/general"><span class="brand-icon" aria-hidden="true">m</span><span>Memoria de trabajo<small>Manual rápido</small></span></a><a class="button" href="./#/general">Abrir dashboard</a></header>
+<main class="manual" id="manual">
+<p class="eyebrow">Guía de uso · lectura de 3 minutos</p>
+<h1>Del panorama a la próxima acción</h1>
+<p class="muted">Para la interfaz v1.0.2 · 1 de diciembre de 2026. El manual se abre en otra pestaña desde el pie del dashboard para conservar tu selección.</p>
+<section class="panel" aria-labelledby="jornada"><h2 id="jornada">1. Al comenzar la jornada</h2>
+<p>En <strong>General</strong>, revisa la fecha de corte. Elige <strong>Plazo oficial documentado</strong>, <strong>En curso o revisión</strong>, <strong>En espera</strong> o <strong>Preparación automatizable</strong>, según lo que necesites atender.</p>
+<p>Una cifra abre los registros que la explican. En los plazos, comprueba su fuente, vigencia y cumplimiento; una fecha pasada no demuestra por sí sola incumplimiento.</p>
+</section>
+<section class="panel" aria-labelledby="planificar"><h2 id="planificar">2. Al planificar y comparar</h2>
+<p>Selecciona una línea o un segmento de <strong>Volumen y avance por línea</strong>. Verás los registros correspondientes. Los filtros se combinan: <strong>En espera + Residuos + Condicionada</strong> conserva las tres condiciones.</p>
+<p>En la lista puedes buscar por código, título o acción y filtrar por estado y modalidad. Pulsa <strong>Aplicar</strong>. Retira una etiqueta con <strong>×</strong> o usa <strong>Limpiar filtros</strong> para ampliar la selección.</p>
+</section>
+<section class="panel" aria-labelledby="ejecutar"><h2 id="ejecutar">3. Al trabajar con una tarea</h2>
+<p>Abre el código o <strong>Ver ficha</strong>. Lee <strong>Qué hago ahora</strong>, las subtareas, el plazo y las dependencias documentadas. Usa <strong>Volver a mi selección</strong> para recuperar filtros y posición.</p>
+<p>Si hay tarjeta vinculada, consulta el lector integrado. Si pide sesión o no muestra el contenido, pulsa <strong>Abrir en Trello</strong>. La ficha del dashboard sigue disponible.</p>
+<p class="route"><strong>Ejemplo para practicar:</strong><br><a href="./#/general?status=waiting">En espera</a> → <a href="./#/linea/ga-residuos?status=waiting">Residuos</a> → GA-T-2026-0087 → Volver a mi selección.</p>
+<p class="small muted">El tablero es de consulta y orientación. Los cambios de estado y las actuaciones se gestionan en la fuente de la tarea.</p>
+</section>
+<section class="panel" aria-labelledby="mapa"><h2 id="mapa">Explorar el mapa</h2>
+<ul><li>Selecciona un ámbito y una línea; aparecerán sus actividades y tareas. Un nodo de tarea abre su ficha.</li><li>Usa <strong>+ / −</strong> o la rueda para acercar y alejar; arrastra para mover el mapa.</li><li><strong>Ver conjunto</strong> encuadra el nivel completo; <strong>Leer nodos</strong> recupera un tamaño de lectura. <strong>Subir nivel</strong> vuelve al ámbito o al panorama.</li><li>Las conexiones sólidas indican pertenencia. Las discontinuas representan dependencias documentadas.</li></ul>
+</section>
+<section class="panel" aria-labelledby="indicadores"><h2 id="indicadores">Cómo leer los indicadores</h2>
+<table><thead><tr><th scope="col">Etiqueta</th><th scope="col">Qué significa</th></tr></thead><tbody>
+<tr><th scope="row">Volumen registrado</th><td>Cantidad de registros, con su unidad por línea. No son horas de esfuerzo. Los punteros de coordinación se cuentan aparte.</td></tr>
+<tr><th scope="row">Trabajo abordado</th><td>Registros en curso, revisión o cierre. No equivale a trabajo terminado.</td></tr>
+<tr><th scope="row">Cierre registrado</th><td>Cierre con el alcance que acredita la fuente. Revisa el denominador y los casos sin base de avance.</td></tr>
+<tr><th scope="row">En espera</th><td>La tarea necesita un insumo, respuesta o decisión. Puede ser también humana o condicionada; no sumes esas categorías.</td></tr>
+<tr><th scope="row">Preparación automatizable</th><td>Próxima acción técnica candidata. Su ejecución requiere comprobar insumos y permisos.</td></tr>
+<tr><th scope="row">Condicionada / Humana</th><td>La acción depende de un requisito pendiente o corresponde a una persona, respectivamente.</td></tr>
+<tr><th scope="row">Por evaluar / Sin base</th><td>Falta determinar la modalidad o disponer de información para medir. Desconocido no significa cero.</td></tr>
+</tbody></table>
+</section>
+<div class="notice neutral"><p><strong>Antes de decidir:</strong> comprueba el corte, la unidad, el denominador y las etiquetas activas. Los datos son una proyección fechada. Puedes revisar su procedencia en <strong>Fuentes y criterios</strong>.</p></div>
+<div class="quick-actions section"><a class="button primary" href="./#/general">Abrir General</a><a class="button" href="./#/mapa">Explorar el mapa</a><a class="button" href="./#/fuentes">Fuentes y criterios</a></div>
+</main>
+<footer><span>Memoria de trabajo · Manual rápido · 01/12/2026</span><a href="./#/general">Dashboard</a></footer>
+</body>
+</html>
