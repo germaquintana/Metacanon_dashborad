@@ -21,7 +21,7 @@ Los seis ámbitos mantienen separación. DIMAO pertenece a laboral e institucion
 
 Los segmentos excluyentes son cierre, en curso/revisión y otros estados. Abordado comprende los dos primeros. Las cifras reflejan registros, no esfuerzo; no se estima tiempo. La falta de base de cierre se conserva como desconocida: 10/131 y 9 sin base. Los plazos oficiales de GA-T-0002, 0013, 0080 y 0089 fueron contrastados con su expediente (solo lectura); fechas históricas o internas no se elevan a obligación. Vigencia y cumplimiento siguen por verificar. Un plazo transcurrido no prueba incumplimiento.
 
-Los nodos de pertenencia son una clasificación editorial de la proyección canónica. Las dependencias discontinuas proceden exclusivamente de `depends` documentado (ICAL e I+D); no se crean dependencias entre ámbitos, equipos o tareas por proximidad visual. El mapa también ofrece los mismos registros en una lista legible.
+El lienzo ocupa el ancho disponible, con controles fuera de los nodos; en pantalla estrecha la jerarquía se ordena en una columna. Los nodos de pertenencia son una clasificación editorial de la proyección canónica. Las dependencias discontinuas proceden exclusivamente de `depends` documentado (ICAL e I+D); no se crean dependencias entre ámbitos, equipos o tareas por proximidad visual. El mapa también ofrece los mismos registros en una lista legible.
 
 ## Estado de navegación
 

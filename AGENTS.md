@@ -9,3 +9,11 @@ No trasladar datos C2/C3, fuentes internas, credenciales, nombres ni expedientes
 ## Alojamiento del tablero global · 01-12-2026
 
 El repositorio público existente y GitHub Pages son la fuente de la interfaz y su destino web. Mantener código, documentación y entregas en GitHub. Crear desplegables y navegación a partir de información publicable. El detalle operativo se consulta en los repositorios privados correspondientes. No crear sitios ni aplicaciones en Codex como parte de este tablero.
+
+## Proyección y navegación vigentes · 01-12-2026
+
+La interfaz v1.0.2 se alimenta de `snapshot.json`, una proyección mínima depurada de la cartera canónica. El titular autorizó expresamente esta difusión de códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas, más vínculos Trello acreditados. No extender ese permiso a nuevas clases de datos, originales, nombres individuales, contactos, domicilios ni participación política individual. Los estados se actualizan en el origen competente y se proyectan después de revisión.
+
+El panorama público abre sin archivos ni credenciales. El lector oficial solicita la tarjeta directamente a Trello con los permisos del visitante; una carga de marco no prueba lectura privada. No pedir tokens ni transferir credenciales del conector al navegador. La arquitectura sigue siendo estática, sin backend privado ni sincronización en tiempo real.
+
+Antes de publicar, ejecutar `node tests/check.mjs`, revisar la proyección y conservar las rutas heredadas. Mantener filtros por intersección, unidades y denominadores separados, fuentes y corte. Consultar README, arquitectura y RUN de rediseño para las decisiones y pruebas efectivas. Un puntero no se suma como tarea nueva; un plazo interno no se convierte en oficial; una falta de base no se convierte en cero.

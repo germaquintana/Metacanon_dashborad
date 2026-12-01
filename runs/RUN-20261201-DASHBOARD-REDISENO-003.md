@@ -30,4 +30,46 @@ La tarjeta GA-T-2026-0087 `T1VGPMbM` fue leída efectivamente mediante el conect
 
 ## Publicación y prueba web
 
-Pendiente registrar la evidencia posterior al despliegue. No se declara verificación web por el solo commit o por las pruebas locales.
+**Nivel: WEB_VERIFICADA.** [Dashboard](https://germaquintana.github.io/Metacanon_dashborad/) abierto en navegador, versión visible **1.0.2**, corte **01-12-2026**. Commit de interfaz final `91559521d99006efdfd0abe7b7b2b42ac366fadc`; [GitHub Pages completado con success](https://github.com/germaquintana/Metacanon_dashborad/actions/runs/46735256791). Los commits intermedios se conservan; las correcciones posteriores al primer despliegue respondieron a observaciones de legibilidad, conservación de filtros y caché.
+
+### Recorrido 1 · indicador a tarea y vuelta
+
+En la web publicada: `General → En espera (22) → Residuos (5/28) → GA-T-2026-0087 → Volver a mi selección`. Los cinco códigos explicativos fueron **0006, 0007, 0057, 0087 y 0103**, con prefijo GA-T-2026. La ficha mostró código, descripción depurada, próxima acción, naturaleza de plazo y vínculo Trello. Al volver mantuvo `status=waiting`, cinco registros y **scrollY 1053 antes/después**. PASS.
+
+La combinación adicional `En espera + Residuos + Condicionada` mostró **4** registros. La ficha y la vuelta conservaron ambos filtros y cuatro registros. PASS.
+
+### Recorrido 2 · mapa a tarjeta y vuelta a línea
+
+Se verificaron **6 nodos de ámbito, 13 líneas y 19 relaciones de pertenencia** en el nivel global. Con En espera activo: `Mapa → Residuos → GA-T-2026-0087 → Trello T1VGPMbM → mapa → lista de la línea`.
+
+El enlace a Trello abrió realmente `https://trello.com/c/T1VGPMbM`. El navegador de prueba mostró **“Sign up to see this board”** y el embed **“Sign in to Trello to view this card”**: **contenido privado NO leído en el navegador**. La descripción sí se leyó mediante el conector autorizado, distinguiendo esa identidad y permisos de los del visitante de Pages. No se inició otro flujo de autorización ni se pidieron tokens. La ficha pública permaneció legible y su alternativa de acceso disponible.
+
+La vuelta a mapa conservó el encuadre SVG **`-30 -25 1384.04375 892`** antes/después. La vuelta a línea mantuvo `scope=laboral&status=waiting`, cinco registros y el contexto. **Navegación: PASS. Lectura privada integrada: requiere sesión de Trello con acceso; no acreditada en este navegador.**
+
+### Pantalla estrecha
+
+Prueba reproducible con [viewport de 390 px](https://germaquintana.github.io/Metacanon_dashborad/tests/responsive.html), cargando la web publicada real en un iframe. Ancho útil medido **375 px**, descontando barra de desplazamiento. En portada, línea, ficha y mapa: **scrollWidth=clientWidth=375**, sin desbordamiento horizontal de página. El rastro conserva desplazamiento propio.
+
+Se probó selección, filtro de modalidad, apertura de ficha y regreso. La combinación de cuatro registros se conservó. La versión 1.0.2 mostró el mapa móvil en una columna, cinco tareas filtradas y primer nodo de tarea `translate(40,360)`. Se revisaron capturas de portada, ficha y mapa. PASS en este viewport de navegador; no se infiere una prueba física de dispositivo.
+
+### Paridad HTTP y readback
+
+Tras el despliegue final, **7/7 recursos HTTP 200**, con bytes iguales al checkout publicado. SHA Git de blob observado por HTTP:
+
+| Recurso | SHA |
+|---|---|
+| index.html | `b1c13309b6c83834571bd575dbf1078508fb9325` |
+| styles.css | `1d0bd1139d24fab333be2601068d4cbd765ed6d3` |
+| app.mjs | `c6876a5b94a03529f0e26280ba562ed0cbbd61c7` |
+| model.mjs | `5515664b711acbe9bc2210fd71b4cddecdc63404` |
+| graph.mjs | `85320648f9bf4fb1e169ac23dd6624bc585700a3` |
+| snapshot.json | `c5ebdfaa64de8566fb9079de7674989086af4c5a` |
+| tests/responsive.html | `0da73ff3dd391c6faa96d6f976b8984feadfe967` |
+
+La actualización de documentación posterior no cambia estos recursos de interfaz ni el corte.
+
+## Resultado y actualización
+
+El usuario puede pasar de una cifra a sus registros y próxima acción sin un paso obligatorio por Markdown. El mapa es un grafo navegable y las líneas tienen URL propia. El contenido completo de Trello conserva control de acceso externo. Las cifras son una proyección fechada, no eficacia horaria ni sincronización autónoma.
+
+Para actualizar: revisar fuente y versión, preparar solo la siguiente proyección autorizada, reconciliar identidades/unidades/plazos, ejecutar pruebas, publicar con CAS y comprobar web. No se han creado tareas, repositorios, sitios, automatizaciones ni datos operativos de origen.
