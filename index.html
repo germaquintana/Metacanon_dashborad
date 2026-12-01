@@ -179,8 +179,8 @@ function renderPortfolio() {
   const line=portfolio.find(l=>l.id===id);
   const lines=line?[line]:portfolio;
   const rows=lines.flatMap(l=>l.tasks);
-  const groups=['Preparación privada','Condicionada','Humana','Por evaluar','Sin próxima acción activa','En espera'];
-  const matches=(t,g)=>g==='En espera'?t.status.toLowerCase().includes('espera'):t.group===g;
+  const groups=['Con ejecución, revisión o cierre registrado','Preparación privada','Condicionada','Humana','Por evaluar','Sin próxima acción activa','En espera'];
+  const matches=(t,g)=>g==='Con ejecución, revisión o cierre registrado'?/^(En ejecución|En revisión|Cierre registrado|Cerrad[oa])/i.test(t.status):g==='En espera'?t.status.toLowerCase().includes('espera'):t.group===g;
   if(line || filter) route(view,'← Panorama general');
   if(line) {
     node(view,'p',line.area);
@@ -198,7 +198,7 @@ function renderPortfolio() {
     return;
   }
   node(view,'h3',line?'Distribución de la línea':'Registros por próxima acción');
-  node(view,'p',rows.length+' registros en '+lines.length+' línea(s). En espera es un estado y puede coincidir con una categoría de acción.');
+  node(view,'p',rows.length+' registros en '+lines.length+' línea(s). Los indicadores de ejecución y espera se cruzan con las categorías de próxima acción.');
   for(const g of groups) {
     const count=rows.filter(t=>matches(t,g)).length;
     const a=route(view,g+' · '+count,id||'',g);
@@ -210,7 +210,7 @@ function renderPortfolio() {
     if(!visible.length) continue;
     if(!line) {
       const p=node(view,'p');route(p,l.area+' › '+l.name+' · '+(filter?visible.length+' de ':'')+l.volume,l.id,filter||'');
-      node(p,'small',' · Cierres: '+l.progress);
+      node(p,'small',' · Cierres: '+l.progress+(l.share==='—'?'':' · Carga DIMAO: '+l.share));
     } else {
       for(const activity of new Set(visible.map(t=>t.activity))) {
         node(view,'h3',activity);
