@@ -33,12 +33,12 @@
 .area-lines li span{display:block;color:#a9b8ce}
 .area-lines .pill{margin-top:4px}
 .area-lines summary:focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
-</style></head><body><header><div class="tag">Metacanon · Vista pública</div><h1>Centro de control global</h1><p class="sub">Ámbitos independientes y un método común de planificación.</p></header>
+#portfolio-view progress{width:min(36vw,260px);margin-left:1em;vertical-align:middle;accent-color:#64c9ee}#portfolio-view a,#cartera a{color:#92d8ff}#portfolio-view a{line-height:1.8}#portfolio-view small{color:#b1bfd2}</style></head><body><header><div class="tag">Metacanon · Vista pública</div><h1>Centro de control global</h1><p class="sub">Ámbitos independientes y un método común de planificación.</p></header>
 <main><nav class="dashboard-nav" aria-label="Secciones del tablero">
   <a href="#estrategia">Mapa estratégico</a>
   <a href="#ambitos">Ámbitos de gestión</a>
   <a href="#aprendizaje">Metodología y guías</a>
-</nav>
+</nav><section id="cartera" class="section panel"><h2>Panorama de trabajo</h2><p>Para explorar el corte privado, descarga <a href="https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md">CARTERA.md desde GitHub</a> y selecciónalo aquí. Los datos se leen en esta pestaña y se descartan al cerrarla.</p><label>Cargar cartera <input type="file" id="portfolio-file" accept=".md,text/markdown,text/plain"></label><p id="portfolio-status" role="status"></p><div id="portfolio-view"></div></section>
 <nav class="tabs" aria-label="Filtrar ámbito"><button data-scope="todos" aria-pressed="true">Todos</button><button data-scope="laboral" aria-pressed="false">Laboral</button><button data-scope="personal" aria-pressed="false">Personal y comercial</button><button data-scope="politico" aria-pressed="false">Trabajo político</button><button data-scope="investigacion" aria-pressed="false">Investigación</button><button data-scope="formacion" aria-pressed="false">Formación</button><button data-scope="transversal" aria-pressed="false">Mejora del ecosistema</button></nav>
 <section id="ambitos" class="section"><h2>Ámbitos de gestión</h2><p class="muted"><strong id="areaCount">6</strong> ámbitos visibles. Abre un ámbito para consultar líneas y ejemplos de actividades. El seguimiento interno se consulta en GitHub con acceso autorizado.</p><div class="areas" style="margin-top:14px">
 <article class="area" data-area="laboral"><h3>Laboral e institucional</h3><p class="muted">Obligaciones documentadas, planificación, operación y decisiones de las unidades competentes.</p>
@@ -106,7 +106,7 @@
 </section>
 <section class="section panel"><h2>Estado de integración</h2><p class="muted">GitHub: enlace público de referencia. Trello, Drive, Gmail, Calendar y automatizaciones: sin conexión activa desde esta interfaz. No se afirma sincronización en tiempo real.</p><div class="links"><a href="https://github.com/germaquintana/Metacanon_dashborad" rel="noopener noreferrer">Código fuente de Metacanon</a><a href="https://github.com/germaquintana/congresobarrial" rel="noopener noreferrer">Proyecto Congreso Barrial (referencia pública)</a></div></section>
 <section id="aprendizaje" class="section panel" aria-labelledby="aprendizaje-titulo"><span class="pill">Guías abiertas para colegas</span><h2 id="aprendizaje-titulo" style="margin-top:14px">Aprendizajes y configuraciones reutilizables</h2><p class="muted">Un chat programado recupera una instrucción breve en GitHub, toma una unidad autorizada, trabaja y guarda un resultado verificable. Sin infraestructura adicional obligatoria para este patrón.</p><div class="areas"><article class="area"><h3>1. Instrucción</h3><p>Entrada central y una sola cola. Acción, insumos, producto, destino, seguridad y aceptación.</p></article><article class="area"><h3>2. Ejecución</h3><p>Conectores habituales; solo fuentes y permisos pertinentes. Reserva propia y prevención de duplicados.</p></article><article class="area"><h3>3. Resultado</h3><p>Producto, bitácora, controles de calidad, lectura posterior y próxima acción.</p></article><article class="area"><h3>4. Evidencia</h3><p>Configuración, lectura y activación solicitada no equivalen a producción horaria autónoma.</p></article></div><div class="links" style="margin-top:16px"><a href="https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/docs/04-gestion-proyectos.md#actualización-14--de-la-cartera-al-mapa-de-trabajo" rel="noopener noreferrer">Aplicar el mapa de trabajo y la priorización</a><a href="https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/ACTUALIZACION_2026-11-26_EJECUCION_LEAN.md" rel="noopener noreferrer">Abrir guía Lean y copiar la instrucción para tu ChatGPT</a><a href="https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/VERSION.json" rel="noopener noreferrer">Consultar versión pública de referencia</a></div><p class="muted">Adopción voluntaria: no instala tareas ni conecta cuentas. Vista educativa, sin métricas privadas ni sincronización en vivo. Vincula cada disparo observado con su producto para evaluar el funcionamiento periódico.</p></section>
-</main><footer>Metacanon · Vista pública v0.5 · 01/12/2026</footer>
+</main><footer>Metacanon · Vista pública v0.6 · 01/12/2026</footer>
 <script>const buttons=[...document.querySelectorAll('[data-scope]')],cards=[...document.querySelectorAll('[data-area]')];buttons.forEach(b=>b.addEventListener('click',()=>{const s=b.dataset.scope;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));let count=0;cards.forEach(c=>{const visible=s==='todos'||c.dataset.area===s;c.hidden=!visible;if(visible)count++});document.getElementById('areaCount').textContent=count}));
 const strategyFronts = [...document.querySelectorAll('.strategy-front')];
 const strategyOverview = document.getElementById('strategy-overview');
@@ -131,5 +131,102 @@ function openLinkedFront() {
 
 window.addEventListener('hashchange', openLinkedFront);
 openLinkedFront();
+function parsePortfolio(source) {
+  const lines = [];
+  let line, activity, parent;
+  for (const row of source.split(/\r?\n/)) {
+    const summary = row.match(/^\| (.+?) · \[(.+?)\]\(#(linea-[\w-]+)\) \| (.+?) \| (.+?) \| (.+?) \|$/);
+    if (summary) {
+      const [,area,name,id,volume,share,progress] = summary;
+      lines.push({area,name,id,volume,share,progress,tasks:[]});
+    }
+    const anchor = row.match(/^<a name="([^"]+)"/);
+    if (anchor) line = lines.find(item => item.id === anchor[1]);
+    const heading = row.match(/^<summary>(.+?) · \d+<\/summary>/);
+    if (heading) activity = heading[1];
+    if (!line) continue;
+    const task = row.match(/^\| (?:\[([^\]]+)\]\(([^)]+)\)|([^|]+?)) · (.+?) \| (.+?) \| (.+?) \|$/);
+    if (task) {
+      const [,code,url,plain,title,status,next] = task;
+      line.tasks.push({code:code||plain,url,title,status,next,activity,group:next.split(' · ')[0],subs:[]});
+    }
+    const subs = row.match(/^\*\*Subtareas de (.+?)\*\*/);
+    if (subs) parent = line.tasks.find(t => t.code === subs[1]);
+    if (!row.trim() || subs) continue;
+    if (row.startsWith('- **') && parent) parent.subs.push(row.slice(2).replaceAll('**',''));
+    else parent = null;
+  }
+  if (!lines.length || lines.some(l => l.tasks.length !== parseInt(l.volume))) throw Error('El archivo no coincide con la tabla de volúmenes.');
+  return lines;
+}
+let portfolio = [];
+const view = document.querySelector('#portfolio-view');
+function node(parent,tag,value) {
+  const el = document.createElement(tag);
+  if(value) el.textContent = value.replaceAll('&gt;','>').replaceAll('&lt;','<').replaceAll('&amp;','&');
+  parent.append(el);
+  return el;
+}
+function route(parent,label,line='',filter='',code='') {
+  const a=node(parent,'a',label);
+  a.href='#cartera/'+[line,filter,code].map(encodeURIComponent).join('/');
+  return a;
+}
+function renderPortfolio() {
+  view.replaceChildren();
+  if(!portfolio.length) return;
+  const [id,filter,code]=(location.hash.startsWith('#cartera/')?location.hash.slice(9):'').split('/').map(s=>{try{return decodeURIComponent(s)}catch{return ''}});
+  const line=portfolio.find(l=>l.id===id);
+  const lines=line?[line]:portfolio;
+  const rows=lines.flatMap(l=>l.tasks);
+  const groups=['Preparación privada','Condicionada','Humana','Por evaluar','Sin próxima acción activa','En espera'];
+  const matches=(t,g)=>g==='En espera'?t.status.toLowerCase().includes('espera'):t.group===g;
+  if(line || filter) route(view,'← Panorama general');
+  if(line) {
+    node(view,'p',line.area);
+    node(view,'h2',line.name);
+    node(view,'p',line.volume+' · Avance por cierre: '+line.progress);
+  }
+  const task=line?.tasks.find(t=>t.code===code);
+  if(task) {
+    route(view,'← Actividades de la línea',id,filter);
+    node(view,'h3',task.code+' · '+task.title);
+    node(view,'p',task.activity+' · '+task.status);
+    node(view,'p',task.next);
+    if(task.subs.length) {node(view,'h3','Subtareas');const ul=node(view,'ul');task.subs.forEach(s=>node(ul,'li',s));}
+    if(task.url && /^https:\/\//.test(task.url)) node(view,'a','Consultar registro de origen').href=task.url;
+    return;
+  }
+  node(view,'h3',line?'Distribución de la línea':'Registros por próxima acción');
+  node(view,'p',rows.length+' registros en '+lines.length+' línea(s). En espera es un estado y puede coincidir con una categoría de acción.');
+  for(const g of groups) {
+    const count=rows.filter(t=>matches(t,g)).length;
+    const a=route(view,g+' · '+count,id||'',g);
+    const bar=node(a,'progress');bar.max=rows.length||1;bar.value=count;bar.setAttribute('aria-label',g);node(view,'br');
+  }
+  if(filter) {node(view,'h3',filter);route(view,'Ver todas las categorías',id||'');}
+  for(const l of lines) {
+    const visible=l.tasks.filter(t=>!filter||matches(t,filter));
+    if(!visible.length) continue;
+    if(!line) {
+      const p=node(view,'p');route(p,l.area+' › '+l.name+' · '+(filter?visible.length+' de ':'')+l.volume,l.id,filter||'');
+      node(p,'small',' · Cierres: '+l.progress);
+    } else {
+      for(const activity of new Set(visible.map(t=>t.activity))) {
+        node(view,'h3',activity);
+        const ul=node(view,'ul');
+        for(const t of visible.filter(t=>t.activity===activity)) route(node(ul,'li'),t.code+' · '+t.title,id,filter||'',t.code);
+      }
+    }
+  }
+}
+document.querySelector('#portfolio-file').onchange=async e=>{
+  const file=e.target.files[0]; if(!file) return;
+  const status=document.querySelector('#portfolio-status');
+  try { portfolio=parsePortfolio(await file.text());status.textContent='Cartera cargada · '+file.name; }
+  catch(error){portfolio=[];status.textContent='No se pudo leer la cartera. '+error.message;}
+  renderPortfolio();
+};
+window.addEventListener('hashchange',()=>{renderPortfolio();if(location.hash.startsWith('#cartera/'))document.querySelector('#cartera').scrollIntoView();});
 </script>
 </body></html>
