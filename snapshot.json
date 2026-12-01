@@ -27,7 +27,7 @@
       "title": "Mejora del ecosistema"
     }
   ],
-  "release": "1.0.2",
+  "release": "1.0.3",
   "detailApproved": true,
   "publication": {
     "authorized": "2026-12-01",
@@ -35,8 +35,8 @@
   },
   "source": {
     "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md",
-    "sha": "d7f41e9594e2793811aa353e6c53e6b56f2f2388",
-    "markdownSha": "6153addc2f9922f0ac953e2a0b3d87af83aba764"
+    "sha": "90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc",
+    "markdownSha": "547b2541f54ea269c2c76b69ca08a664618023f5"
   },
   "lines": [
     {
@@ -66,21 +66,22 @@
         {
           "id": "GA-T-2026-0033",
           "status": "active",
-          "mode": "auto",
+          "mode": "human",
           "title": "P06 — 44 fichas técnicas PAJC 2027",
-          "next": "Auditar campos faltantes de las 44 fichas en la hoja vigente, con cortes por código, responsable, evidencia y presupuesto. Separar estado de ficha de ejecución; evitar recalcular el 16/19 ya conciliado como si fuera un hallazgo nuevo.",
+          "next": "44/44 fichas V0.2 elaboradas y consolidadas; 0/44 validadas. Ratificar responsables, umbral y alineamiento con SECPLA; completar costeo y validación por unidad ejecutora. Consultar la tarjeta Trello.",
           "activity": "Fichas, alineamiento e indicadores",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0033.md",
           "deadline": "11-12 meta interna descriptiva; fecha Trello 05-10 obsoleta",
           "deadlineKind": "historical",
           "subtasks": [
             {
-              "title": "Auditar campos faltantes por código P06",
+              "title": "Auditar y elaborar 44 fichas técnicas V0.2; consolidar matriz de control",
               "mode": "auto",
-              "status": "Pendiente"
+              "status": "Completada documentalmente",
+              "done": true
             },
             {
-              "title": "Ratificar umbral, fichas y responsables con las unidades competentes",
+              "title": "Ratificar umbral, responsables, costos y fichas con las unidades competentes",
               "mode": "human",
               "status": "Pendiente"
             }
