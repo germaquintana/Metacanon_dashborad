@@ -1,5 +1,5 @@
-import {statuses,modes,addressed,allItems,parseRoute,routeURL,selectItems,counts} from './model.mjs?v=1.0.1';
-import {mountGraph} from './graph.mjs?v=1.0.1';
+import {statuses,modes,addressed,allItems,parseRoute,routeURL,selectItems,counts} from './model.mjs?v=1.0.2';
+import {mountGraph} from './graph.mjs?v=1.0.2';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=(n,d)=>d?new Intl.NumberFormat('es-CL',{maximumFractionDigits:1}).format(100*n/d)+' %':'Sin base';

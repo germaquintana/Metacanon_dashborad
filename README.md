@@ -2,7 +2,7 @@
 
 [Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/)
 
-Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.1; corte de datos 01-12-2026, America/Santiago.
+Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.2; corte de datos 01-12-2026, America/Santiago.
 
 El recorrido es **General → selección combinada → línea → ficha → lector Trello**, con un mapa SVG alternativo de **ámbito → línea → actividad → tarea**. Cada línea y ficha tiene una URL; filtros, búsqueda y actividad viajan en el fragmento. El historial conserva desplazamiento y posición del mapa. Los enlaces históricos `#linea-1` a `#linea-13`, `#mapa`, `#cartera`, `#estrategia`, `#ambitos`, `#aprendizaje` y `#tarjeta/SHORTLINK` se resuelven a las vistas equivalentes.
 

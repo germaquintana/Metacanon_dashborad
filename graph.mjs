@@ -1,4 +1,4 @@
-import {routeURL, counts, matches, statuses} from './model.mjs?v=1.0.1';
+import {routeURL, counts, matches, statuses} from './model.mjs?v=1.0.2';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const wrap=(s,n=30)=>{const words=s.split(/\s+/),out=[''];for(const w of words){if((out.at(-1)+' '+w).length>n)out.push(w);else out[out.length-1]+=(out.at(-1)?' ':'')+w;}return out;};
 export function graphLayout(data,r,narrow=false) {
@@ -46,7 +46,7 @@ export function mountGraph(container,data,r,navigate,save) {
  const edgePath=e=>{const a=byId.get(e.from),b=byId.get(e.to);if(!a||!b)return '';const x1=a.x+a.w/2,y1=a.y+a.h,x2=b.x+b.w/2,y2=b.y;return `M${x1},${y1} C${x1},${y1+35} ${x2},${y2-35} ${x2},${y2}`;};
  svg.querySelector('.edges').innerHTML=layout.edges.map(e=>`<path class="edge ${e.dependency?'dependency':''}" data-dependency="${e.dependency}" d="${edgePath(e)}" ${e.dependency?'marker-end="url(#arrow)"':''} ${selected&&!connected.has(e.from)&&!connected.has(e.to)?'opacity=".3"':''}/>`).join('');
  svg.querySelector('.nodes').innerHTML=layout.nodes.map(n=>{
-   const lines=wrap(n.label,n.kind==='task'?45:32).slice(0,2),label=lines.join(' ')!==n.label?lines.slice(0,-1).concat([lines.at(-1)+'…']):lines;
+   const lines=wrap(n.label,n.kind==='task'?(hostWidth<600?30:45):(hostWidth<600?28:32)).slice(0,2),label=lines.join(' ')!==n.label?lines.slice(0,-1).concat([lines.at(-1)+'…']):lines;
    return `<a class="graph-node ${n.kind} ${n.id===selected?'selected':''}" href="${esc(n.href)}" aria-label="${esc(n.label)} · ${esc(n.meta)}" transform="translate(${n.x},${n.y})"><title>${esc(n.meta+' · '+n.label)}</title><rect width="${n.w}" height="${n.h}" rx="10"/><text x="17" y="27" class="meta">${esc(n.meta)}</text>${label.map((s,i)=>`<text x="17" y="${53+i*21}">${esc(s)}</text>`).join('')}</a>`;
  }).join('');
  const aspect=hostWidth/(svg.clientHeight||640);
