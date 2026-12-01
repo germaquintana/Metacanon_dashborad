@@ -2,7 +2,7 @@
 
 [Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/) · [Manual rápido de usuario](https://germaquintana.github.io/Metacanon_dashborad/manual.html)
 
-Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.2; corte de datos 01-12-2026, America/Santiago.
+Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.3; corte de datos 01-12-2026, America/Santiago.
 
 El recorrido es **General → selección combinada → línea → ficha → lector Trello**, con un mapa SVG alternativo de **ámbito → línea → actividad → tarea**. Cada línea y ficha tiene una URL; filtros, búsqueda y actividad viajan en el fragmento. El historial conserva desplazamiento y posición del mapa. Los enlaces históricos `#linea-1` a `#linea-13`, `#mapa`, `#cartera`, `#estrategia`, `#ambitos`, `#aprendizaje` y `#tarjeta/SHORTLINK` se resuelven a las vistas equivalentes.
 
@@ -10,7 +10,7 @@ El recorrido es **General → selección combinada → línea → ficha → lect
 
 El titular autorizó expresamente el 01-12-2026 una **proyección mínima depurada**: códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas, con vínculos Trello acreditados. No se incorporan nombres individuales, domicilios, contactos, comunicaciones, documentos ni datos individuales de participación política. Se conserva el histórico del repositorio. Las fuentes completas mantienen sus permisos.
 
-`snapshot.json` contiene la proyección aprobada, no el JSON privado original. Procedencia: `metacanon_germainquintana/main/MEMORIA_DE_TRABAJO/panorama/dist/cartera.json`, blob `d7f41e9594e2793811aa353e6c53e6b56f2f2388`; `CARTERA.md`, blob `6153addc2f9922f0ac953e2a0b3d87af83aba764`. Cada línea conserva además sus fuentes y versiones. No se afirma actualización automática ni sincronización en vivo.
+`snapshot.json` contiene la proyección aprobada, no el JSON privado original. Procedencia: `metacanon_germainquintana/main/MEMORIA_DE_TRABAJO/panorama/dist/cartera.json`, blob `90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc`; `CARTERA.md`, blob `547b2541f54ea269c2c76b69ca08a664618023f5`. Cada línea conserva además sus fuentes y versiones. No se afirma actualización automática ni sincronización en vivo.
 
 | Indicador | Corte verificado | Interpretación |
 |---|---:|---|
@@ -19,7 +19,7 @@ El titular autorizó expresamente el 01-12-2026 una **proyección mínima depura
 | Cierres registrados | 10/131 con base | 9 registros sin base de avance, no equivalen a cero |
 | En espera | 22/140 | Se superpone con modalidades humanas y condicionadas |
 | Coordinación aparte | 16 punteros | 8 abordados, 5 cierres, 1 espera; no se suman a los registros de origen |
-| DIMAO | 103 expedientes, 7 cierres | 93 evaluaciones: 12 técnicas, 38 condicionadas, 43 humanas |
+| DIMAO | 103 expedientes, 7 cierres | 93 evaluaciones: 11 técnicas, 38 condicionadas, 44 humanas |
 | Subtareas | 23 | Dentro de sus tareas, no volumen adicional |
 
 El lector oficial solicita el contenido directamente a Trello y depende de la sesión y permisos del visitante. No usa credenciales de ChatGPT, no almacena tokens y no afirma lectura privada por el solo evento de carga del marco. Incluye alternativa a Trello y conserva la ficha al faltar acceso. Las 91 vinculaciones inequívocas proceden del registro de normalización (blob `b70288d8222a87ecd71a8f14400ef76741d269a4`), del índice DIMAO y del expediente de origen revisado; no equivalen a 91 pruebas HTTP ni a 91 lecturas privadas. Las relaciones ambiguas no se resuelven por suposición.
