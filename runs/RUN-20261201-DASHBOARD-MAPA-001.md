@@ -1,0 +1,7 @@
+# RUN — mapa estratégico de trabajo, vista pública v0.3
+
+1 de diciembre de 2026, America/Santiago. Base `2bd17367fd575c9dfe8cbc8f3be3fab3438e0b6c`. Actualización manual solicitada en el tablero público de trabajo. Se incorporaron navegación de panorama y detalle, cuatro frentes y referencias al material educativo. Alcance público C0: metodología general y enlaces de navegación ya públicos o a la portada de trabajo previamente enlazada. El código añadido carece de integraciones, métricas, identificadores y contenido de expedientes.
+
+Control de calidad previo: cuatro paneles y sus enlaces directos, apertura, regreso al panorama, foco, conservación del filtro de ámbitos e IDs únicos. Prueba del JavaScript con un modelo local de DOM y revisión del contenido incorporado. Próxima acción: revisar la utilidad del mapa en una sesión de priorización.
+
+Lectura posterior: commit de interfaz `3bf05da2aa9428e6593dc827a71ac94f005330f9`, blob `d776bfd573f08e424d295baa170f2f54a86b1ad2` releído íntegramente en main. GitHub Pages completó [el despliegue](https://github.com/germaquintana/Metacanon_dashborad/actions/runs/46675641983) para `36a20e588dbce1527353f17491bde9cc0fb5efd2`. La [URL estable](https://germaquintana.github.io/Metacanon_dashborad/#estrategia) devolvió HTTP 200 con el mismo blob y versión v0.3. En navegador se comprobó la navegación al mapa, apertura de la planificación, contenido del detalle, regreso al panorama y restauración del foco. Esta escritura posterior agrega únicamente la evidencia de verificación.
