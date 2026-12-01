@@ -17,6 +17,8 @@ if(d.source.sha==='d7f41e9594e2793811aa353e6c53e6b56f2f2388'){
  assert.equal(selectItems(d,{status:'waiting',line:'ga-residuos',mode:'human'})[0].id,'GA-T-2026-0103');
  assert.equal(selectItems(d,{status:'waiting',metric:'addressed'}).length,0,'La espera no se convierte en abordado');
  assert.equal(selectItems(d,{line:'cola'}).length,16);
+ assert.equal(selectItems(d,{scope:'transversal'}).length,16,'El ámbito de coordinación conserva su universo de punteros');
+ assert.equal(selectItems(d,{scope:'transversal',status:'waiting'}).length,1);
  assert.equal(selectItems(d,{universe:'references',status:'waiting'}).length,1);
  assert.equal(all.find(t=>t.id==='GA-T-2026-0087').trello,'T1VGPMbM');
  assert.equal(all.find(t=>t.id==='GA-T-2026-0008').mode,'human','Energía conserva modalidad manual');

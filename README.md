@@ -2,7 +2,7 @@
 
 [Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/)
 
-Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.0; corte de datos 01-12-2026, America/Santiago.
+Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.1; corte de datos 01-12-2026, America/Santiago.
 
 El recorrido es **General → selección combinada → línea → ficha → lector Trello**, con un mapa SVG alternativo de **ámbito → línea → actividad → tarea**. Cada línea y ficha tiene una URL; filtros, búsqueda y actividad viajan en el fragmento. El historial conserva desplazamiento y posición del mapa. Los enlaces históricos `#linea-1` a `#linea-13`, `#mapa`, `#cartera`, `#estrategia`, `#ambitos`, `#aprendizaje` y `#tarjeta/SHORTLINK` se resuelven a las vistas equivalentes.
 
@@ -30,7 +30,7 @@ No hay instalación, compilación, dependencias de producción ni servidor propi
 
 1. Leer contratos, permisos, versiones y locks vigentes de los orígenes seleccionados, sin escribir sus estados. Reconciliar por código estable. El metacanon mantiene el enrutamiento; cada origen conserva autoridad.
 2. Preparar la siguiente proyección con el esquema de `snapshot.json`, conservando una sola modalidad principal y subtareas documentadas. Revisar título, acción, vínculos y clasificación de plazo; excluir datos restringidos. La autorización de esta proyección no autoriza nuevas clases de datos ni difusión de originales.
-3. Actualizar fecha, versión y SHA de cada fuente. Revisar vínculos ambiguos contra su expediente; no elegir tarjetas por similitud. Toda dependencia debe existir en el origen y su destino en la proyección. No inferir una obligación vigente de una fecha de control.
+3. Actualizar fecha, versión y SHA de cada fuente. Si cambia la interfaz, actualizar el parámetro de versión de CSS, script e imports para invalidar la caché del navegador. Revisar vínculos ambiguos contra su expediente; no elegir tarjetas por similitud. Toda dependencia debe existir en el origen y su destino en la proyección. No inferir una obligación vigente de una fecha de control.
 4. Ejecutar `node tests/check.mjs`, `node --check app.mjs`, `node --check graph.mjs`, `node --check model.mjs` y `git diff --check`. Actualizar las referencias y cifras explicativas si cambia su base. El test admite una proyección candidata con `node tests/check.mjs /ruta/proyeccion.json`.
 5. Confirmar el SHA vigente de `main`; crear un commit y actualizar con CAS/lease. En este repositorio no hay lock de exclusión propio; no se afirma reserva exclusiva. Si cambia la base, revisar el delta antes de reintentar.
 6. Esperar GitHub Pages; comprobar la versión servida y ejecutar los dos recorridos de aceptación en navegador. Registrar en `runs/` las pruebas reales, el despliegue y cualquier límite. Publicar datos requiere autorización; probar el código no la sustituye.
