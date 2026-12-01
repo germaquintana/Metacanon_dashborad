@@ -1,27 +1,51 @@
-# Metacanon — arquitectura v0.1 (13/11/2026)
+# Diseño de navegación · 01-12-2026
 
-## Propósito
-Dashboard público federado que reúne enlaces y metadatos expresamente publicables, sin convertirse en fuente de verdad de otros ámbitos.
+## Problema observado
 
-## Separación
-- Laboral: fuente de verdad independiente en `germaquintana/Gestionambientaltrabajo_recoleta`.
-- Personal: fuente privada por definir.
-- Participación política: fuente separada por definir, sin uso de recursos institucionales.
-- Transversal: clasificación y permisos por proyecto.
+La ruta real de la versión `37ac01b7631cd60f10944b272a45a9dfd45d860c` fue `En espera (23) → Residuos (5) → desplegable de 28 → CARTERA.md`. El filtro se perdía al seleccionar la línea. El documento era un paso obligatorio y, en el navegador de prueba sin sesión GitHub, terminaba en 404 privado. Al volver se perdía la selección de espera. El «mapa» consistía en desplegables sin nodos ni relaciones.
 
-## Política de datos
-**Nunca** incluir credenciales, tokens, expedientes, datos personales, correos, tareas privadas, filiaciones políticas individuales, registros internos o JSON privado en GitHub Pages. Un filtro de interfaz NO constituye control de acceso. Cualquier vista privada debe usar autenticación y backend autorizados, separados de los artefactos públicos.
+El antiguo lector de Trello estaba aislado dentro de un `srcdoc` con sandbox, que añadía otra frontera de origen. Esto puede interferir con la sesión; no se presenta como causa probada de todos los fallos de Trello.
 
-## Contrato de integración futuro
-Cada adaptador deberá exponer exclusivamente campos autorizados: `source_id`, `scope`, `title_public`, `status_public`, `last_verified_at`, `source_url_public`. Los conteos no disponibles se representan como null/— y nunca como cero. No hay adaptadores activos en v0.1.
+## Decisiones
 
-## Fases
-1. Inventariar fuentes y clasificación de acceso.
-2. Validar contratos y permisos.
-3. Implementar adaptadores de solo lectura y pruebas de filtración.
-4. Incorporar métricas verificadas y frescura de datos.
-5. Implementar vista privada autenticada fuera de Pages.
-6. Monitorear, auditar y documentar cambios.
+| Vista | Decisión que facilita | Navegación |
+|---|---|---|
+| General | Qué atender y en qué línea se concentra el volumen | Indicadores y segmentos llevan a registros con filtros combinados |
+| Resultados | Qué registros explican exactamente la selección | Código y descripción juntos, acción y modalidad visibles |
+| Línea | Qué propósito, actividades y volumen tiene ese trabajo | URL propia, filtros y actividades sin salir del tablero |
+| Mapa SVG | Cómo pertenece cada tarea al ámbito, línea y actividad | Nodos enlazables; acercamiento, desplazamiento, niveles y vuelta |
+| Ficha | Qué hacer ahora, qué falta y qué requiere una persona | Próxima acción, subtareas, plazo, alcance, dependencias y Trello |
+| Fuentes | Cómo interpretar el indicador y su cobertura | Versiones y reglas fuera del recorrido habitual |
 
-## Publicación
-Archivo estático `index.html` en raíz, compatible con GitHub Pages desde rama main y carpeta / (requiere habilitar Pages en Settings > Pages si no está habilitado). La existencia de este archivo no confirma el despliegue.
+Los seis ámbitos mantienen separación. DIMAO pertenece a laboral e institucional. Los 16 punteros de coordinación tienen universo separado, evitando contarlos como trabajo nuevo. La espera es un estado y no una sexta modalidad de próxima acción.
+
+Los segmentos excluyentes son cierre, en curso/revisión y otros estados. Abordado comprende los dos primeros. Las cifras reflejan registros, no esfuerzo; no se estima tiempo. La falta de base de cierre se conserva como desconocida: 10/131 y 9 sin base. Los plazos oficiales de GA-T-0002, 0013, 0080 y 0089 fueron contrastados con su expediente (solo lectura); fechas históricas o internas no se elevan a obligación. Vigencia y cumplimiento siguen por verificar. Un plazo transcurrido no prueba incumplimiento.
+
+Los nodos de pertenencia son una clasificación editorial de la proyección canónica. Las dependencias discontinuas proceden exclusivamente de `depends` documentado (ICAL e I+D); no se crean dependencias entre ámbitos, equipos o tareas por proximidad visual. El mapa también ofrece los mismos registros en una lista legible.
+
+## Estado de navegación
+
+Rutas mediante fragmento, compatibles con GitHub Pages sin reglas de servidor: `#/general`, `#/tareas`, `#/linea/ga-residuos`, `#/mapa/ga-residuos`, `#/tarea/GA-T-2026-0087?line=ga-residuos&status=waiting`.
+
+Los parámetros combinan ámbito, estado, modalidad, métrica, actividad y búsqueda por intersección. `history.state` conserva desplazamiento y foco; cada entrada tiene su vista de procedencia. El mapa conserva encuadre en memoria por URL durante la sesión. El botón de vuelta usa el historial; una ficha abierta directamente puede volver a su línea con los filtros de su URL. La navegación no depende de abrir Markdown ni de descargar/cargar archivos.
+
+## Investigación aplicada
+
+- [Shneiderman, The Eyes Have It, 1996, fuente del autor](https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf): panorama, zoom, filtro, detalle bajo demanda e historial. Se implementa una ruta común al gráfico, lista y mapa, en lugar de sistemas de navegación paralelos.
+- [Nielsen Norman Group, Breadcrumbs: 11 Design Guidelines](https://www.nngroup.com/articles/breadcrumbs/): jerarquía visible y orientación también al entrar por enlaces profundos. El rastro es desplazable en pantalla estrecha y no reduce el tamaño del texto.
+- [Atlassian, Embedding Cards](https://developer.atlassian.com/cloud/trello/guides/embedding/embedding-cards/): usar el componente oficial y `TrelloCards.create` al abrir una ficha. La tarjeta se solicita al proveedor, sin copiar su contenido al repositorio.
+- [Atlassian, Card Components](https://developer.atlassian.com/cloud/trello/guides/components/card-components/): el embed depende de la sesión del visitante en Trello. El componente nativo alternativo requeriría obtener los datos por API; no proporciona por sí mismo acceso privado.
+- [Atlassian, Authorization](https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/): el acceso API exige autorización propia y los tokens deben mantenerse secretos. La sesión del conector de ChatGPT no se transfiere a Pages. No se pide al usuario copiar tokens ni se incorporan credenciales.
+- [GitHub, What is GitHub Pages?](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages): alojamiento estático. No se presenta como backend privado ni como puente automático entre sesiones.
+
+Consulta realizada el 01-12-2026. El diseño se mostró en el chat antes de modificar código, mediante un mapa de pantallas y un boceto de portada con profundización.
+
+## Privacidad y publicación
+
+El titular autorizó expresamente en esta sesión la proyección mínima depurada descrita en README y `snapshot.json.publication`. Este permiso prevalece sobre la limitación anterior de agregados para esta entrega. No se publica el JSON privado original, el contenido de Trello, Google Docs/Drive/Gmail, nombres individuales, contactos, domicilios ni afiliaciones individuales. No se modifican permisos ni fuentes privadas.
+
+El lector se integra directamente desde Trello. Su evento `onLoad` solo acredita carga del marco, no autorización ni lectura de la descripción. Si falta sesión o acceso, se mantiene la ficha y el enlace al servicio. Los parámetros heredados de tarjeta solo admiten shortlinks alfanuméricos de ocho caracteres.
+
+## Superficie mínima de mantenimiento
+
+HTML/CSS y módulos JavaScript nativos; SVG sin librerías de grafos ni dependencias de producción. `snapshot.json` es la única proyección de datos desplegada. Los cambios de estado se resuelven en el origen. No se crean proyectos, sitios, automatizaciones ni repositorios adicionales. No hay subida de archivos, credenciales de visitante ni proxy privado.

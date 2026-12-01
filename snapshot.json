@@ -1,0 +1,2605 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-01",
+  "scopes": [
+    {
+      "id": "laboral",
+      "title": "Laboral e institucional"
+    },
+    {
+      "id": "personal",
+      "title": "Personal y comercial"
+    },
+    {
+      "id": "politico",
+      "title": "Trabajo político"
+    },
+    {
+      "id": "investigacion",
+      "title": "Investigación"
+    },
+    {
+      "id": "formacion",
+      "title": "Formación"
+    },
+    {
+      "id": "transversal",
+      "title": "Mejora del ecosistema"
+    }
+  ],
+  "release": "1.0.0",
+  "detailApproved": true,
+  "publication": {
+    "authorized": "2026-12-01",
+    "scope": "Proyección mínima depurada autorizada expresamente por el titular en esta sesión; fuentes completas bajo sus permisos."
+  },
+  "source": {
+    "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md",
+    "sha": "d7f41e9594e2793811aa353e6c53e6b56f2f2388",
+    "markdownSha": "6153addc2f9922f0ac953e2a0b3d87af83aba764"
+  },
+  "lines": [
+    {
+      "id": "ga-clima",
+      "scope": "laboral",
+      "unit": "expedientes",
+      "progress": true,
+      "reason": "Cierre registrado en el índice. El cierre documental o interno conserva el alcance que indica cada expediente.",
+      "title": "Planificación climática · PAJC 2027",
+      "shortTitle": "Planificación climática",
+      "purpose": "Reunir las actividades de planificación climática · pajc 2027 y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "GA-T-2026-0032",
+          "status": "active",
+          "mode": "condition",
+          "title": "P05 — línea base comunal y municipal 2027",
+          "next": "Series o antecedentes nuevos y localizados para línea base P05.",
+          "activity": "Fichas, alineamiento e indicadores",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0032.md",
+          "deadline": "02-11 meta interna Trello; 03-11 control",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "gfOhMr3R"
+        },
+        {
+          "id": "GA-T-2026-0033",
+          "status": "active",
+          "mode": "auto",
+          "title": "P06 — 44 fichas técnicas PAJC 2027",
+          "next": "Auditar campos faltantes de las 44 fichas en la hoja vigente, con cortes por código, responsable, evidencia y presupuesto. Separar estado de ficha de ejecución; evitar recalcular el 16/19 ya conciliado como si fuera un hallazgo nuevo.",
+          "activity": "Fichas, alineamiento e indicadores",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0033.md",
+          "deadline": "11-12 meta interna descriptiva; fecha Trello 05-10 obsoleta",
+          "deadlineKind": "historical",
+          "subtasks": [
+            {
+              "title": "Auditar campos faltantes por código P06",
+              "mode": "auto",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Ratificar umbral, fichas y responsables con las unidades competentes",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P1",
+          "trello": "yJskACzs"
+        },
+        {
+          "id": "GA-T-2026-0034",
+          "status": "active",
+          "mode": "auto",
+          "title": "P08 — precartera de 8 familias de necesidades PAJC 2027",
+          "next": "Cotejar familias y códigos de iniciativa explícitos en las matrices P08/P06; registrar coincidencias, ambigüedades y las 15 fichas aún sin equivalencia acreditada. Selección, monto y modalidad quedan para validación humana.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0034.md",
+          "deadline": "02-10 Trello histórico interno; control 03-11 09:00",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "EqnHGv5W"
+        },
+        {
+          "id": "GA-T-2026-0035",
+          "status": "active",
+          "mode": "human",
+          "title": "P10 — calendario operativo PAJC 2027",
+          "next": "Validar universo, ventanas, recursos y responsables del cronograma P10 ya elaborado.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0035.md",
+          "deadline": "13-11-2026 09:00 meta interna Trello",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "oVTLVo3u"
+        },
+        {
+          "id": "GA-T-2026-0036",
+          "status": "review",
+          "mode": "human",
+          "title": "P13 — selección técnica de pilotos PAJC 2027",
+          "next": "DIMAO/unidades técnicas validan criterios y seleccionan pilotos P13.",
+          "activity": "Pilotos y preinversión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0036.md",
+          "deadline": "Sin plazo oficial; control interno 03-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "Nc0QJpY0"
+        },
+        {
+          "id": "GA-T-2026-0037",
+          "status": "active",
+          "mode": "condition",
+          "title": "P15 — cartera de financiamiento PAJC 2027",
+          "next": "Convocatoria o base oficial nueva para actualizar la cartera P15; postulación y adhesión son humanas.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0037.md",
+          "deadline": "06-11 meta interna, sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "H7xiR8jT"
+        },
+        {
+          "id": "GA-T-2026-0038",
+          "status": "active",
+          "mode": "condition",
+          "title": "P16 — cuatro preexpedientes condicionados PAJC 2027",
+          "next": "Selección, versión de bases y costos verificables para adaptar un preexpediente P16 existente.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0038.md",
+          "deadline": "20-11 meta interna; hitos FPA separados",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "a3FSnl6i"
+        },
+        {
+          "id": "GA-T-2026-0039",
+          "status": "active",
+          "mode": "condition",
+          "title": "P18 — cinco preperfiles de inversión PAJC 2027",
+          "next": "Ubicación, titularidad o antecedente de costos/material que cambie un preperfil P18 existente.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0039.md",
+          "deadline": "27-11 meta interna, sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "L2FBJ9qZ"
+        },
+        {
+          "id": "GA-T-2026-0040",
+          "status": "active",
+          "mode": "condition",
+          "title": "P19 — proyectos hídricos PAJC 2027",
+          "next": "Datos de emplazamiento, consumos o costos que permitan comparar una alternativa P19. H-04 integra el mismo piloto PAJC-035.",
+          "activity": "Pilotos y preinversión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0040.md",
+          "deadline": "27-11 18:00 Chile meta interna Trello; control 03-11 09:00",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "S5fm5coY"
+        },
+        {
+          "id": "GA-T-2026-0041",
+          "status": "active",
+          "mode": "human",
+          "title": "P22 — Plan de comunicaciones PAJC 2027",
+          "next": "DIMAO/Comunicaciones validan mensajes, vocerías y difusión del P22 ya preparado.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0041.md",
+          "deadline": "2026-11-27 meta interna descriptiva, sin due",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "pTaoGSza"
+        },
+        {
+          "id": "GA-T-2026-0042",
+          "status": "active",
+          "mode": "auto",
+          "title": "P23 — Programación presupuestaria PAJC 2027",
+          "next": "Cruzar la plantilla de las ocho familias con referencias del presupuesto DIMAO disponible y producir un cuadro de brechas por fila para revisión interna. Montos, imputaciones y disponibilidad sin acreditación quedan por verificar.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0042.md",
+          "deadline": "2026-12-04 meta interna descriptiva, sin due",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "Ki1kD0uR"
+        },
+        {
+          "id": "GA-T-2026-0043",
+          "status": "active",
+          "mode": "condition",
+          "title": "P24 — Bases y TDR de compras críticas PAJC 2027",
+          "next": "Ficha, recinto o presupuesto validado para ajustar el modelo P24 ya elaborado.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0043.md",
+          "deadline": "2026-12-11 meta interna descriptiva, sin due",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "hCmuAk8a"
+        },
+        {
+          "id": "GA-T-2026-0044",
+          "status": "active",
+          "mode": "condition",
+          "title": "P26 — Evaluación de preparación PAJC 2027",
+          "next": "Un nuevo verificador que cambie al menos una de las puertas de preparación P26.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0044.md",
+          "deadline": "2026-12-18 meta interna descriptiva, sin due",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "W19RUZLx"
+        },
+        {
+          "id": "GA-T-2026-0045",
+          "status": "review",
+          "mode": "auto",
+          "title": "P09 — MRV v0.1 + 12 indicadores",
+          "next": "Preparar el mapeo de tres variables agregadas del PMV E-06 de energía/agua al esquema MRV de P09 §8, usando el manifiesto y la documentación, sin cargar el detalle restringido. Toda meta o indicador oficial requiere ratificación.",
+          "activity": "Fichas, alineamiento e indicadores",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0045.md",
+          "deadline": "02-10 meta histórica interna; control 04-11",
+          "deadlineKind": "historical",
+          "subtasks": [
+            {
+              "title": "Mapear tres variables agregadas E-06 a MRV",
+              "mode": "auto",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Ratificar definición, línea base y metas oficiales",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P2",
+          "trello": "XB6LYUoB"
+        },
+        {
+          "id": "GA-T-2026-0046",
+          "status": "active",
+          "mode": "human",
+          "title": "P14 — Expedientes técnicos de pilotos PAJC 2027",
+          "next": "Dirección/SECPLA/DOM validan la selección de piloto PAJC-035, emplazamiento y competencias.",
+          "activity": "Pilotos y preinversión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0046.md",
+          "deadline": "2026-11-06 (meta interna; no oficial)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "8vwNtpya"
+        },
+        {
+          "id": "GA-T-2026-0047",
+          "status": "active",
+          "mode": "condition",
+          "title": "P20 — cartera energética preliminar",
+          "next": "Serie de consumos autorizada, datos del recinto o contrato para precisar la cartera energética P20. Energía operativa conserva su conducción manual.",
+          "activity": "Pilotos y preinversión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0047.md",
+          "deadline": "2026-11-27 (meta interna; no oficial)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "A5bmovqL"
+        },
+        {
+          "id": "GA-T-2026-0048",
+          "status": "active",
+          "mode": "human",
+          "title": "P21 — Protocolos operativos y de seguridad PAJC 2027",
+          "next": "Las unidades competentes validan criterios de seguridad y medidas de campo del P21.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0048.md",
+          "deadline": "2026-11-27 (meta interna; no oficial)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "0H8RovWC"
+        },
+        {
+          "id": "GA-T-2026-0059",
+          "status": "review",
+          "mode": "human",
+          "title": "P01 — Decreto aprobación PAJC 2027",
+          "next": "DIMAO y Jurídico validan versión y trámite del decreto; la autoridad resuelve firma.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0059.md",
+          "deadline": "Agosto meta interna histórica, sin plazo oficial; control 04-11",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "w6AiZMJa"
+        },
+        {
+          "id": "GA-T-2026-0060",
+          "status": "review",
+          "mode": "human",
+          "title": "P02 — Gobernanza de implementación PAJC 2027",
+          "next": "Administración/DIMAO validan integración, roles y acto de constitución del P02.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0060.md",
+          "deadline": "Agosto meta interna histórica, sin plazo oficial; control 04-11",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "w7dKbU86"
+        },
+        {
+          "id": "GA-T-2026-0061",
+          "status": "active",
+          "mode": "auto",
+          "title": "P04 — Matriz de alineamiento institucional PAJC 2027",
+          "next": "Completar el siguiente lote de códigos P06 no cubiertos en V1.1 cruzando la matriz con el plan vigente. Entregar correspondencias respaldadas y brechas; la ratificación de vigencia y alineamiento es humana.",
+          "activity": "Fichas, alineamiento e indicadores",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0061.md",
+          "deadline": "11-09 meta interna histórica; sin due oficial",
+          "deadlineKind": "historical",
+          "subtasks": [
+            {
+              "title": "Verificar disponibilidad de insumos P06",
+              "mode": "condition",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Preparar lote acotado con referencia y brechas",
+              "mode": "auto",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Ratificar vigencia y alineamiento",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P1",
+          "trello": "5npcLJC3"
+        },
+        {
+          "id": "GA-T-2026-0062",
+          "status": "active",
+          "mode": "human",
+          "title": "P12 — Estrategia de participación comunitaria PAJC 2027",
+          "next": "Validar la matriz de colaboración y ratificar acuerdos con CAC; V1.2 lista para revisión.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0062.md",
+          "deadline": "16-10 meta interna histórica; sin due oficial",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "IiSuyc6m"
+        },
+        {
+          "id": "GA-T-2026-0063",
+          "status": "review",
+          "mode": "condition",
+          "title": "P17 — Convenios y alianzas institucionales PAJC 2027",
+          "next": "Antecedente nuevo de contraparte o elegibilidad para actualizar una de las ocho rutas de articulación P17.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0063.md",
+          "deadline": "20-11 meta interna descriptiva, sin due oficial; control 04-11 09:00",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "dlVUv953"
+        },
+        {
+          "id": "GA-T-2026-0064",
+          "status": "review",
+          "mode": "human",
+          "title": "P27 — Aprobar plan operativo y presupuesto PAJC 2027",
+          "next": "DIMAO/DAF/Administración aprueban versión, presupuesto y acto del P27.",
+          "activity": "Compras, financiamiento y presupuesto",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0064.md",
+          "deadline": "23-12 meta interna descriptiva, sin due oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "zfzWdq61"
+        },
+        {
+          "id": "GA-T-2026-0065",
+          "status": "active",
+          "mode": "auto",
+          "title": "P28 — Kit de lanzamiento institucional PAJC 2027",
+          "next": "Preparar un esquema privado del kit a partir de los borradores P22, P25 y P26, con trazabilidad de anexos, decisiones y campos pendientes. Enviar, convocar, designar vocerías y difundir corresponden a las unidades competentes.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0065.md",
+          "deadline": "14–30/12 ventana interna, sin due oficial; control 20-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "72KYEnp0"
+        },
+        {
+          "id": "GA-T-2026-0066",
+          "status": "active",
+          "mode": "human",
+          "title": "P25 — Jornada interna coordinación municipal PAJC 2027",
+          "next": "Revisar ya producidos por el ejecutor 03. Fecha, convocatoria, acuerdos y acta efectiva corresponden a las personas responsables.",
+          "activity": "Gobernanza, operación y revisión",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0066.md",
+          "deadline": "11-12 13:00 Chile meta interna Trello; control 16-11",
+          "deadlineKind": "internal",
+          "subtasks": [
+            {
+              "title": "Preparar agenda y acta P25",
+              "mode": "auto",
+              "status": "Borrador verificado"
+            },
+            {
+              "title": "Confirmar agenda, fecha y alcances",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P2",
+          "trello": "wxqchYxH"
+        }
+      ],
+      "set": "dimao",
+      "sources": [
+        {
+          "label": "Índice canónico DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+        },
+        {
+          "label": "Mapa privado DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
+          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+        }
+      ]
+    },
+    {
+      "id": "ga-residuos",
+      "scope": "laboral",
+      "unit": "expedientes",
+      "progress": true,
+      "reason": "Cierre registrado en el índice. El cierre documental o interno conserva el alcance que indica cada expediente.",
+      "title": "Residuos, reciclaje y economía circular",
+      "shortTitle": "Residuos y reciclaje",
+      "purpose": "Reunir las actividades de residuos, reciclaje y economía circular y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "GA-T-2026-0004",
+          "status": "planned",
+          "mode": "human",
+          "title": "Visita técnica a centro de acopio",
+          "next": "Confirmar la realización o reprogramación y su factibilidad en terreno.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0004.md",
+          "deadline": "03-11-2026 16:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "4VccpJxX"
+        },
+        {
+          "id": "GA-T-2026-0006",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "SINADER agosto — verificar declaración",
+          "next": "Folios o capturas otorgadas por usuario habilitado para cotejar agosto SINADER sin duplicar una declaración.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0006.md",
+          "deadline": "15-09-2026 (según expediente)",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "CnHTDvDk"
+        },
+        {
+          "id": "GA-T-2026-0007",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "SINADER septiembre — verificar declaración",
+          "next": "Folios o capturas otorgadas por usuario habilitado para cotejar septiembre SINADER sin duplicar una declaración.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0007.md",
+          "deadline": "15-10-2026 (según expediente)",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "1FAUco0T"
+        },
+        {
+          "id": "GA-T-2026-0010",
+          "status": "review",
+          "mode": "human",
+          "title": "Revisar y coordinar difusión del Programa La Ruta del Aceite",
+          "next": "Comunicaciones/Dirección resuelven autorización de difusión y coordinación del retiro.",
+          "activity": "Regulación, planificación y valorización",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0010.md",
+          "deadline": "06-11-2026 18:00 (operativa; compromiso contraparte)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "JGUh6MZ3"
+        },
+        {
+          "id": "GA-T-2026-0014",
+          "status": "review",
+          "mode": "human",
+          "title": "Contenedores de reciclaje en establecimiento educacional",
+          "next": "Las contrapartes competentes validan la propuesta y su instalación física.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0014.md",
+          "deadline": "28-10-2026 14:00 (evento, ejecución no acreditada)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "psa0NuFD"
+        },
+        {
+          "id": "GA-T-2026-0018",
+          "status": "review",
+          "mode": "human",
+          "title": "Verificación de un punto de reciclaje",
+          "next": "Confirmar instalación física y respaldos con las contrapartes competentes.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0018.md",
+          "deadline": "Sin plazo oficial; 02-11 control interno",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0020",
+          "status": "review",
+          "mode": "condition",
+          "title": "Preparación documental de gestión de residuos peligrosos y asbesto",
+          "next": "Comprobar insumos y hallazgos documentados antes de corregir antecedentes. Sitios, permisos e intervención requieren validación humana.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0020.md",
+          "deadline": "Sin plazo oficial; D-02 próxima unidad cuando elegible; control interno 12-11 propuesto",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0021",
+          "status": "review",
+          "mode": "condition",
+          "title": "Aclarar SINADER 2025 por ingresos ETQ KDM",
+          "next": "Excel ETQ y pesajes de respaldo para conciliar el reporte de 2025.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0021.md",
+          "deadline": "04-11 16:46 seguimiento operativo; sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "CUkfKFZc"
+        },
+        {
+          "id": "GA-T-2026-0025",
+          "status": "review",
+          "mode": "human",
+          "title": "Visita a punto verde de un establecimiento de salud",
+          "next": "Las contrapartes competentes validan terreno, logística y realización de la visita.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0025.md",
+          "deadline": "03-11-2026 16:30–17:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "Kq3WQR6m"
+        },
+        {
+          "id": "GA-T-2026-0029",
+          "status": "active",
+          "mode": "auto",
+          "title": "Guía municipal para recicladores de base — formalización y articulación",
+          "next": "Incorporar al borrador vigente una nota de revisión sobre la secuencia de certificación y registro, con la divergencia ya trazada en su matriz de concordancia. Vigencia, interpretación y difusión quedan sujetas a revisión competente.",
+          "activity": "Regulación, planificación y valorización",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0029.md",
+          "deadline": "Sin plazo oficial; 27-10 Trello histórico interno",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "oUFwxHYj"
+        },
+        {
+          "id": "GA-T-2026-0030",
+          "status": "review",
+          "mode": "auto",
+          "title": "SINADER mayo 2026 — verificar aceite usado y acuse",
+          "next": "Identificar un circuito de enero–abril aún sin detalle y conciliar solo ese período con un respaldo interno ya disponible. Reusar C03/C04 y registrar brecha si no hay original; mantener masas y litros separados. La presentación y el acuse siguen bajo responsabilidad humana.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0030.md",
+          "deadline": "Sin plazo oficial acreditado; 07-10 seguimiento interno",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "WOvuKhDc"
+        },
+        {
+          "id": "GA-T-2026-0031",
+          "status": "review",
+          "mode": "auto",
+          "title": "SINADER junio — verificar insumos y acuse",
+          "next": "Cubrir un circuito de julio aún sin detalle en el mismo libro C03/C04, con fuente y etapa verificadas. Compartir el control de duplicados con GA-T-0030 y ceder si ya se procesó el mismo período. La presentación y el acuse siguen bajo responsabilidad humana.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0031.md",
+          "deadline": "Sin plazo oficial acreditado; 02-11 control interno",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "bjU7M7qA"
+        },
+        {
+          "id": "GA-T-2026-0050",
+          "status": "review",
+          "mode": "human",
+          "title": "Confirmación de un taller comunitario de reciclaje",
+          "next": "Confirmar realización o reprogramación del taller con las contrapartes.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0050.md",
+          "deadline": "11-11-2026 15:30 evento propuesto; no plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "SGjep7Vu"
+        },
+        {
+          "id": "GA-T-2026-0052",
+          "status": "active",
+          "mode": "human",
+          "title": "Ordenanza de Orgánicos — borrador y delimitación frente a REP",
+          "next": "Decidir con Jurídico el instrumento para orgánicos y su alcance, con los cotejos existentes.",
+          "activity": "Regulación, planificación y valorización",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0052.md",
+          "deadline": "Sin fecha; control interno 04-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "8KZBpnqC"
+        },
+        {
+          "id": "GA-T-2026-0055",
+          "status": "active",
+          "mode": "condition",
+          "title": "Plan Basura Cero, ordenanza e indicadores",
+          "next": "Padrón de viviendas y cobertura de rutas autorizados para calcular el denominador L2a-I1. Las cuatro fichas y el panel KDM ya existen.",
+          "activity": "Regulación, planificación y valorización",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0055.md",
+          "deadline": "05-10 Trello histórico interno; sin plazo oficial; control 04-11",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "O4Qk04tE"
+        },
+        {
+          "id": "GA-T-2026-0057",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Coordinación de retiro y ruta de reciclaje en un centro de salud",
+          "next": "Esperar respuesta documental o comprobante de retiro para actualizar el seguimiento.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0057.md",
+          "deadline": "02-11-2026 17:00 control interno, sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "JYvjzLKV"
+        },
+        {
+          "id": "GA-T-2026-0068",
+          "status": "review",
+          "mode": "condition",
+          "title": "Stand de residuos y energía en actividad educativa",
+          "next": "Incorporar un registro verificable de realización de la actividad.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0068.md",
+          "deadline": "13-11-2026 15:00–18:00 evento; confirmación 05-11 ya enviada 30-10",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "ZeMVQKAA"
+        },
+        {
+          "id": "GA-T-2026-0070",
+          "status": "review",
+          "mode": "condition",
+          "title": "Análisis agregado de reclamos de residuos",
+          "next": "Recibir un derivado autorizado y minimizado, con finalidad y cobertura verificadas por su custodio.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0070.md",
+          "deadline": "14-09 Trello histórico interno; control 04-11, sin plazo oficial",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "S84H15LB"
+        },
+        {
+          "id": "GA-T-2026-0071",
+          "status": "review",
+          "mode": "human",
+          "title": "NFU dañados Cerro Blanco — solución segura y trazabilidad REP",
+          "next": "Personal competente inspecciona el remanente y valida el protocolo de retiro de NFU de Cerro Blanco.",
+          "activity": "Regulación, planificación y valorización",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0071.md",
+          "deadline": "Sin plazo oficial; due 15-09 Trello histórico; control 02-11 09:00",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "nxIKU4KC"
+        },
+        {
+          "id": "GA-T-2026-0072",
+          "status": "review",
+          "mode": "human",
+          "title": "Verificar retiro e instalación de campanas de reciclaje",
+          "next": "La contraparte competente verifica el retiro, la instalación y sus comprobantes.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0072.md",
+          "deadline": "05-10 compromiso operativo histórico; control interno 03-11 09:00, sin plazo oficial",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "sOEl5Gnh"
+        },
+        {
+          "id": "GA-T-2026-0073",
+          "status": "review",
+          "mode": "human",
+          "title": "Servicio de reciclaje en establecimiento educacional",
+          "next": "Validar instalación, señalética y retiro regular con las contrapartes competentes.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0073.md",
+          "deadline": "28-10 evento operativo; control 03-11 09:00, sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "i3aZuI7u"
+        },
+        {
+          "id": "GA-T-2026-0080",
+          "status": "review",
+          "mode": "condition",
+          "title": "Oficio MMA 05702 — encuesta REP declarada respondida 02-10; acuse y fecha real por verificar",
+          "next": "Acuse o respaldo auténtico de la encuesta REP para conciliar la fecha y estado de entrega.",
+          "activity": "Regulación, planificación y valorización",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0080.md",
+          "deadline": "Plazo oficial 30-09 sin hora; control 03-11 09:00 Chile",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "ZTLoExtw"
+        },
+        {
+          "id": "GA-T-2026-0081",
+          "status": "review",
+          "mode": "human",
+          "title": "Coordinación de reciclaje GIRO en establecimiento educacional",
+          "next": "DIMAO/GIRO y contraparte escolar validan visita, emplazamiento e instalación.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0081.md",
+          "deadline": "30-09 evento histórico; 03-11 09:00 control interno",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "I3Rxj2CH"
+        },
+        {
+          "id": "GA-T-2026-0087",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Nos Compostamos Bien II · seguimiento de cupos",
+          "next": "Esperar definición de la contraparte de educación sobre cupos, establecimientos o postulación. El acuse no acredita una decisión.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0087.md",
+          "deadline": "12-11-2026 09:00 Chile (control interno, no plazo oficial)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "T1VGPMbM"
+        },
+        {
+          "id": "GA-T-2026-0094",
+          "status": "active",
+          "mode": "condition",
+          "title": "SINADER octubre 2026 · informe y validación",
+          "next": "Recepción y control de integridad de fuentes de noviembre para D01/E02. Declaración y acuse son humanos.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0094.md",
+          "deadline": "Control interno, plazo legal por verificar",
+          "deadlineKind": "internal",
+          "subtasks": [
+            {
+              "title": "Preparar informe editorial de octubre",
+              "mode": "auto",
+              "status": "Producto técnico verificado"
+            },
+            {
+              "title": "Validar datos y acreditar declaración",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P1",
+          "trello": "FjzuIKxY"
+        },
+        {
+          "id": "GA-T-2026-0098",
+          "status": "closed",
+          "mode": "na",
+          "title": "SINADER enero–septiembre 2026 · informes ejecutivos",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0098.md",
+          "deadline": "Editado 16-11-2026; sin plazo legal de producción histórica",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1"
+        },
+        {
+          "id": "GA-T-2026-0099",
+          "status": "review",
+          "mode": "human",
+          "title": "RETC · habilitación y seguimiento municipal",
+          "next": "Alcaldía y personal habilitado resuelven perfiles, delegación, reportes y acuses RETC.",
+          "activity": "SINADER y RETC",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0099.md",
+          "deadline": "Correo SENT 19-11-2026; plazo de habilitación no acreditado",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "zjj4rINs"
+        },
+        {
+          "id": "GA-T-2026-0103",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Fortalecer el reciclaje en el Cementerio General y edificios municipales",
+          "next": "Gestión Ambiental debe priorizar expresamente antes de abrir el diagnóstico de reciclaje en edificios.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0103.md",
+          "deadline": "Registro 25-11-2026; inicio/término por definir; sin plazo oficial",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "2lMKL1k3"
+        }
+      ],
+      "set": "dimao",
+      "sources": [
+        {
+          "label": "Índice canónico DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+        },
+        {
+          "label": "Mapa privado DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
+          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+        },
+        {
+          "label": "Continuidad técnica de residuos",
+          "url": "https://github.com/germaquintana/Gestionresiduos_recoleta/blob/main/estado_proyecto.json",
+          "version": "28cce9fe3e17b1f46a677009a09387ee52f1982b"
+        }
+      ]
+    },
+    {
+      "id": "ga-energia-agua",
+      "scope": "laboral",
+      "unit": "expedientes",
+      "progress": true,
+      "reason": "Cierre registrado en el índice. El cierre documental o interno conserva el alcance que indica cada expediente.",
+      "title": "Energía, agua y movilidad",
+      "shortTitle": "Energía, agua y movilidad",
+      "purpose": "Reunir las actividades de energía, agua y movilidad y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "GA-T-2026-0003",
+          "status": "review",
+          "mode": "human",
+          "title": "Coordinar estudio FV DAEM con USACH e Innova",
+          "next": "DAEM y DIMAO acuerdan fecha y participantes del estudio FV.",
+          "activity": "Gestión energética",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0003.md",
+          "deadline": "30-10-2026 14:37 (operativa; cotejo 7 vs 6 completado)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0008",
+          "status": "active",
+          "mode": "human",
+          "title": "Gestión energética municipal y regularización del reporte 2025",
+          "next": "Revisar excepciones del Consistorial, con evidencia oficial y PMV E-06. Mantener el seguimiento humano del reporte 2025.",
+          "activity": "Gestión energética",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0008.md",
+          "deadline": "control interno por revisar (04-11 superado; no nuevo plazo oficial)",
+          "deadlineKind": "historical",
+          "subtasks": [
+            {
+              "title": "Base y sábana energía–agua E-06",
+              "mode": "auto",
+              "status": "Producto técnico verificado"
+            },
+            {
+              "title": "Contrastar excepciones Consistorial con originales y portal",
+              "mode": "human",
+              "status": "Pendiente de revisión"
+            },
+            {
+              "title": "Acreditar reporte, rectificación o acuse según corresponda",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P0",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0023",
+          "status": "review",
+          "mode": "condition",
+          "title": "Coordinar apoyo DIMAO a Corrida Familiar 8/11",
+          "next": "Acta o registro identificable de la Corrida Familiar. La ficha de constatación ya existe.",
+          "activity": "Movilidad y electromovilidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0023.md",
+          "deadline": "08-11 08:00–17:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "HHB1I80D"
+        },
+        {
+          "id": "GA-T-2026-0076",
+          "status": "active",
+          "mode": "condition",
+          "title": "Gestión hídrica · catastro, consumos, costos y suministro",
+          "next": "Nómina autorizada de cuentas o boletas para cruzar contrato/medidor y períodos. Visto bueno y pago son humanos.",
+          "activity": "Gestión hídrica y suministros",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0076.md",
+          "deadline": "16/17-11-2026 vencimientos comerciales de facturas, no plazo oficial de actuación",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "mUXCDWO6"
+        },
+        {
+          "id": "GA-T-2026-0077",
+          "status": "review",
+          "mode": "human",
+          "title": "Evaluación de escenarios de suministro de agua",
+          "next": "Dirección revisa el escenario y define factibilidad con las unidades responsables.",
+          "activity": "Gestión hídrica y suministros",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0077.md",
+          "deadline": "10-01-2027 vigencia comercial, no plazo legal; control 04-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "jDVBLans"
+        },
+        {
+          "id": "GA-T-2026-0078",
+          "status": "review",
+          "mode": "human",
+          "title": "Estadio Municipal — proyecto domiciliario de riego previo a medidor",
+          "next": "Unidad técnica y proyectista definen aprobación, presupuesto y trámite del riego del Estadio.",
+          "activity": "Gestión hídrica y suministros",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0078.md",
+          "deadline": "02-10 Trello histórico interno; control 04-11",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "G2sGCA7G"
+        },
+        {
+          "id": "GA-T-2026-0089",
+          "status": "review",
+          "mode": "human",
+          "title": "Responder catastro regional de electromovilidad",
+          "next": "La unidad competente verifica ingreso por Oficina de Partes, acuse y eventual regularización.",
+          "activity": "Movilidad y electromovilidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0089.md",
+          "deadline": "13-11-2026 (oficial; 18:00 control operativo)",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "jRYn66Lp"
+        },
+        {
+          "id": "GA-T-2026-0097",
+          "status": "planned",
+          "mode": "condition",
+          "title": "Estrategia Municipal de Movilidad Sostenible 2027–2035",
+          "next": "Capas SIG autorizadas y versionadas para continuar MS-U02. El GeoPackage base y el informe maestro ya existen.",
+          "activity": "Movilidad y electromovilidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0097.md",
+          "deadline": "Inicio 12-11-2026; sin plazo oficial; horizonte 2027–2035 propuesto",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P2"
+        }
+      ],
+      "set": "dimao",
+      "sources": [
+        {
+          "label": "Índice canónico DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+        },
+        {
+          "label": "Mapa privado DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
+          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+        }
+      ]
+    },
+    {
+      "id": "ga-territorio",
+      "scope": "laboral",
+      "unit": "expedientes",
+      "progress": true,
+      "reason": "Cierre registrado en el índice. El cierre documental o interno conserva el alcance que indica cada expediente.",
+      "title": "Territorio, educación y participación",
+      "shortTitle": "Territorio y participación",
+      "purpose": "Reunir las actividades de territorio, educación y participación y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "GA-T-2026-0016",
+          "status": "review",
+          "mode": "condition",
+          "title": "Feria Escolar Comunal 24/11 — reconfirmar stand DIMAO/GIRO",
+          "next": "Acta, fotos u otro verificador de la Feria Escolar del 24-11 para incorporar el resultado efectivo.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0016.md",
+          "deadline": "24-11-2026 09:00–13:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "TofRI3CH"
+        },
+        {
+          "id": "GA-T-2026-0049",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Coordinación comunitaria de iniciativa regional",
+          "next": "La contraparte municipal confirma el contacto y la coordinación requerida.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0049.md",
+          "deadline": "05-11-2026 17:08 seguimiento interno; sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "iNXxFc8b"
+        },
+        {
+          "id": "GA-T-2026-0051",
+          "status": "closed",
+          "mode": "na",
+          "title": "PLADECO general — participación de Gestión Ambiental cerrada",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Planificación territorial y proyectos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0051.md",
+          "deadline": "Cierre GA 02-11; sin certificar otras unidades",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "RdqRRLdj"
+        },
+        {
+          "id": "GA-T-2026-0053",
+          "status": "review",
+          "mode": "condition",
+          "title": "Encuesta Ambiental Recoleta 2026 con CAC — enlace/fecha por acreditar",
+          "next": "Acceso y evidencia del estado del formulario CAC para comparar preguntas, fechas y resultados.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0053.md",
+          "deadline": "28-09 Trello histórico interno; control 03-11",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "Q6ClLzzP"
+        },
+        {
+          "id": "GA-T-2026-0054",
+          "status": "active",
+          "mode": "condition",
+          "title": "Plan Comunal de Educación Ambiental — alcance y checklist escolar",
+          "next": "Recuperar fuentes del dossier/IP104 y distinguir alcance respecto de PAJC P11 antes de ajustar el borrador.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0054.md",
+          "deadline": "Sin fecha; control interno 04-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "pSMxLrEP"
+        },
+        {
+          "id": "GA-T-2026-0056",
+          "status": "active",
+          "mode": "unknown",
+          "title": "Newsletter transversal de Gestión Ambiental",
+          "next": "Próxima acción por precisar en la fuente competente.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0056.md",
+          "deadline": "Sin fecha; control interno 04-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "Zf6I4ylP"
+        },
+        {
+          "id": "GA-T-2026-0058",
+          "status": "closed",
+          "mode": "na",
+          "title": "Programa de formación internacional · gestión DIMAO finalizada",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Planificación territorial y proyectos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0058.md",
+          "deadline": "02-11-2026 12:00 AGCID (plazo externo histórico; sin seguimiento DIMAO)",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "tEgDxKmX"
+        },
+        {
+          "id": "GA-T-2026-0074",
+          "status": "review",
+          "mode": "auto",
+          "title": "Censo Arbóreo × OIRS · revisión y control de versión",
+          "next": "En solo lectura, contrastar la versión desplegada con el corte de 16-11 y la descarga del CSV agregado. Registrar HTTP, fecha visible y paridad con el agregado versionado. Si el acceso web falla, registrar el incidente; sin microdatos, cambios ni publicación.",
+          "activity": "Arbolado, humedales y clima urbano",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0074.md",
+          "deadline": "Sin plazo oficial global verificado",
+          "deadlineKind": "unverified",
+          "subtasks": [
+            {
+              "title": "Cotejar versión pública y CSV agregado",
+              "mode": "auto",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Resolver decisiones de acceso o publicación con autoridad",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P1",
+          "trello": "gtzhokc0"
+        },
+        {
+          "id": "GA-T-2026-0075",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Oficio GORE 4986 humedales — contraparte, iniciativas y respuesta por verificar",
+          "next": "Dirección define contraparte y verifica respuesta/recepción del oficio GORE de humedales.",
+          "activity": "Arbolado, humedales y clima urbano",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0075.md",
+          "deadline": "23-10-2026 plazo externo, hora no acreditada; control 02-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "oRwNqHqq"
+        },
+        {
+          "id": "GA-T-2026-0082",
+          "status": "review",
+          "mode": "human",
+          "title": "Ola de calor: reconciliación de expediente existente en Trello, propuesta Ciudad Limpia y medidas preventivas por verificar",
+          "next": "Las unidades competentes validan medidas de seguridad y operación con Ciudad Limpia.",
+          "activity": "Arbolado, humedales y clima urbano",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0082.md",
+          "deadline": "05-11 18:00 control interno; 09-11 inicio operativo previsto",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0083",
+          "status": "review",
+          "mode": "human",
+          "title": "Decidir participación en jornadas Líneas de Base Públicas MMA",
+          "next": "La jefatura confirma representación y registro de jornada, si procede.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0083.md",
+          "deadline": "Seguimiento operativo 10-11; eventos 11–12-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "BYfepa2P"
+        },
+        {
+          "id": "GA-T-2026-0084",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Reconciliar estudio de isla de calor urbana",
+          "next": "Recuperación del estudio histórico de isla de calor o señal nueva de su custodio.",
+          "activity": "Arbolado, humedales y clima urbano",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0084.md",
+          "deadline": "Seguimiento operativo 10-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "j7vXwAm4"
+        },
+        {
+          "id": "GA-T-2026-0090",
+          "status": "review",
+          "mode": "human",
+          "title": "Participar en Comité Intersectorial de Promoción de la Salud",
+          "next": "La representación municipal y sus actuaciones ante el comité corresponden a las personas designadas.",
+          "activity": "Educación, participación y articulación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0090.md",
+          "deadline": "12-11-2026 11:23 (seguimiento operativo)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "gYTqS5RD"
+        },
+        {
+          "id": "GA-T-2026-0091",
+          "status": "review",
+          "mode": "human",
+          "title": "PLADECO — cartera complementaria DIMAO para revisión Director",
+          "next": "Dirección decide cartera complementaria PLADECO y su remisión.",
+          "activity": "Planificación territorial y proyectos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0091.md",
+          "deadline": "09-11-2026 sin hora (administrativo explícito, no plazo legal)",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "a9z6OMYM"
+        },
+        {
+          "id": "GA-T-2026-0093",
+          "status": "review",
+          "mode": "human",
+          "title": "Memorial Sembrando Memoria — evaluar y producir placas",
+          "next": "La unidad competente valida diseño, factibilidad y decisión de ejecución de placas.",
+          "activity": "Planificación territorial y proyectos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0093.md",
+          "deadline": "18-11-2026 10:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "6XpIB8ZZ"
+        }
+      ],
+      "set": "dimao",
+      "sources": [
+        {
+          "label": "Índice canónico DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+        },
+        {
+          "label": "Mapa privado DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
+          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+        }
+      ]
+    },
+    {
+      "id": "ga-control",
+      "scope": "laboral",
+      "unit": "expedientes",
+      "progress": true,
+      "reason": "Cierre registrado en el índice. El cierre documental o interno conserva el alcance que indica cada expediente.",
+      "title": "Cumplimiento, atención y control",
+      "shortTitle": "Cumplimiento y control",
+      "purpose": "Reunir las actividades de cumplimiento, atención y control y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "GA-T-2026-0002",
+          "status": "review",
+          "mode": "human",
+          "title": "Completar DJA 2025 para seis establecimientos",
+          "next": "El usuario habilitado confirma aplicabilidad, registros y presentación de la DJA 2025.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0002.md",
+          "deadline": "31-10-2026 (oficial; 18:00 solo seguimiento operativo)",
+          "deadlineKind": "official",
+          "subtasks": [
+            {
+              "title": "Contrastar respaldos de los establecimientos",
+              "mode": "condition",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Validar y presentar la declaración con persona habilitada",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P0",
+          "trello": "moEmDhQf"
+        },
+        {
+          "id": "GA-T-2026-0009",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Transparencia — acceso a diez documentos",
+          "next": "Originales y autorización de Transparencia para conciliar cifras y accesibilidad de diez documentos.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0009.md",
+          "deadline": "27-10-2026 (operativa)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "8eD9XLLv"
+        },
+        {
+          "id": "GA-T-2026-0011",
+          "status": "closed",
+          "mode": "na",
+          "title": "Memo 299/2026 · gestión DIMAO finalizada",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0011.md",
+          "deadline": "29-10-2026 17:00 (plazo oficial histórico; sin seguimiento DIMAO)",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "ABCEW7FK"
+        },
+        {
+          "id": "GA-T-2026-0012",
+          "status": "review",
+          "mode": "human",
+          "title": "Evaluación de audiencia de gestión ambiental",
+          "next": "Dirección define las condiciones y representación según su competencia.",
+          "activity": "Atención, OIRS y lobby",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0012.md",
+          "deadline": "02-11-2026 12:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "TVRKsqUb"
+        },
+        {
+          "id": "GA-T-2026-0013",
+          "status": "review",
+          "mode": "condition",
+          "title": "CGR · remisión de antecedentes PACCC y comprobación de acuse",
+          "next": "Folio, acuse u observación nueva de Jurídico/Administración para conciliar el oficio sectorial ya derivado.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0013.md",
+          "deadline": "17-11-2026 (CGR oficial derivado; sin hora; solo etapa externa)",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "1BLo8hrR"
+        },
+        {
+          "id": "GA-T-2026-0015",
+          "status": "review",
+          "mode": "condition",
+          "title": "OIRS · subsanar respuesta rechazada",
+          "next": "Memo 105/26 auténtico, causal del rechazo y antecedentes autorizados del caso OIRS.",
+          "activity": "Atención, OIRS y lobby",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0015.md",
+          "deadline": "Original 04-05-2026; nuevo plazo no acreditado",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "uw8FPc32"
+        },
+        {
+          "id": "GA-T-2026-0017",
+          "status": "active",
+          "mode": "condition",
+          "title": "Derechos de Aseo 2021–2026: Morosidad, exenciones y propuesta 2027",
+          "next": "Evidencia autorizada del acto/carga y contabilidad para revisar excepciones M05. Detalle nominativo en su ámbito restringido.",
+          "activity": "Auditoría, PLADECO y protección de datos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0017.md",
+          "deadline": "Revisar informe/CSV M05 Drive con 2 casos S2 del listado cargado, 26 de propuesta julio y 3.443 cuotas S1 del",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0022",
+          "status": "review",
+          "mode": "human",
+          "title": "Preparación de audiencia de gestión ambiental",
+          "next": "La contraparte competente evalúa antecedentes y la eventual definición de un caso piloto.",
+          "activity": "Atención, OIRS y lobby",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0022.md",
+          "deadline": "06-11 11:00–12:00 (evento)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "atTIksyE"
+        },
+        {
+          "id": "GA-T-2026-0024",
+          "status": "review",
+          "mode": "human",
+          "title": "PLADECO Iniciativa 72 — confirmar entrega/carga",
+          "next": "SECPLA/Innova acreditan carga y aceptación de la iniciativa 72 en plataforma.",
+          "activity": "Auditoría, PLADECO y protección de datos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0024.md",
+          "deadline": "30-10 (plazo externo explícito; hora no informada)",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "Y8xthFo4"
+        },
+        {
+          "id": "GA-T-2026-0067",
+          "status": "planned",
+          "mode": "condition",
+          "title": "Diseño de automatización de gestión y respuesta OIRS DIMAO",
+          "next": "Derivado OIRS autorizado y actualizado por UV o calle/tema, con deduplicación en origen, sin microdatos.",
+          "activity": "Atención, OIRS y lobby",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0067.md",
+          "deadline": "Sin fecha oficial; control interno 06-11",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "TiPGh6QO"
+        },
+        {
+          "id": "GA-T-2026-0092",
+          "status": "closed",
+          "mode": "na",
+          "title": "Transparencia activa · gestión de antecedentes DIMAO",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0092.md",
+          "deadline": "11-11-2026 sin hora (plazo administrativo histórico)",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "pPAuWxFT"
+        },
+        {
+          "id": "GA-T-2026-0095",
+          "status": "active",
+          "mode": "condition",
+          "title": "SCCID · protección de datos y derivados internos",
+          "next": "Revalidar autorización y el entorno del repositorio especializado para el verificador sintético U3b-9. Una fuente real requiere permiso explícito y custodia restringida.",
+          "activity": "Auditoría, PLADECO y protección de datos",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0095.md",
+          "deadline": "11-11-2026 control interno sugerido; sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P0",
+          "trello": "gmNEYk0m"
+        },
+        {
+          "id": "GA-T-2026-0096",
+          "status": "closed",
+          "mode": "na",
+          "title": "Transparencia · cierre de seguimiento interno",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0096.md",
+          "deadline": "14-10-2026 oficial sin hora; cierre interno 11-11-2026",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "mKFMNFZs"
+        },
+        {
+          "id": "GA-T-2026-0102",
+          "status": "closed",
+          "mode": "na",
+          "title": "Transparencia · convenio y anexo GIRO",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0102.md",
+          "deadline": "22-12-2026 oficial al solicitante, sin hora; plazo interno 13 días hábiles",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1"
+        }
+      ],
+      "set": "dimao",
+      "sources": [
+        {
+          "label": "Índice canónico DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+        },
+        {
+          "label": "Mapa privado DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
+          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+        },
+        {
+          "label": "Estado técnico de Derechos de Aseo",
+          "url": "https://github.com/germaquintana/derechosdeaseo_auditoria/blob/main/estado_proyecto.json",
+          "version": "7f17de290695a4c6227ae9116220b853e8f64fb7"
+        }
+      ]
+    },
+    {
+      "id": "ga-gestion",
+      "scope": "laboral",
+      "unit": "expedientes",
+      "progress": true,
+      "reason": "Cierre registrado en el índice. El cierre documental o interno conserva el alcance que indica cada expediente.",
+      "title": "Gestión interna y operación",
+      "shortTitle": "Gestión interna",
+      "purpose": "Reunir las actividades de gestión interna y operación y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "GA-T-2026-0001",
+          "status": "active",
+          "mode": "condition",
+          "title": "Levantamiento inicial de cola operativa",
+          "next": "Nueva tarjeta o decisión humana sustantiva que justifique normalizar. Mantener selector y rotación.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0001.md",
+          "deadline": "—",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P0",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0005",
+          "status": "review",
+          "mode": "human",
+          "title": "Generar certificado y habilitar firma digital",
+          "next": "Completar y comprobar presencialmente el registro y la firma digital.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0005.md",
+          "deadline": "04-11-2026 10:04 (control interno; certificado validado, falta registro presencial)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "H9snRCyL"
+        },
+        {
+          "id": "GA-T-2026-0019",
+          "status": "review",
+          "mode": "human",
+          "title": "Memo 63 — revisión redes institucionales",
+          "next": "Comunicaciones o sus administradores resuelven uso, aprobación y responsabilidades de redes.",
+          "activity": "Coordinación interna",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0019.md",
+          "deadline": "Sin plazo expreso; 03-11 control interno",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "2XIgcvvx"
+        },
+        {
+          "id": "GA-T-2026-0026",
+          "status": "active",
+          "mode": "unknown",
+          "title": "Dosier integrado: migración y automatizaciones de ambos repositorios",
+          "next": "Contrastar próxima unidad del dosier con el estado de las integraciones.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0026.md",
+          "deadline": "Sin plazo oficial; cierre por hitos certificados",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0027",
+          "status": "active",
+          "mode": "condition",
+          "title": "Organigrama DIMAO S2-2026 — actualizar y validar",
+          "next": "Versión fuente del organigrama con acceso y vigencia comprobados. La búsqueda acotada de Drive quedó sin resultado.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0027.md",
+          "deadline": "29-10 fecha Trello operativa; sin plazo oficial",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "kxNeUkli"
+        },
+        {
+          "id": "GA-T-2026-0028",
+          "status": "review",
+          "mode": "auto",
+          "title": "Constancias de horas extra y flujo digital",
+          "next": "Probar el flujo con casos ficticios de constancia pagada, compensada y recepción posterior al corte interno. Reutilizar el control existente y dejar días 7/22 pendientes de confirmación primaria. Las nóminas, asistencia, firma, presentación y pago quedan fuera.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0028.md",
+          "deadline": "Corte interno recurrente día 3; 7/22 por validar en memo",
+          "deadlineKind": "internal",
+          "subtasks": [
+            {
+              "title": "Probar pagada, compensada y recepción posterior con casos ficticios",
+              "mode": "auto",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Confirmar corte y procedimiento desde fuente primaria",
+              "mode": "condition",
+              "status": "Pendiente"
+            },
+            {
+              "title": "Firmar y presentar la constancia real",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ],
+          "priority": "P1",
+          "trello": "jZQCzoHr"
+        },
+        {
+          "id": "GA-T-2026-0069",
+          "status": "review",
+          "mode": "condition",
+          "title": "Mapa Kumu municipal — diagnóstico de campos y estilos",
+          "next": "Exportación o acceso autorizado al esquema Kumu, minimizando datos de contactos.",
+          "activity": "Coordinación interna",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0069.md",
+          "deadline": "01-10 Trello histórico interno; control 05-11, sin plazo oficial",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trelloState": "ambiguous"
+        },
+        {
+          "id": "GA-T-2026-0079",
+          "status": "active",
+          "mode": "auto",
+          "title": "NIIF S1/S2 — hoja de ruta municipal voluntaria y aplicabilidad CMF por verificar",
+          "next": "Levantar desde expedientes vigentes las fuentes para energía, agua, residuos y flota, con período, cobertura y dato faltante. La aplicabilidad normativa queda para Jurídico.",
+          "activity": "Coordinación interna",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0079.md",
+          "deadline": "29-09 Trello histórico interno; control 05-11, sin plazo oficial municipal acreditado",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "p0tULcHx"
+        },
+        {
+          "id": "GA-T-2026-0085",
+          "status": "review",
+          "mode": "human",
+          "title": "Presupuesto DIMAO 2027",
+          "next": "Validar institucionalmente el presupuesto archivado. La extracción técnica de referencias se considera en P23.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0085.md",
+          "deadline": "Sin plazo oficial acreditado",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "CGB9bf2d"
+        },
+        {
+          "id": "GA-T-2026-0086",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Configuración de ChatGPT, metodología e integraciones",
+          "next": "Resolver la revisión periódica de configuración cuando corresponda. Los cambios de configuración se deciden por solicitud expresa.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0086.md",
+          "deadline": "07-12-2026 10:00 Chile (seguimiento interno, no plazo oficial)",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "heQGeYTb"
+        },
+        {
+          "id": "GA-T-2026-0088",
+          "status": "review",
+          "mode": "human",
+          "title": "Confirmar PAC 2027 y designación DIMAO",
+          "next": "DAF confirma la convocatoria y DIMAO designa titular o suplente del PAC 2027.",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0088.md",
+          "deadline": "12-11-2026 15:30 (POR CONFIRMAR; conflicto con invitación 18-11)",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "TpZDmW6g"
+        },
+        {
+          "id": "GA-T-2026-0100",
+          "status": "planned",
+          "mode": "condition",
+          "title": "Informe y Plan DIMAO · cinco líneas operativas",
+          "next": "Padrón o datos de ferias, mercados y redes disponibles bajo custodia autorizada para la línea base SA-U03.",
+          "activity": "Coordinación interna",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0100.md",
+          "deadline": "Inicio 19-11-2026; sin plazo oficial",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "UOkRa68y"
+        },
+        {
+          "id": "GA-T-2026-0101",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Práctica profesional · seguimiento y coordinación",
+          "next": "Respuesta con requisitos y fechas que permita preparar un cuadro de brechas de práctica UC.",
+          "activity": "Coordinación interna",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0101.md",
+          "deadline": "Sin plazo oficial; verano 2027 estimado, fechas por confirmar",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P2",
+          "trello": "FOwBTKgH"
+        }
+      ],
+      "set": "dimao",
+      "sources": [
+        {
+          "label": "Índice canónico DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+        },
+        {
+          "label": "Mapa privado DIMAO",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
+          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+        },
+        {
+          "label": "Observatorio de compras",
+          "url": "https://github.com/germaquintana/mercadopublico_busqueda/blob/main/estado_proyecto.json",
+          "version": "e281bdd7382e1c4858ea23d9e61dea930155f86f"
+        }
+      ]
+    },
+    {
+      "id": "congreso",
+      "scope": "laboral",
+      "unit": "encargos",
+      "progress": true,
+      "reason": "Cierre de encargos de la cola local. El avance interno de productos y la aprobación de difusión se acreditan en el proyecto.",
+      "title": "Congreso Barrial",
+      "shortTitle": "Congreso Barrial",
+      "purpose": "Reunir las actividades de congreso barrial y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "CB-INFO-15UV-2026",
+          "status": "active",
+          "mode": "human",
+          "title": "Reconstrucción Lean de las 15 infografías",
+          "next": "Comprobar la unidad visual vigente y continuar en la fuente del proyecto.",
+          "activity": "Producción y revisión territorial",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/infografias/automatizacion_lean/PLAN_CADENA_V1.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "CB-ANALISIS-UV21-2026",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Conciliación de temas y subtemas de una unidad vecinal",
+          "next": "Contrastar los cambios documentados con las fuentes del proyecto y resolver las alertas de revisión pendientes.",
+          "activity": "Producción y revisión territorial",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/estado_proyecto.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "CB-CALIDAD-DASHBOARDS-2026",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Calidad e integración de dashboards comunal, por UV y temático",
+          "next": "Cotejar la versión vigente y sus controles.",
+          "activity": "Visualizadores",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/estado_proyecto.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "CB-TRAZABILIDAD-FUENTES-2026",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Control de fuentes y migración documental elegible",
+          "next": "Verificar inventario, origen y permisos.",
+          "activity": "Fuentes e informes",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/estado_proyecto.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "CB-ENTREGA-INFORMES-2026",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Auditoría de informes UV/comunal y paquetes privados",
+          "next": "Revisar cobertura de informes y paquetes de evidencia.",
+          "activity": "Fuentes e informes",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/estado_proyecto.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cola local",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/00_SISTEMA/COLA_TRABAJO_COMPARTIDA_V1.json",
+          "version": "46e479c34fa3c0bfd0cb131c99dd6b4b0976e07a"
+        },
+        {
+          "label": "Estado del proyecto",
+          "url": "https://github.com/germaquintana/congresobarrial/blob/main/estado_proyecto.json",
+          "version": "4a57c02da656204b5e99b3dc5c235ef4ff08383c"
+        }
+      ]
+    },
+    {
+      "id": "ical",
+      "scope": "investigacion",
+      "unit": "tareas",
+      "progress": true,
+      "reason": "Cierres técnicos sobre la cartera de 11, incluidas propuestas inactivas. Ratificar coordinación, custodia independiente y primer encargo.",
+      "title": "Investigación aplicada",
+      "shortTitle": "Investigación aplicada",
+      "purpose": "Reunir las actividades de investigación aplicada y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "ICAL-T-001",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Validar propósito, alcance y coordinación del Centro",
+          "next": "Ratificar propósito, alcance y coordinación con la autoridad del proyecto.",
+          "activity": "Gobernanza y custodia",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "ICAL-T-002",
+          "status": "closed",
+          "mode": "na",
+          "title": "Crear repositorio privado y verificar acceso",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Infraestructura y control",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "ICAL-T-003",
+          "status": "closed",
+          "mode": "na",
+          "title": "Transferir y validar paquete de inicialización",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Infraestructura y control",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-002"
+          ]
+        },
+        {
+          "id": "ICAL-T-004",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Reconciliar fuentes y custodia documental",
+          "next": "Confirmar custodia independiente y autorización de uso de las fuentes.",
+          "activity": "Gobernanza y custodia",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-002"
+          ]
+        },
+        {
+          "id": "ICAL-T-005",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Ratificar cartera y cadencias",
+          "next": "Resolver las dependencias documentadas antes de iniciar esta tarea.",
+          "activity": "Cartera 2027",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-001",
+            "ICAL-T-003",
+            "ICAL-T-004"
+          ]
+        },
+        {
+          "id": "ICAL-T-006",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Diseñar protocolo de investigación aplicada",
+          "next": "Resolver las dependencias documentadas antes de iniciar esta tarea.",
+          "activity": "Investigación aplicada",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-005"
+          ]
+        },
+        {
+          "id": "ICAL-T-007",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Construir inventario verificable de oportunidades de financiamiento",
+          "next": "Resolver las dependencias documentadas antes de iniciar esta tarea.",
+          "activity": "Financiamiento",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-005"
+          ]
+        },
+        {
+          "id": "ICAL-T-008",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Preparar primera minuta de investigación para revisión privada",
+          "next": "Resolver las dependencias documentadas antes de iniciar esta tarea.",
+          "activity": "Investigación aplicada",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-006"
+          ]
+        },
+        {
+          "id": "ICAL-T-009",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Proponer programa de formación y vinculación",
+          "next": "Resolver las dependencias documentadas antes de iniciar esta tarea.",
+          "activity": "Formación y vinculación",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-005"
+          ]
+        },
+        {
+          "id": "ICAL-T-010",
+          "status": "closed",
+          "mode": "na",
+          "title": "Registrar nodo y comprobar control federado",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Infraestructura y control",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-003"
+          ]
+        },
+        {
+          "id": "ICAL-T-011",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Verificar ciclo de trabajo y resumen de control",
+          "next": "Resolver las dependencias documentadas antes de iniciar esta tarea.",
+          "activity": "Infraestructura y control",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "ICAL-T-005",
+            "ICAL-T-008",
+            "ICAL-T-010"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartera ICAL",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+          "version": "2ddbec88957386c367234a5a1afccf80347cca12"
+        },
+        {
+          "label": "Estado y puertas ICAL",
+          "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/estado_proyecto.json",
+          "version": "7a9e907dc41aa27e16f6a71cf03afad2fcc2c5d2"
+        }
+      ]
+    },
+    {
+      "id": "tecnica",
+      "scope": "investigacion",
+      "unit": "experimentos y controles",
+      "progress": true,
+      "reason": "Estado de los registros de la agenda. Un pendiente documentado puede requerir nueva verificación de su elegibilidad.",
+      "title": "Investigación tecnológica",
+      "shortTitle": "Investigación tecnológica",
+      "purpose": "Reunir las actividades de investigación tecnológica y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "RD-001",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Evals de enrutamiento $E",
+          "next": "informe de línea base reproducible",
+          "activity": "Ingeniería y evaluación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "RD-002",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Proveniencia y frescura del grafo",
+          "next": "validador y propuesta de esquema de bordes",
+          "activity": "Ingeniería y evaluación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "RD-001"
+          ]
+        },
+        {
+          "id": "RD-003",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Presupuesto de contexto por cascadas",
+          "next": "benchmark cualitativo/cuantitativo si hay instrumentación",
+          "activity": "Ingeniería y evaluación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "RD-001"
+          ]
+        },
+        {
+          "id": "RD-004",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Radar mensual y selección experimento",
+          "next": "radar versión 0.2 y ficha de experimento",
+          "activity": "Radar y revisión",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "RD-005",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Pruebas de seguridad de agente y conectores",
+          "next": "matriz de amenaza y pruebas negativas",
+          "activity": "Seguridad y gobernanza",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "RD-001"
+          ]
+        },
+        {
+          "id": "RD-006",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Comparar recuperación simple e híbrida",
+          "next": "comparativa de precisión, sobreconsulta y costo",
+          "activity": "Ingeniería y evaluación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "RD-001",
+            "RD-003"
+          ]
+        },
+        {
+          "id": "RD-007",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Auditar dependencias y workflows reales",
+          "next": "matriz de compatibilidad y riesgos sin activar workflows",
+          "activity": "Seguridad y gobernanza",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "RD-008",
+          "status": "planned",
+          "mode": "unknown",
+          "title": "Revisión estratégica trimestral",
+          "next": "radar trimestral y decisiones con responsables",
+          "activity": "Radar y revisión",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [],
+          "depends": [
+            "RD-001",
+            "RD-004"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Agenda I+D",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+          "version": "669c173e3f52c4b9fe6612eee98a8054b5c2336e"
+        }
+      ]
+    },
+    {
+      "id": "formacion",
+      "scope": "formacion",
+      "unit": "tareas",
+      "progress": true,
+      "reason": "Tres líneas FOR y la evaluación vinculada. El ejercicio técnico puede verificarse antes de que termine su tarea de formación.",
+      "title": "Formación informática",
+      "shortTitle": "Formación informática",
+      "purpose": "Reunir las actividades de formación informática y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "FOR-01",
+          "status": "active",
+          "mode": "human",
+          "title": "#21 Manual y ensayo",
+          "next": "En curso: versión de trabajo mejorada disponible; ensayo con participante pendiente",
+          "activity": "Manual y ejercicios",
+          "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/21",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "FOR-02",
+          "status": "active",
+          "mode": "human",
+          "title": "#22 Capa de información",
+          "next": "En curso: recorrido técnico ficticio verificado 20-11 (3 fuentes, catálogo, Sheets, informe, control humano y QA/RUN); aprobación humana y ensayo principiante pendientes",
+          "activity": "Manual y ejercicios",
+          "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/22",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": [
+            {
+              "title": "Probar recorrido con insumos ficticios",
+              "mode": "auto",
+              "status": "Prueba técnica verificada"
+            },
+            {
+              "title": "Revisar con una persona principiante",
+              "mode": "human",
+              "status": "Pendiente"
+            }
+          ]
+        },
+        {
+          "id": "FOR-03",
+          "status": "planned",
+          "mode": "human",
+          "title": "#23 Acompañamiento 7/14/30",
+          "next": "Planificado: crear pauta de prueba y coordinar con personas autorizadas",
+          "activity": "Acompañamiento y evaluación",
+          "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/23",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "ISSUE-15",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "#15 Evaluación del taller",
+          "next": "Pendiente de evidencia; conservar como proceso distinto",
+          "activity": "Acompañamiento y evaluación",
+          "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/15",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartera de formación",
+          "url": "https://github.com/germaquintana/Capacidadesinformaticas/blob/main/gestion/CARTERA_TAREAS_FORMACION.md",
+          "version": "71b7ee178a1b8ee03399b7b16aa36bb7c5f94790"
+        }
+      ]
+    },
+    {
+      "id": "celula",
+      "scope": "politico",
+      "unit": "registros del borrador",
+      "progress": false,
+      "reason": "Cartera propuesta con una fila recurrente. Falta validar el estado de ejecución para calcular un avance.",
+      "title": "Acuerdos y seguimiento político",
+      "shortTitle": "Seguimiento político",
+      "purpose": "Reunir las actividades de acuerdos y seguimiento político y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "TF-01",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Acordar plan de cierre y horizonte 2027",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Acuerdos y coordinación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-02",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Acordar objetivos, tareas y responsables",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Acuerdos y coordinación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-03",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Confirmar coordinación del frente",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Acuerdos y coordinación",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-04",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Revisar propuesta de actividad formativa",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Propuestas de actividad",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-05",
+          "status": "proposal",
+          "mode": "human",
+          "title": "Revisar propuesta de actividad territorial",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Propuestas de actividad",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-06",
+          "status": "waiting",
+          "mode": "human",
+          "title": "Evaluar línea de trabajo territorial",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Propuestas de actividad",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-07",
+          "status": "active",
+          "mode": "human",
+          "title": "Consolidar carpeta y antecedentes",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Archivo y seguimiento",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "TF-08",
+          "status": "recurring",
+          "mode": "human",
+          "title": "Revisar acuerdos y evidencias",
+          "next": "Revisar el acuerdo en el origen y determinar la siguiente actuación con las personas autorizadas.",
+          "activity": "Archivo y seguimiento",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartera canónica privada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
+          "version": "6153addc2f9922f0ac953e2a0b3d87af83aba764"
+        }
+      ]
+    },
+    {
+      "id": "tienda",
+      "scope": "personal",
+      "unit": "referencias",
+      "progress": false,
+      "reason": "Referencia de continuidad. El inventario y los conteos personales quedan por completar con una fuente elegida por el titular.",
+      "title": "Proyectos personales y comerciales",
+      "shortTitle": "Personal y comercial",
+      "purpose": "Reunir las actividades de proyectos personales y comerciales y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "ref-tienda",
+          "status": "unknown",
+          "mode": "unknown",
+          "title": "Tienda Shopify · catálogo y portada",
+          "next": "Trabajo observado en conversaciones recientes. Falta identificar la fuente de seguimiento y revalidar la situación de la portada.",
+          "activity": "Comercio y proyectos personales",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-tienda",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartera canónica privada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-tienda",
+          "version": "6153addc2f9922f0ac953e2a0b3d87af83aba764"
+        }
+      ]
+    },
+    {
+      "id": "cola",
+      "scope": "transversal",
+      "unit": "punteros",
+      "progress": true,
+      "reason": "Punteros de despacho. Se excluyen del total de trabajo porque pueden remitir a tareas ya contadas en otros ámbitos.",
+      "title": "Coordinación del trabajo autónomo",
+      "shortTitle": "Trabajo autónomo",
+      "purpose": "Reunir las actividades de coordinación del trabajo autónomo y orientar su próxima acción con evidencia de origen.",
+      "items": [
+        {
+          "id": "MT-W-2026-0003",
+          "status": "planned",
+          "mode": "auto",
+          "title": "DIMAO — trabajo/normalización: newsletter GA-T-0056",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0004",
+          "status": "planned",
+          "mode": "auto",
+          "title": "DIMAO — captura incremental de UN correo real",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0001",
+          "status": "closed",
+          "mode": "na",
+          "title": "Pruebas de enrutamiento y contexto mínimo",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Evidencia cerrada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0002",
+          "status": "planned",
+          "mode": "condition",
+          "title": "Convergencia de ejecutores — acreditar producto horario nuevo",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0005",
+          "status": "planned",
+          "mode": "human",
+          "title": "Congreso Barrial — G1/2: calcular dimensiones A0",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Intervención humana",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0006",
+          "status": "review",
+          "mode": "human",
+          "title": "Mercado Público — MP-INT-24, prueba negativa aislada manual pendiente",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Intervención humana",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0007",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Continuidad conciliación documental de residuos",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0008",
+          "status": "review",
+          "mode": "human",
+          "title": "Revisión editorial de auditoría Derechos de Aseo",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Intervención humana",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0009",
+          "status": "planned",
+          "mode": "condition",
+          "title": "Calidad B09 — revisión diaria por delta",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0010",
+          "status": "planned",
+          "mode": "condition",
+          "title": "Integración DIMAO V4 — verificación pendiente por evidencia horaria 04/05",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0011",
+          "status": "closed",
+          "mode": "na",
+          "title": "Adaptar contrato de conocimiento documental a continuidad federada",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Evidencia cerrada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0012",
+          "status": "closed",
+          "mode": "na",
+          "title": "Auditar arquitectura de dashboards: origen privado → datos curados → publicación web",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Evidencia cerrada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0013",
+          "status": "review",
+          "mode": "human",
+          "title": "Rediseño conversado de política de calidad B00",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Intervención humana",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0014",
+          "status": "closed",
+          "mode": "na",
+          "title": "Piloto técnico FOR-02 de validación ficticia",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Evidencia cerrada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0015",
+          "status": "closed",
+          "mode": "na",
+          "title": "Prueba horaria única de integridad del modelo FOR-02",
+          "next": "Sin próxima acción activa en el corte.",
+          "activity": "Evidencia cerrada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        },
+        {
+          "id": "MT-W-2026-0016",
+          "status": "planned",
+          "mode": "auto",
+          "title": "Conocimiento documental — CALIDAD 054 GA05, evidencia GIRO; después selector local",
+          "next": "Consultar el puntero y validar el origen competente.",
+          "activity": "Despacho y selección",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "deadline": "",
+          "deadlineKind": "unknown",
+          "subtasks": []
+        }
+      ],
+      "referenceSet": true,
+      "sources": [
+        {
+          "label": "Cola federada",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+          "version": "be36d4b81a81ca93a6aa3d5fe9bbd3cc45506400"
+        },
+        {
+          "label": "Entrada de ejecución",
+          "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/EJECUTAR.md",
+          "version": "a14e0200949c75c3ac9728a5c8b25e183d3b1443"
+        }
+      ]
+    }
+  ]
+}

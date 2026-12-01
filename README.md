@@ -1,20 +1,38 @@
-# Metacanon — Centro de Control Global
+# Memoria de trabajo · panorama y acción
 
-Vista pública v0.5, 01/12/2026. Describe seis ámbitos de Memoria de trabajo: laboral, personal y comercial, trabajo político, investigación, formación y mejora del ecosistema.
+[Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/)
 
-- [Abrir tablero en GitHub Pages](https://germaquintana.github.io/Metacanon_dashborad/)
-- [Arquitectura y política de datos](docs/ARQUITECTURA.md)
-- [Sistema laboral DIMAO](https://github.com/germaquintana/Gestionambientaltrabajo_recoleta)
+Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Versión 1.0.0; corte de datos 01-12-2026, America/Santiago.
 
-## Mapa estratégico
+El recorrido es **General → selección combinada → línea → ficha → lector Trello**, con un mapa SVG alternativo de **ámbito → línea → actividad → tarea**. Cada línea y ficha tiene una URL; filtros, búsqueda y actividad viajan en el fragmento. El historial conserva desplazamiento y posición del mapa. Los enlaces históricos `#linea-1` a `#linea-13`, `#mapa`, `#cartera`, `#estrategia`, `#ambitos`, `#aprendizaje` y `#tarjeta/SHORTLINK` se resuelven a las vistas equivalentes.
 
-[Abrir el panorama y explorar los frentes](https://germaquintana.github.io/Metacanon_dashborad/#estrategia). La vista presenta seis ámbitos, líneas y actividades ilustrativas. La cartera, el avance y las referencias de origen se consultan en GitHub privado con sus permisos.
+## Datos y acceso
 
-## Aprendizajes compartibles
-[Mapa de trabajo y priorización v1.4](https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/docs/04-gestion-proyectos.md#actualización-14--de-la-cartera-al-mapa-de-trabajo) · [Guía pública de ejecución Lean v1.3.0](https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/ACTUALIZACION_2026-11-26_EJECUCION_LEAN.md). La sección `#aprendizaje` del dashboard presenta una síntesis y enlaces; no importa datos privados ni aplica configuraciones a terceros.
+El titular autorizó expresamente el 01-12-2026 una **proyección mínima depurada**: códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas, con vínculos Trello acreditados. No se incorporan nombres individuales, domicilios, contactos, comunicaciones, documentos ni datos individuales de participación política. Se conserva el histórico del repositorio. Las fuentes completas mantienen sus permisos.
 
-## Estado
-La interfaz es estática, responsive y filtrable. No tiene integraciones activas, no procesa información privada ni afirma cifras operativas. GitHub Pages sirve esta interfaz desde `main`, carpeta raíz. El código y la documentación se mantienen en este repositorio.
+`snapshot.json` contiene la proyección aprobada, no el JSON privado original. Procedencia: `metacanon_germainquintana/main/MEMORIA_DE_TRABAJO/panorama/dist/cartera.json`, blob `d7f41e9594e2793811aa353e6c53e6b56f2f2388`; `CARTERA.md`, blob `6153addc2f9922f0ac953e2a0b3d87af83aba764`. Cada línea conserva además sus fuentes y versiones. No se afirma actualización automática ni sincronización en vivo.
 
-## Próximos pasos
-Inventario de fuentes; clasificación de datos; adaptadores de solo lectura; métricas verificadas; acceso privado autenticado en infraestructura separada.
+| Indicador | Corte verificado | Interpretación |
+|---|---:|---|
+| Inventario de origen | 140 registros | Unidades distintas por línea; no es una estimación de esfuerzo |
+| Abordados registrados | 95/140 | En curso, revisión o cierre; no ejecución física |
+| Cierres registrados | 10/131 con base | 9 registros sin base de avance, no equivalen a cero |
+| En espera | 22/140 | Se superpone con modalidades humanas y condicionadas |
+| Coordinación aparte | 16 punteros | 8 abordados, 5 cierres, 1 espera; no se suman a los registros de origen |
+| DIMAO | 103 expedientes, 7 cierres | 93 evaluaciones: 12 técnicas, 38 condicionadas, 43 humanas |
+| Subtareas | 23 | Dentro de sus tareas, no volumen adicional |
+
+El lector oficial solicita el contenido directamente a Trello y depende de la sesión y permisos del visitante. No usa credenciales de ChatGPT, no almacena tokens y no afirma lectura privada por el solo evento de carga del marco. Incluye alternativa a Trello y conserva la ficha al faltar acceso. Las 91 vinculaciones inequívocas proceden del registro de normalización (blob `b70288d8222a87ecd71a8f14400ef76741d269a4`), del índice DIMAO y del expediente de origen revisado; no equivalen a 91 pruebas HTTP ni a 91 lecturas privadas. Las relaciones ambiguas no se resuelven por suposición.
+
+## Reconstruir y actualizar
+
+No hay instalación, compilación, dependencias de producción ni servidor propio. Los archivos de interfaz son `index.html`, `styles.css`, `app.mjs`, `model.mjs` y `graph.mjs`.
+
+1. Leer contratos, permisos, versiones y locks vigentes de los orígenes seleccionados, sin escribir sus estados. Reconciliar por código estable. El metacanon mantiene el enrutamiento; cada origen conserva autoridad.
+2. Preparar la siguiente proyección con el esquema de `snapshot.json`, conservando una sola modalidad principal y subtareas documentadas. Revisar título, acción, vínculos y clasificación de plazo; excluir datos restringidos. La autorización de esta proyección no autoriza nuevas clases de datos ni difusión de originales.
+3. Actualizar fecha, versión y SHA de cada fuente. Revisar vínculos ambiguos contra su expediente; no elegir tarjetas por similitud. Toda dependencia debe existir en el origen y su destino en la proyección. No inferir una obligación vigente de una fecha de control.
+4. Ejecutar `node tests/check.mjs`, `node --check app.mjs`, `node --check graph.mjs`, `node --check model.mjs` y `git diff --check`. Actualizar las referencias y cifras explicativas si cambia su base. El test admite una proyección candidata con `node tests/check.mjs /ruta/proyeccion.json`.
+5. Confirmar el SHA vigente de `main`; crear un commit y actualizar con CAS/lease. En este repositorio no hay lock de exclusión propio; no se afirma reserva exclusiva. Si cambia la base, revisar el delta antes de reintentar.
+6. Esperar GitHub Pages; comprobar la versión servida y ejecutar los dos recorridos de aceptación en navegador. Registrar en `runs/` las pruebas reales, el despliegue y cualquier límite. Publicar datos requiere autorización; probar el código no la sustituye.
+
+[Decisiones de diseño e investigación](docs/ARQUITECTURA.md) · [Pruebas y entrega](runs/RUN-20261201-DASHBOARD-REDISENO-003.md)
