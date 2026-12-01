@@ -37,7 +37,7 @@ export function matches(t,r) {
 }
 export function selectItems(data,r) {
   const line=data.lines.find(l=>l.id===r.line);
-  return allItems(data).filter(t=>(line?true:r.universe==='references'?t.reference:!t.reference)&&matches(t,r));
+  return allItems(data).filter(t=>(line?true:(r.universe==='references'||r.scope==='transversal')?t.reference:!t.reference)&&matches(t,r));
 }
 export function counts(items) {
   return {total:items.length,addressed:items.filter(addressed).length,closed:items.filter(t=>t.status==='closed').length,waiting:items.filter(t=>t.status==='waiting').length,active:items.filter(t=>['active','review'].includes(t.status)).length,modes:Object.fromEntries(Object.keys(modes).map(k=>[k,items.filter(t=>t.mode===k).length]))};
