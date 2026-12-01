@@ -26,6 +26,13 @@
 .dashboard-nav a{color:#b9daff;text-underline-offset:3px}
 .strategy :focus-visible,.dashboard-nav a:focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
 @media(max-width:700px){.strategy-grid{grid-template-columns:1fr}.strategy-heading{flex-wrap:wrap}}
+.area-lines{border-top:1px solid #2c3c52;margin-top:14px;padding-top:10px}
+.area-lines summary{cursor:pointer;color:#b9daff;font-weight:650}
+.area-lines ul{padding-left:20px;margin-bottom:0}
+.area-lines li{padding:5px 0;line-height:1.45}
+.area-lines li span{display:block;color:#a9b8ce}
+.area-lines .pill{margin-top:4px}
+.area-lines summary:focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
 </style></head><body><header><div class="tag">Metacanon · Vista pública</div><h1>Centro de control global</h1><p class="sub">Ámbitos independientes y un método común de planificación.</p></header>
 <main><nav class="dashboard-nav" aria-label="Secciones del tablero">
   <a href="#estrategia">Mapa estratégico</a>
@@ -33,13 +40,25 @@
   <a href="#aprendizaje">Metodología y guías</a>
 </nav>
 <nav class="tabs" aria-label="Filtrar ámbito"><button data-scope="todos" aria-pressed="true">Todos</button><button data-scope="laboral" aria-pressed="false">Laboral</button><button data-scope="personal" aria-pressed="false">Personal y comercial</button><button data-scope="politico" aria-pressed="false">Trabajo político</button><button data-scope="investigacion" aria-pressed="false">Investigación</button><button data-scope="formacion" aria-pressed="false">Formación</button><button data-scope="transversal" aria-pressed="false">Mejora del ecosistema</button></nav>
-<section id="ambitos" class="section"><h2>Ámbitos de gestión</h2><p class="muted"><strong id="areaCount">6</strong> ámbitos visibles. El seguimiento de tareas, actividades, subtareas y avance se consulta en el panorama privado con acceso de propietario.</p><div class="areas" style="margin-top:14px">
-<article class="area" data-area="laboral"><h3>Laboral e institucional</h3><p class="muted">Obligaciones documentadas, planificación, operación y decisiones de las unidades competentes.</p></article>
-<article class="area" data-area="personal"><h3>Personal y comercial</h3><p class="muted">Proyectos y compromisos con fuentes y prioridades propias.</p></article>
-<article class="area" data-area="politico"><h3>Trabajo político</h3><p class="muted">Planificación, acuerdos y seguimiento en un ámbito independiente.</p></article>
-<article class="area" data-area="investigacion"><h3>Investigación</h3><p class="muted">Preguntas, fuentes, productos y decisiones de proyectos de investigación.</p></article>
-<article class="area" data-area="formacion"><h3>Formación</h3><p class="muted">Materiales, ejercicios, revisión y acompañamiento.</p></article>
-<article class="area" data-area="transversal"><h3>Mejora del ecosistema</h3><p class="muted">Metodología, herramientas, trabajo autónomo y verificación.</p></article>
+<section id="ambitos" class="section"><h2>Ámbitos de gestión</h2><p class="muted"><strong id="areaCount">6</strong> ámbitos visibles. Abre un ámbito para consultar líneas y ejemplos de actividades. El seguimiento interno se consulta en GitHub con acceso autorizado.</p><div class="areas" style="margin-top:14px">
+<article class="area" data-area="laboral"><h3>Laboral e institucional</h3><p class="muted">Obligaciones documentadas, planificación, operación y decisiones de las unidades competentes.</p>
+<details class="area-lines"><summary>Líneas y actividades</summary><ul><li><strong>Cumplimiento y atención</strong><span>Comprobar obligaciones y respaldos</span><small class="pill">Revisión humana</small></li><li><strong>Planificación y operación</strong><span>Ordenar fichas, hitos y dependencias</span><small class="pill">Preparación técnica</small></li></ul></details>
+</article>
+<article class="area" data-area="personal"><h3>Personal y comercial</h3><p class="muted">Proyectos y compromisos con fuentes y prioridades propias.</p>
+<details class="area-lines"><summary>Líneas y actividades</summary><ul><li><strong>Proyectos personales</strong><span>Registrar siguiente acción y fuente propia</span><small class="pill">Revisión humana</small></li><li><strong>Proyectos comerciales</strong><span>Contrastar catálogo y cambios de producto</span><small class="pill">Preparación técnica</small></li></ul></details>
+</article>
+<article class="area" data-area="politico"><h3>Trabajo político</h3><p class="muted">Planificación, acuerdos y seguimiento en un ámbito independiente.</p>
+<details class="area-lines"><summary>Líneas y actividades</summary><ul><li><strong>Organización del trabajo</strong><span>Registrar acuerdos y seguimiento</span><small class="pill">Revisión humana</small></li><li><strong>Archivo documental</strong><span>Ordenar referencias y antecedentes</span><small class="pill">Preparación técnica</small></li></ul></details>
+</article>
+<article class="area" data-area="investigacion"><h3>Investigación</h3><p class="muted">Preguntas, fuentes, productos y decisiones de proyectos de investigación.</p>
+<details class="area-lines"><summary>Líneas y actividades</summary><ul><li><strong>Investigación aplicada</strong><span>Definir encargo, fuentes y criterios de revisión</span><small class="pill">Revisión humana</small></li><li><strong>Análisis y evidencia</strong><span>Preparar una revisión de fuentes autorizadas</span><small class="pill">Preparación técnica</small></li></ul></details>
+</article>
+<article class="area" data-area="formacion"><h3>Formación</h3><p class="muted">Materiales, ejercicios, revisión y acompañamiento.</p>
+<details class="area-lines"><summary>Líneas y actividades</summary><ul><li><strong>Materiales y ejercicios</strong><span>Preparar y comprobar un material de trabajo</span><small class="pill">Preparación técnica</small></li><li><strong>Acompañamiento</strong><span>Revisar resultados y devoluciones</span><small class="pill">Revisión humana</small></li></ul></details>
+</article>
+<article class="area" data-area="transversal"><h3>Mejora del ecosistema</h3><p class="muted">Metodología, herramientas, trabajo autónomo y verificación.</p>
+<details class="area-lines"><summary>Líneas y actividades</summary><ul><li><strong>Métodos y herramientas</strong><span>Versionar procedimientos y comprobar cambios</span><small class="pill">Preparación técnica</small></li><li><strong>Automatización</strong><span>Verificar qué produjo cada ejecución</span><small class="pill">Revisión humana</small></li></ul></details>
+</article>
 </div></section>
 <section id="estrategia" class="section strategy" aria-labelledby="estrategia-titulo">
   <div class="strategy-heading">
@@ -79,7 +98,7 @@
       </div>
     </details>
   </div>
-  <p class="strategy-note muted">Ejemplo de aplicación al ámbito laboral. El panorama privado aplica esta navegación a las líneas, actividades y tareas de cada ámbito.</p>
+  <p class="strategy-note muted">Ejemplo de aplicación al ámbito laboral. La cartera interna en GitHub aplica esta navegación a las líneas, actividades y tareas de cada ámbito.</p>
   <div class="links strategy-links">
     <a href="https://github.com/germaquintana/Gestionambientaltrabajo_recoleta" rel="noopener noreferrer">Abrir repositorio de trabajo DIMAO</a>
     <a href="#aprendizaje">Ver guías para aplicar la metodología</a>
@@ -87,7 +106,7 @@
 </section>
 <section class="section panel"><h2>Estado de integración</h2><p class="muted">GitHub: enlace público de referencia. Trello, Drive, Gmail, Calendar y automatizaciones: sin conexión activa desde esta interfaz. No se afirma sincronización en tiempo real.</p><div class="links"><a href="https://github.com/germaquintana/Metacanon_dashborad" rel="noopener noreferrer">Código fuente de Metacanon</a><a href="https://github.com/germaquintana/congresobarrial" rel="noopener noreferrer">Proyecto Congreso Barrial (referencia pública)</a></div></section>
 <section id="aprendizaje" class="section panel" aria-labelledby="aprendizaje-titulo"><span class="pill">Guías abiertas para colegas</span><h2 id="aprendizaje-titulo" style="margin-top:14px">Aprendizajes y configuraciones reutilizables</h2><p class="muted">Un chat programado recupera una instrucción breve en GitHub, toma una unidad autorizada, trabaja y guarda un resultado verificable. Sin infraestructura adicional obligatoria para este patrón.</p><div class="areas"><article class="area"><h3>1. Instrucción</h3><p>Entrada central y una sola cola. Acción, insumos, producto, destino, seguridad y aceptación.</p></article><article class="area"><h3>2. Ejecución</h3><p>Conectores habituales; solo fuentes y permisos pertinentes. Reserva propia y prevención de duplicados.</p></article><article class="area"><h3>3. Resultado</h3><p>Producto, bitácora, controles de calidad, lectura posterior y próxima acción.</p></article><article class="area"><h3>4. Evidencia</h3><p>Configuración, lectura y activación solicitada no equivalen a producción horaria autónoma.</p></article></div><div class="links" style="margin-top:16px"><a href="https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/docs/04-gestion-proyectos.md#actualización-14--de-la-cartera-al-mapa-de-trabajo" rel="noopener noreferrer">Aplicar el mapa de trabajo y la priorización</a><a href="https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/ACTUALIZACION_2026-11-26_EJECUCION_LEAN.md" rel="noopener noreferrer">Abrir guía Lean y copiar la instrucción para tu ChatGPT</a><a href="https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/VERSION.json" rel="noopener noreferrer">Consultar versión pública de referencia</a></div><p class="muted">Adopción voluntaria: no instala tareas ni conecta cuentas. Vista educativa, sin métricas privadas ni sincronización en vivo. Vincula cada disparo observado con su producto para evaluar el funcionamiento periódico.</p></section>
-</main><footer>Metacanon · Vista pública v0.4 · 01/12/2026</footer>
+</main><footer>Metacanon · Vista pública v0.5 · 01/12/2026</footer>
 <script>const buttons=[...document.querySelectorAll('[data-scope]')],cards=[...document.querySelectorAll('[data-area]')];buttons.forEach(b=>b.addEventListener('click',()=>{const s=b.dataset.scope;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));let count=0;cards.forEach(c=>{const visible=s==='todos'||c.dataset.area===s;c.hidden=!visible;if(visible)count++});document.getElementById('areaCount').textContent=count}));
 const strategyFronts = [...document.querySelectorAll('.strategy-front')];
 const strategyOverview = document.getElementById('strategy-overview');
