@@ -30,11 +30,25 @@ Se añaden búsqueda global y archivo, etiquetas de categoría, cobertura por or
 
 ## Despliegue y pruebas web
 
-Pendientes al preparar el commit. Verificar versión servida y conteos; buscar CERI/SAI/Mercado y un código de puntero; abrir archivo histórico; recorrer tarea nueva desde modo pedagógico y volver con filtros y posición; pantalla estrecha. Distinguir vínculo acreditado de lectura privada en navegador.
+Comprobación completada sobre la web publicada, datos 1.1.0 e interfaz 1.3.1. Se detalla la evidencia observada a continuación.
 
 
 ### Primera comprobación publicada
 
 El despliegue de `d9c83bc143198c18ceb3bec090ebf7e2fcbacfb2` concluyó correctamente en Pages (`46951488630`). En navegador se observaron 156 registros de cartera, 16 punteros y 19 históricos; búsquedas CERI, GA-T-2026-0118, Mercado Diego Silva y MT-W-2026-0004 con sus resultados correspondientes. Archivo: 19 filas; ISSUE-1 conserva issue abierta y consulta sin reactivación. Desde GA01 → Coordinación interna → En espera + Condicionada → GA-T-2026-0116 → ficha → volver, se recuperaron URL íntegra y desplazamiento de 468 px. El vínculo Trello observado fue YSGQqdN4; no se acredita lectura privada en navegador.
 
-La revisión detectó dos defectos de presentación: el alcance heredaba el criterio de cierre de toda la línea incluso en tareas en espera; las etiquetas de filtro en fichas generaban una ruta sin código. Se corrigen en interfaz 1.3.1: alcance específico según registro y etiquetas que abren la selección filtrada. La validación final de esa versión, pantalla estrecha y conciliación HTTP sigue pendiente.
+La revisión detectó dos defectos de presentación: el alcance heredaba el criterio de cierre de toda la línea incluso en tareas en espera; las etiquetas de filtro en fichas generaban una ruta sin código. Se corrigen en interfaz 1.3.1: alcance específico según registro y etiquetas que abren la selección filtrada. La validación final de esa versión se registra en el apartado siguiente.
+
+
+### Validación final de interfaz 1.3.1
+
+- Commit de interfaz `3ffd51a868a2cf450d863aba24d0a636aee5da17`; Pages `46952595551`, resultado **success**, finalizado 02-12-2026 16:30:50 America/Santiago. Se observó la versión 1.3.1 y corte 2026-12-02 en navegador de escritorio y en la prueba estrecha.
+- Búsqueda global sin filtros: **191 filas**, separadas en 156 registros de cartera, 16 punteros y 19 históricos. La portada muestra 108/156 abordados, 12/147 cierres, 25/156 en espera y 119 expedientes DIMAO. Los históricos y punteros no aumentan los indicadores de cartera.
+- `General → En espera (25) → Residuos (6/29) → GA-T-2026-0004 → Volver a mi selección`: misma URL `#/linea/ga-residuos?status=waiting`, seis registros. La visita aparece en espera y su próxima acción exige confirmar realización o reprogramación; el índice atrasado no la vuelve a planificada.
+- `Mapa Residuos + En espera → nodo GA-T-2026-0087 → ficha → volver al mapa → línea`: conserva `status=waiting` y seis registros. La ficha presenta el enlace acreditado `https://trello.com/c/T1VGPMbM`. El lector estaba solicitando el componente oficial; **no se acredita lectura privada de esa tarjeta en el navegador**. Los diez contenidos leídos mediante conector en esta revisión son una evidencia distinta y no prueban transferencia de sesión.
+- En 1.3.1, ficha CERI: alcance de cartera vigente, sin atribuir cierre. Al retirar «En espera», abre una lista válida con tres coincidencias y conserva modalidad condicionada, actividad, área y sublínea; no genera una ficha sin código. La prueba de vuelta pedagógica previa conservó selección íntegra y 468 px de desplazamiento.
+- Pantalla estrecha mediante el harness publicado: marco de 390 px, contenido de **375 px**. Panorama, búsqueda CERI, ficha, portada pedagógica, Gestión Ambiental y Fuentes tuvieron `scrollWidth = clientWidth = 375`: sin desbordamiento horizontal. Tras volver desde la ficha se recuperó búsqueda CERI y su única fila. Se observó visualmente navegación, lectura y cobertura sin columnas fuera del marco.
+- Fuentes muestra inventarios conciliados por origen, el corte histórico del borrador político y personal/comercial **sin base de cobertura**. Advierte expresamente que esta revisión no demuestra captura completa de correo ni de Trello.
+- HTTP tras terminar el despliegue: **10/10 recursos con 200 y bytes iguales al checkout revisado**: index, CSS, app, modelo, guía, objetivos, estructura, mapa, snapshot y manual. SHA-256 del snapshot servido: `e1a508e1c729ae3f80fb546664afd8825f5e25ee4a9df7f151bead9393fb9770`.
+
+Entrega comprobada: <https://germaquintana.github.io/Metacanon_dashborad/#/tareas?universe=all>. La web mantiene actualización revisada y fechada, sin sincronización automática. Próximo mantenimiento: conciliar de nuevo las versiones de los orígenes antes de proyectar cambios posteriores; personal/comercial requiere una fuente autorizada para afirmar cobertura total. No se han modificado estados operativos, automatizaciones ni permisos.
