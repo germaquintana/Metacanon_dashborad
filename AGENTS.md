@@ -21,3 +21,7 @@ Antes de publicar, ejecutar `node tests/check.mjs`, revisar la proyección y con
 ## Recorrido de objetivos · 02-12-2026
 
 La interfaz v1.1.0 añade `#/recorrido` sin cambiar el estado de las fuentes. `goals.mjs` contiene síntesis editoriales de orientación; no son metas aprobadas. Mantener cobertura de los seis ámbitos, líneas, actividades y tareas con `node tests/guide.mjs`, además del QA vigente. Conservar filtro, nivel, preparación visible y vuelta desde la ficha. Actualizar el manual al cambiar el recorrido. La producción de una instrucción de trabajo no acredita ejecución, avance ni escritura en los orígenes.
+
+## Modo pedagógico y sublíneas de Gestión Ambiental · 02-12-2026
+
+Interfaz v1.2.0. El recorrido laboral separa Gestión Ambiental (DIMAO) de Congreso Barrial. El orden temático 01–11 y transversal GA01–GA07 procede del índice documental de `gestionambiental_recoleta`; `structure.mjs` mantiene el vínculo y una adscripción editorial principal por expediente. No convertirla en clasificación operativa ni mover tareas en las fuentes. Conservar el universo de 103 expedientes de este corte y evitar contarlos en varias sublíneas. Áreas sin tareas vinculadas no acreditan ausencia de trabajo. General/Mapa conservan las agrupaciones comparativas y las rutas anteriores mantienen selección mediante `group` cuando corresponde. Ejecutar los dos conjuntos de pruebas al cambiar esa adscripción.

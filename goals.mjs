@@ -1,3 +1,4 @@
+import {environmentalArea} from './structure.mjs?v=1.2.0';
 // Orientación editorial derivada exclusivamente de títulos, grupos y acciones de la proyección pública.
 // No sustituye objetivos, metas, competencias ni aprobaciones de los orígenes.
 export const globalGoal = 'Organizar tus compromisos para decidir con claridad y avanzar hacia resultados verificables, manteniendo el contexto de cada trabajo.';
@@ -84,7 +85,9 @@ export function taskGoal(task){
 export function objectiveChain(data,ctx){
  const list=[{level:'Visión global',title:'Memoria de trabajo',text:globalGoal,basis:'editorial_summary'}];
  if(ctx.scope)list.push({level:'Ámbito',title:ctx.scope.title,text:scopeGoals[ctx.scope.id],basis:'editorial_summary'});
- if(ctx.line)list.push({level:'Línea',title:ctx.line.title,text:lineGoals[ctx.line.id]?.outcome||'Objetivo de orientación por precisar.',basis:'editorial_summary'});
+ if(ctx.area)list.push({level:'Línea laboral',title:environmentalArea.title,text:environmentalArea.goal,basis:'editorial_summary'});
+ if(ctx.subline)list.push({level:'Sublínea',title:ctx.subline.id+' · '+ctx.subline.title,text:ctx.subline.goal,basis:'editorial_summary'});
+ if(ctx.line&&!ctx.area)list.push({level:'Línea',title:ctx.line.title,text:lineGoals[ctx.line.id]?.outcome||'Objetivo de orientación por precisar.',basis:'editorial_summary'});
  if(ctx.activity)list.push({level:'Actividad',title:ctx.activity,text:activityGoals[ctx.activity]||'Resultado de esta actividad por precisar.',basis:'editorial_summary'});
  if(ctx.task)list.push({level:'Tarea',title:ctx.task.id,text:taskGoal(ctx.task).text,basis:taskGoal(ctx.task).basis});
  return list;

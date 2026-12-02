@@ -1,29 +1,35 @@
+import {taskPlacement} from './structure.mjs?v=1.2.0';
 export const statuses = {active:'En curso',review:'En revisión',waiting:'En espera',planned:'Planificada',closed:'Cierre registrado',proposal:'Propuesta',recurring:'Recurrente',unknown:'Sin verificar'};
 export const modes = {auto:'Preparación automatizable',condition:'Condicionada',human:'Humana',unknown:'Por evaluar',na:'Sin acción activa'};
 export const addressed = t => ['active','review','closed'].includes(t.status);
-export function allItems(data) {return data.lines.flatMap(l => (l.items || []).map(t => ({...t,line:l.id,scope:l.scope,reference:!!l.referenceSet})));}
+export function allItems(data) {return data.lines.flatMap(l => (l.items || []).map(t => ({...t,...taskPlacement(t),line:l.id,scope:l.scope,reference:!!l.referenceSet})));}
 export function parseRoute(hash, data) {
   const aliases = {cartera:'/general',mapa:'/mapa',estrategia:'/mapa',ambitos:'/mapa',lector:'/mapa','estrategia-titulo':'/mapa','aprendizaje-titulo':'/fuentes',aprendizaje:'/fuentes',cumplimiento:'/general?metric=deadline',planificacion:'/linea/ga-clima',datos:'/linea/ga-energia-agua',automatizacion:'/linea/cola'};
   let s = (hash || '').replace(/^#/, '');
   if (/^linea-\d+$/.test(s)) s='/linea/'+(data.lines[Number(s.slice(6))-1]?.id || '');
   s=aliases[s]||s||'/general';
+  if(s==='/pedagogico'||s.startsWith('/pedagogico?'))s=s.replace('/pedagogico','/recorrido');
   if(s.startsWith('tarjeta/'))s='/tarjeta/'+s.slice(8);
   const [path,query='']=s.split('?'),p=new URLSearchParams(query),parts=path.split('/').filter(Boolean);
   const state={view:parts[0]||'general',line:parts[1]||'',task:parts[1]||''};
-  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work'])if(p.has(k))state[k]=p.get(k);
+  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work','area','subline','group'])if(p.has(k))state[k]=p.get(k);
   if(['tarea','recorrido'].includes(state.view)&&p.has('line'))state.line=p.get('line');
   if(state.view==='recorrido'&&p.has('task'))state.task=p.get('task');
+  // Los enlaces antiguos a agrupaciones DIMAO conservan ese conjunto como filtro.
+  if(state.view==='recorrido'&&state.line.startsWith('ga-')&&!state.task&&!p.has('area')&&!p.has('subline')){state.group=state.line;state.line='';state.area='gestion-ambiental';}
   return state;
 }
 export function routeURL(r) {
   const path=r.view==='tarea'?'/tarea/'+encodeURIComponent(r.task):r.view==='linea'?'/linea/'+r.line:r.view==='tarjeta'?'/tarjeta/'+r.task:r.view==='mapa'&&r.line?'/mapa/'+r.line:'/'+(r.view||'general');
   const p=new URLSearchParams();
-  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work'])if(r[k])p.set(k,r[k]);
+  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work','area','subline','group'])if(r[k])p.set(k,r[k]);
   if(['tarea','recorrido'].includes(r.view)&&r.line)p.set('line',r.line);
   if(r.view==='recorrido'&&r.task)p.set('task',r.task);
   return '#'+path+(p.size?'?'+p:'');
 }
 export function matches(t,r) {
+  if(r.area||r.subline){const p=taskPlacement(t);if(r.area&&p.area!==r.area)return false;if(r.subline&&p.subline!==r.subline)return false;}
+  if(r.group&&t.line!==r.group)return false;
   if(r.line&&t.line!==r.line)return false;
   if(r.scope&&t.scope!==r.scope)return false;
   if(r.status&&t.status!==r.status)return false;
