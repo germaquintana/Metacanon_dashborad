@@ -1,4 +1,4 @@
-import {environmentalArea} from './structure.mjs?v=1.3.0';
+import {environmentalArea} from './structure.mjs?v=1.3.1';
 // Orientación editorial derivada exclusivamente de títulos, grupos y acciones de la proyección pública.
 // No sustituye objetivos, metas, competencias ni aprobaciones de los orígenes.
 export const globalGoal = 'Organizar tus compromisos para decidir con claridad y avanzar hacia resultados verificables, manteniendo el contexto de cada trabajo.';

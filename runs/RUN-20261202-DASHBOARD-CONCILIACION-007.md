@@ -18,7 +18,7 @@ Dashboard `3e50ab5f8380119d1f97fb45178116836e3d090c`, datos `1.0.3` y corte 01-1
 
 ## Cambio revisado
 
-Datos 1.1.0; interfaz 1.3.0. Se incorporan GA-T-0104…0119, se concilian cuatro estados que diferían (0004, 0009, 0063, 0090), se actualizan fechas/acciones de 0016, 0028, 0060, 0075, 0088 y dos registros formativos. Memo379 queda cerrado y sin acción; se mantiene el avance P06 sin atribuir productos a esta revisión. Nuevos registros CERI, remisión administrativa, SAI y Mercado reflejan los bloqueos y alcance reales, no entregables terminados.
+Datos 1.1.0; interfaz 1.3.1. Se incorporan GA-T-0104…0119, se concilian cuatro estados que diferían (0004, 0009, 0063, 0090), se actualizan fechas/acciones de 0016, 0028, 0060, 0075, 0088 y dos registros formativos. Memo379 queda cerrado y sin acción; se mantiene el avance P06 sin atribuir productos a esta revisión. Nuevos registros CERI, remisión administrativa, SAI y Mercado reflejan los bloqueos y alcance reales, no entregables terminados.
 
 La salida separa **156 registros de cartera**, **16 punteros** y **19 registros históricos**: 191 consultables, nunca 191 tareas activas. Cartera: 108 abordados, 12 cierres sobre 147 con base y 25 esperas. DIMAO: 119/119 y nueve cierres. 23 subtareas y 117 vínculos Trello acreditados. Personal/comercial permanece sin inventario verificable; no se declara cobertura total de esa referencia ni del correo/Trello.
 
@@ -31,3 +31,10 @@ Se añaden búsqueda global y archivo, etiquetas de categoría, cobertura por or
 ## Despliegue y pruebas web
 
 Pendientes al preparar el commit. Verificar versión servida y conteos; buscar CERI/SAI/Mercado y un código de puntero; abrir archivo histórico; recorrer tarea nueva desde modo pedagógico y volver con filtros y posición; pantalla estrecha. Distinguir vínculo acreditado de lectura privada en navegador.
+
+
+### Primera comprobación publicada
+
+El despliegue de `d9c83bc143198c18ceb3bec090ebf7e2fcbacfb2` concluyó correctamente en Pages (`46951488630`). En navegador se observaron 156 registros de cartera, 16 punteros y 19 históricos; búsquedas CERI, GA-T-2026-0118, Mercado Diego Silva y MT-W-2026-0004 con sus resultados correspondientes. Archivo: 19 filas; ISSUE-1 conserva issue abierta y consulta sin reactivación. Desde GA01 → Coordinación interna → En espera + Condicionada → GA-T-2026-0116 → ficha → volver, se recuperaron URL íntegra y desplazamiento de 468 px. El vínculo Trello observado fue YSGQqdN4; no se acredita lectura privada en navegador.
+
+La revisión detectó dos defectos de presentación: el alcance heredaba el criterio de cierre de toda la línea incluso en tareas en espera; las etiquetas de filtro en fichas generaban una ruta sin código. Se corrigen en interfaz 1.3.1: alcance específico según registro y etiquetas que abren la selección filtrada. La validación final de esa versión, pantalla estrecha y conciliación HTTP sigue pendiente.
