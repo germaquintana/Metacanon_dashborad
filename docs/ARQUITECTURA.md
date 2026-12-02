@@ -49,3 +49,21 @@ El lector se integra directamente desde Trello. Su evento `onLoad` solo acredita
 ## Superficie mínima de mantenimiento
 
 HTML/CSS y módulos JavaScript nativos; SVG sin librerías de grafos ni dependencias de producción. `snapshot.json` es la única proyección de datos desplegada. Los cambios de estado se resuelven en el origen. No se crean proyectos, sitios, automatizaciones ni repositorios adicionales. No hay subida de archivos, credenciales de visitante ni proxy privado.
+
+## Recorrido pedagógico adicional · 02-12-2026
+
+| Nivel | Decisión que permite | Apoyo visible |
+|---|---|---|
+| Visión global | Qué ámbito explorar | Bienvenida, propósito común y seis ámbitos separados |
+| Ámbito | A qué resultado contribuir | Objetivo del ámbito y objetivos de sus líneas |
+| Línea | Qué actividad ayuda a ese resultado | Propósito, aporte, volumen registrado y actividades |
+| Actividad | Qué tarea preparar | Resultado de la actividad, filtros combinados y acciones reales |
+| Tarea | Qué hacer ahora y por qué | Objetivo, siguiente acción, subtareas, cadena de propósitos y ficha Trello |
+
+La inspiración se limita a decisiones de interfaz: orden y sencillez del ambiente, elección autónoma y presentación gradual; panorama antes de los detalles, un ritmo reconocible y vínculo entre comprensión y acción. Se consultaron [AMI, Glossary of Montessori Terms](https://montessori-ami.org/node/2170) y [AWSNA, Accreditation Guide, 2023](https://www.waldorfeducation.org/wp-content/uploads/2024/06/2023AccreditationGuide.pdf). No se afirma aplicar un método educativo acreditado ni demostrar efectos de aprendizaje.
+
+`goals.mjs` deriva orientaciones de la proyección pública existente, sin ampliar categorías de datos. Cada nivel identifica su carácter de orientación; el objetivo de tarea usa el título registrado o una síntesis explícita. Las conexiones representan pertenencia y contribución editorial, no dependencias operativas nuevas ni objetivos institucionales formalmente ratificados. Las fuentes conservan sus metas y competencias.
+
+`guide.mjs` reutiliza `model.mjs`, `snapshot.json`, el historial y la ficha existente. Los parámetros ámbito, línea, actividad, tarea, filtros y `work=1` permiten enlaces profundos y recuperar la preparación al volver. El formulario combina condiciones por intersección. Preparar una instrucción solo revela texto copiable: no abre un chat, ejecuta tareas ni registra avance. Los cierres producen una instrucción de consulta sin reapertura automática.
+
+El recorrido tiene una URL propia y entrada desde la navegación principal, General y la ficha. La versión de interfaz 1.1.0 se distingue de la versión 1.0.3 y el corte de los datos. Se conserva sin cambios la proyección P06 conciliada por otro chat: 44 fichas elaboradas, 0 validadas y siguiente acción humana; no se atribuye este avance al rediseño.

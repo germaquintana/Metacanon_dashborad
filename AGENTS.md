@@ -12,8 +12,12 @@ El repositorio público existente y GitHub Pages son la fuente de la interfaz y 
 
 ## Proyección y navegación vigentes · 01-12-2026
 
-La interfaz v1.0.2 se alimenta de `snapshot.json`, una proyección mínima depurada de la cartera canónica. El titular autorizó expresamente esta difusión de códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas, más vínculos Trello acreditados. No extender ese permiso a nuevas clases de datos, originales, nombres individuales, contactos, domicilios ni participación política individual. Los estados se actualizan en el origen competente y se proyectan después de revisión.
+La interfaz se alimenta de `snapshot.json`, una proyección mínima depurada de la cartera canónica. El titular autorizó expresamente esta difusión de códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas, más vínculos Trello acreditados. No extender ese permiso a nuevas clases de datos, originales, nombres individuales, contactos, domicilios ni participación política individual. Los estados se actualizan en el origen competente y se proyectan después de revisión.
 
 El panorama público abre sin archivos ni credenciales. El lector oficial solicita la tarjeta directamente a Trello con los permisos del visitante; una carga de marco no prueba lectura privada. No pedir tokens ni transferir credenciales del conector al navegador. La arquitectura sigue siendo estática, sin backend privado ni sincronización en tiempo real.
 
 Antes de publicar, ejecutar `node tests/check.mjs`, revisar la proyección y conservar las rutas heredadas. Mantener filtros por intersección, unidades y denominadores separados, fuentes y corte. Consultar README, arquitectura y RUN de rediseño para las decisiones y pruebas efectivas. Un puntero no se suma como tarea nueva; un plazo interno no se convierte en oficial; una falta de base no se convierte en cero.
+
+## Recorrido de objetivos · 02-12-2026
+
+La interfaz v1.1.0 añade `#/recorrido` sin cambiar el estado de las fuentes. `goals.mjs` contiene síntesis editoriales de orientación; no son metas aprobadas. Mantener cobertura de los seis ámbitos, líneas, actividades y tareas con `node tests/guide.mjs`, además del QA vigente. Conservar filtro, nivel, preparación visible y vuelta desde la ficha. Actualizar el manual al cambiar el recorrido. La producción de una instrucción de trabajo no acredita ejecución, avance ni escritura en los orígenes.

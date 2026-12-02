@@ -10,15 +10,17 @@ export function parseRoute(hash, data) {
   if(s.startsWith('tarjeta/'))s='/tarjeta/'+s.slice(8);
   const [path,query='']=s.split('?'),p=new URLSearchParams(query),parts=path.split('/').filter(Boolean);
   const state={view:parts[0]||'general',line:parts[1]||'',task:parts[1]||''};
-  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus'])if(p.has(k))state[k]=p.get(k);
-  if(state.view==='tarea'&&p.has('line'))state.line=p.get('line');
+  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work'])if(p.has(k))state[k]=p.get(k);
+  if(['tarea','recorrido'].includes(state.view)&&p.has('line'))state.line=p.get('line');
+  if(state.view==='recorrido'&&p.has('task'))state.task=p.get('task');
   return state;
 }
 export function routeURL(r) {
   const path=r.view==='tarea'?'/tarea/'+encodeURIComponent(r.task):r.view==='linea'?'/linea/'+r.line:r.view==='tarjeta'?'/tarjeta/'+r.task:r.view==='mapa'&&r.line?'/mapa/'+r.line:'/'+(r.view||'general');
   const p=new URLSearchParams();
-  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus'])if(r[k])p.set(k,r[k]);
-  if(r.view==='tarea'&&r.line)p.set('line',r.line);
+  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work'])if(r[k])p.set(k,r[k]);
+  if(['tarea','recorrido'].includes(r.view)&&r.line)p.set('line',r.line);
+  if(r.view==='recorrido'&&r.task)p.set('task',r.task);
   return '#'+path+(p.size?'?'+p:'');
 }
 export function matches(t,r) {

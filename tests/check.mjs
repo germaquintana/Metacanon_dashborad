@@ -7,7 +7,7 @@ const all=allItems(d),work=all.filter(t=>!t.reference),refs=all.filter(t=>t.refe
 assert.equal(new Set(all.map(t=>t.id)).size,all.length,'IDs únicos: sin duplicar volumen');
 assert.equal(d.scopes.length,6);assert.equal(d.lines.length,13);
 for(const l of d.lines){for(const t of l.items){assert.ok(t.id&&t.title&&t.status&&t.mode&&t.next,'Ficha accionable completa');assert.ok(t.activity,'Actividad explícita');for(const dep of t.depends||[])assert.ok(all.some(x=>x.id===dep),'Dependencia con destino acreditado');}assert.equal(Object.values(counts(l.items).modes).reduce((a,b)=>a+b,0),l.items.length,'Una modalidad principal por registro');}
-if(d.source.sha==='d7f41e9594e2793811aa353e6c53e6b56f2f2388'){
+if(['d7f41e9594e2793811aa353e6c53e6b56f2f2388','90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc'].includes(d.source.sha)){
  assert.deepEqual([work.length,refs.length,counts(work).addressed,counts(work).closed,counts(work).waiting],[140,16,95,10,22]);
  assert.equal(counts(refs).waiting,1);assert.equal(counts(refs).addressed,8);
  assert.equal(work.filter(t=>t.id.startsWith('GA-T-')).length,103);
