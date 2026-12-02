@@ -7,7 +7,7 @@ const all=allItems(d),work=all.filter(t=>!t.reference),refs=all.filter(t=>t.refe
 assert.equal(new Set(all.map(t=>t.id)).size,all.length,'IDs únicos: sin duplicar volumen');
 assert.equal(d.scopes.length,6);assert.equal(d.lines.length,13);
 for(const l of d.lines){for(const t of l.items){assert.ok(t.id&&t.title&&t.status&&t.mode&&t.next,'Ficha accionable completa');assert.ok(t.activity,'Actividad explícita');for(const dep of t.depends||[])assert.ok(all.some(x=>x.id===dep),'Dependencia con destino acreditado');}assert.equal(Object.values(counts(l.items).modes).reduce((a,b)=>a+b,0),l.items.length,'Una modalidad principal por registro');}
-if(['d7f41e9594e2793811aa353e6c53e6b56f2f2388','90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc'].includes(d.source.sha)){
+if(!d.coverage&&['d7f41e9594e2793811aa353e6c53e6b56f2f2388','90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc'].includes(d.source.sha)){
  assert.deepEqual([work.length,refs.length,counts(work).addressed,counts(work).closed,counts(work).waiting],[140,16,95,10,22]);
  assert.equal(counts(refs).waiting,1);assert.equal(counts(refs).addressed,8);
  assert.equal(work.filter(t=>t.id.startsWith('GA-T-')).length,103);
@@ -31,7 +31,7 @@ for(const alias of ['mapa','estrategia','ambitos'])assert.equal(parseRoute('#'+a
 assert.equal(parseRoute('#cartera',d).view,'general');assert.equal(parseRoute('#aprendizaje',d).view,'fuentes');
 assert.equal(parseRoute('#tarjeta/T1VGPMbM',d).task,'T1VGPMbM');
 const graph=graphLayout(d,{view:'mapa',line:'ga-residuos',status:'waiting'});
-assert.equal(graph.nodes.filter(x=>x.kind==='task').length,5,'El mapa respeta el filtro');
+assert.equal(graph.nodes.filter(x=>x.kind==='task').length,selectItems(d,{status:'waiting',line:'ga-residuos'}).length,'El mapa respeta el filtro');
 assert.ok(graph.nodes.every(n=>n.href.startsWith('#/')),'Nodos navegables');
 const deps=graphLayout(d,{view:'mapa',line:'ical'}).edges.filter(e=>e.dependency);
 assert.ok(deps.length>0);assert.ok(deps.some(e=>e.from==='ICAL-T-002'&&e.to==='ICAL-T-004'),'Dependencia orientada de prerrequisito a tarea');
@@ -42,3 +42,17 @@ assert.ok(!/\b\d{1,2}\.\d{3}\.\d{3}-[0-9kK]\b/.test(serialized),'Sin RUT');
 assert.ok(!/Alejandro Martínez|Germain Quintana|Patricio Hevia|Teresa Flores|Javier Insunza|Zapadores 407|Dorsal 1099/.test(serialized),'Sin nombres individuales ni domicilios excluidos');
 assert.equal(d.detailApproved,true);assert.ok(d.publication.authorized);
 console.log(JSON.stringify({ok:true,snapshot:d.snapshot,origin:counts(work),references:counts(refs),subtasks:all.reduce((n,t)=>n+t.subtasks.length,0),trelloMappings:all.filter(t=>t.trello).length,documentedDependencies:deps.length,checks:'conteos, intersecciones, URLs, aliases, grafo, privacidad'}));
+
+if(d.coverage){
+ const source=d.coverage.sources.find(s=>s.id==='dimao'),ga=all.filter(t=>t.id.startsWith('GA-T-'));
+ assert.deepEqual(ga.map(t=>t.id).sort(),source.expectedIds,'Cobertura exacta contra inventario del origen');
+ assert.equal(source.sourceCount,ga.length);assert.ok(ga.every(t=>t.sourceVersion&&t.sourceRef&&t.checkedAt),'Versión individual consultada');
+ for(const s of d.coverage.sources.filter(s=>s.status==='complete')){const actual=s.id==='dimao'?ga:s.id==='cola'?refs:all.filter(t=>t.line===s.id);assert.deepEqual(actual.map(t=>t.id).sort(),s.expectedIds,'Inventario '+s.id);}
+ assert.equal(d.coverage.sources.find(s=>s.id==='tienda').sourceCount,null,'No transformar falta de base en cero');
+ assert.equal(d.coverage.sources.find(s=>s.id==='celula').status,'complete','Borrador contrastado sin publicar datos individuales');
+ if(d.release==='1.1.0')assert.deepEqual([work.length,refs.length,counts(work).addressed,counts(work).closed,counts(work).waiting],[156,16,108,12,25]);
+ assert.equal(all.find(t=>t.id==='GA-T-2026-0104').mode,'na','Memo rectificado conserva cierre');
+ assert.equal(all.find(t=>t.id==='GA-T-2026-0090').status,'closed');
+ assert.ok(all.find(t=>t.id==='GA-T-2026-0016').deadline.includes('04-12'));
+ assert.ok(all.find(t=>t.id==='GA-T-2026-0075').deadline.includes('28-12'));
+}

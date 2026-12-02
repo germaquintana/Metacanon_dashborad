@@ -1,4 +1,4 @@
-import {environmentalArea} from './structure.mjs?v=1.2.0';
+import {environmentalArea} from './structure.mjs?v=1.3.0';
 // Orientación editorial derivada exclusivamente de títulos, grupos y acciones de la proyección pública.
 // No sustituye objetivos, metas, competencias ni aprobaciones de los orígenes.
 export const globalGoal = 'Organizar tus compromisos para decidir con claridad y avanzar hacia resultados verificables, manteniendo el contexto de cada trabajo.';
@@ -26,6 +26,7 @@ export const lineGoals = {
  cola:{outcome:'Coordinar qué se puede ejecutar, con qué permiso y qué resultado quedó acreditado.',contribution:'Los punteros ayudan a encontrar trabajo en sus orígenes; se cuentan aparte para no convertir una referencia en una tarea nueva.'}
 };
 export const activityGoals = {
+ 'Archivo de preparación del taller':'Consultar los registros históricos y revisar su vigencia antes de reactivar trabajo; la fecha antigua no acredita urgencia actual.',
  'Fichas, alineamiento e indicadores':'Dar a las iniciativas una descripción comparable, un vínculo con la planificación y criterios para observar sus resultados.',
  'Compras, financiamiento y presupuesto':'Preparar los antecedentes de recursos y necesidades que permitan revisar la viabilidad de las iniciativas.',
  'Gobernanza, operación y revisión':'Definir y revisar acuerdos, responsabilidades y condiciones para organizar la ejecución.',

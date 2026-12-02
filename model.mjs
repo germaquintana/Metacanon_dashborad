@@ -1,10 +1,13 @@
-import {taskPlacement} from './structure.mjs?v=1.2.0';
+import {taskPlacement} from './structure.mjs?v=1.3.0';
 export const statuses = {active:'En curso',review:'En revisión',waiting:'En espera',planned:'Planificada',closed:'Cierre registrado',proposal:'Propuesta',recurring:'Recurrente',unknown:'Sin verificar'};
 export const modes = {auto:'Preparación automatizable',condition:'Condicionada',human:'Humana',unknown:'Por evaluar',na:'Sin acción activa'};
 export const addressed = t => ['active','review','closed'].includes(t.status);
-export function allItems(data) {return data.lines.flatMap(l => (l.items || []).map(t => ({...t,...taskPlacement(t),line:l.id,scope:l.scope,reference:!!l.referenceSet})));}
+export function allItems(data,includeArchive=false) {
+ const current=data.lines.flatMap(l=>(l.items||[]).map(t=>({...t,...taskPlacement(t),line:l.id,scope:l.scope,reference:!!l.referenceSet,archived:false})));
+ return includeArchive?current.concat((data.archive||[]).map(t=>({...t,...taskPlacement(t),reference:false,archived:true}))):current;
+}
 export function parseRoute(hash, data) {
-  const aliases = {cartera:'/general',mapa:'/mapa',estrategia:'/mapa',ambitos:'/mapa',lector:'/mapa','estrategia-titulo':'/mapa','aprendizaje-titulo':'/fuentes',aprendizaje:'/fuentes',cumplimiento:'/general?metric=deadline',planificacion:'/linea/ga-clima',datos:'/linea/ga-energia-agua',automatizacion:'/linea/cola'};
+  const aliases = {archivo:'/tareas?universe=archive',cartera:'/general',mapa:'/mapa',estrategia:'/mapa',ambitos:'/mapa',lector:'/mapa','estrategia-titulo':'/mapa','aprendizaje-titulo':'/fuentes',aprendizaje:'/fuentes',cumplimiento:'/general?metric=deadline',planificacion:'/linea/ga-clima',datos:'/linea/ga-energia-agua',automatizacion:'/linea/cola'};
   let s = (hash || '').replace(/^#/, '');
   if (/^linea-\d+$/.test(s)) s='/linea/'+(data.lines[Number(s.slice(6))-1]?.id || '');
   s=aliases[s]||s||'/general';
@@ -28,6 +31,7 @@ export function routeURL(r) {
   return '#'+path+(p.size?'?'+p:'');
 }
 export function matches(t,r) {
+  if(r.universe==='archive'&&!t.archived)return false;
   if(r.area||r.subline){const p=taskPlacement(t);if(r.area&&p.area!==r.area)return false;if(r.subline&&p.subline!==r.subline)return false;}
   if(r.group&&t.line!==r.group)return false;
   if(r.line&&t.line!==r.line)return false;
@@ -45,8 +49,10 @@ export function matches(t,r) {
 }
 export function selectItems(data,r) {
   const line=data.lines.find(l=>l.id===r.line);
-  return allItems(data).filter(t=>(line?true:(r.universe==='references'||r.scope==='transversal')?t.reference:!t.reference)&&matches(t,r));
+  return allItems(data,true).filter(t=>(r.universe==='archive'?t.archived:r.universe==='all'?true:!t.archived&&(line?true:(r.universe==='references'||r.scope==='transversal')?t.reference:!t.reference))&&matches(t,r));
 }
 export function counts(items) {
   return {total:items.length,addressed:items.filter(addressed).length,closed:items.filter(t=>t.status==='closed').length,waiting:items.filter(t=>t.status==='waiting').length,active:items.filter(t=>['active','review'].includes(t.status)).length,modes:Object.fromEntries(Object.keys(modes).map(k=>[k,items.filter(t=>t.mode===k).length]))};
 }
+
+export function inventory(data){const all=allItems(data,true);return {current:all.filter(t=>!t.reference&&!t.archived),references:all.filter(t=>t.reference),archive:all.filter(t=>t.archived),all};}

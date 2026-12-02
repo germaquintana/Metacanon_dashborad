@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2026-12-01",
+  "snapshot": "2026-12-02",
   "scopes": [
     {
       "id": "laboral",
@@ -27,7 +27,7 @@
       "title": "Mejora del ecosistema"
     }
   ],
-  "release": "1.0.3",
+  "release": "1.1.0",
   "detailApproved": true,
   "publication": {
     "authorized": "2026-12-01",
@@ -36,7 +36,10 @@
   "source": {
     "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md",
     "sha": "90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc",
-    "markdownSha": "547b2541f54ea269c2c76b69ca08a664618023f5"
+    "markdownSha": "547b2541f54ea269c2c76b69ca08a664618023f5",
+    "role": "routing_baseline",
+    "dataCut": "2026-12-01",
+    "note": "Cartera de enrutamiento histórica. La revisión actual lee directamente los orígenes acreditados en coverage; no modifica sus estados."
   },
   "lines": [
     {
@@ -61,7 +64,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "gfOhMr3R"
+          "trello": "gfOhMr3R",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "7503ac9566d8eb2d2faeaddf4bcda4c7d97cf025",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0033",
@@ -87,7 +96,13 @@
             }
           ],
           "priority": "P1",
-          "trello": "yJskACzs"
+          "trello": "yJskACzs",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "fed9293b27c91c0f6402115d6a3b505097699d3a",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-01",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0034",
@@ -101,7 +116,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P1",
-          "trello": "EqnHGv5W"
+          "trello": "EqnHGv5W",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "e2c3926860a0130d99f367b110ca514e22cf27c6",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0035",
@@ -115,7 +136,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "oVTLVo3u"
+          "trello": "oVTLVo3u",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "6fb607e0eb2eb1b74e7b8d0c3d7a17ad2bb65e08",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0036",
@@ -129,7 +156,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "Nc0QJpY0"
+          "trello": "Nc0QJpY0",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "62e652cde55b65cc1a7d62861091fbc93131dfa0",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0037",
@@ -143,7 +176,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "H7xiR8jT"
+          "trello": "H7xiR8jT",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "075555cb85c3d8ea215eb68bf31cddbcf19218dd",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0038",
@@ -157,7 +196,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "a3FSnl6i"
+          "trello": "a3FSnl6i",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "014daa93bc8e769ba146b3b4cd28e0d534f072b3",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-01",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0039",
@@ -171,7 +216,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "L2FBJ9qZ"
+          "trello": "L2FBJ9qZ",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "47676dae7a5c448601f5dce5e2d103a8eff15b97",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0040",
@@ -185,7 +236,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "S5fm5coY"
+          "trello": "S5fm5coY",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "0935736e0b1fa34789051ddfdc30b28b32a5fac9",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0041",
@@ -199,7 +256,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "pTaoGSza"
+          "trello": "pTaoGSza",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "5232ed293f862f7f70f961c15b8e52598da45bbc",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0042",
@@ -213,7 +276,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "Ki1kD0uR"
+          "trello": "Ki1kD0uR",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "61c0de0ed955812fbb653149c364dcc62c31744e",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0043",
@@ -227,7 +296,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "hCmuAk8a"
+          "trello": "hCmuAk8a",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "8eb5a78fed21c2915684f8cacd162a4df5a8fe38",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0044",
@@ -241,7 +316,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "W19RUZLx"
+          "trello": "W19RUZLx",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "6e2d199d8ce3b5733579f558ba01081dbde58fac",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-01",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0045",
@@ -266,7 +347,13 @@
             }
           ],
           "priority": "P2",
-          "trello": "XB6LYUoB"
+          "trello": "XB6LYUoB",
+          "sourceStatus": "borrador_tecnico_condicionado_revision_humana",
+          "sourceVersion": "03a79b309c50ce3cf9b6de10b6f6229cb44d3397",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0046",
@@ -280,7 +367,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "8vwNtpya"
+          "trello": "8vwNtpya",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "1b6af8c73cc937700636b1dd28fe5298ef43acda",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0047",
@@ -294,7 +387,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "A5bmovqL"
+          "trello": "A5bmovqL",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "bea6038616a9d57810aaff3463c0db8270f23253",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0048",
@@ -308,7 +407,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "0H8RovWC"
+          "trello": "0H8RovWC",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "4a1f636a0083db4d8bbcc4de341d6464b0881cbc",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0059",
@@ -322,21 +427,33 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P1",
-          "trello": "w6AiZMJa"
+          "trello": "w6AiZMJa",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "c87d9ea1c7e201b3cfbef9439ebde59d1cdd2c43",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0060",
           "status": "review",
           "mode": "human",
           "title": "P02 — Gobernanza de implementación PAJC 2027",
-          "next": "Administración/DIMAO validan integración, roles y acto de constitución del P02.",
+          "next": "Revisar el modelo estratégico P02 V0.1 ya preparado y el acto vigente del CAM. Dirección y Administración ratifican roles, integración y forma de constitución; la primera reunión y su acta siguen pendientes.",
           "activity": "Gobernanza, operación y revisión",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0060.md",
           "deadline": "Agosto meta interna histórica, sin plazo oficial; control 04-11",
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P1",
-          "trello": "w7dKbU86"
+          "trello": "w7dKbU86",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "82e0215c866ff432025f7296bac00fbcc2c148cf",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-01",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0061",
@@ -366,7 +483,13 @@
             }
           ],
           "priority": "P1",
-          "trello": "5npcLJC3"
+          "trello": "5npcLJC3",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "b07601a2556e7e2ef8c1897bd33ce1b459fde3f0",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0062",
@@ -380,11 +503,17 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P1",
-          "trello": "IiSuyc6m"
+          "trello": "IiSuyc6m",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "7fffbd073aad0013eb8c7125cad2b3b72fd38ad1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0063",
-          "status": "review",
+          "status": "active",
           "mode": "condition",
           "title": "P17 — Convenios y alianzas institucionales PAJC 2027",
           "next": "Antecedente nuevo de contraparte o elegibilidad para actualizar una de las ocho rutas de articulación P17.",
@@ -394,7 +523,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "dlVUv953"
+          "trello": "dlVUv953",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "c68b532e435e4c103eebeb2fc345af6a78268c4f",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0064",
@@ -408,7 +543,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "zfzWdq61"
+          "trello": "zfzWdq61",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "ec8ac2891b1835a4049bbc3ea87404038fbb64f3",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0065",
@@ -422,7 +563,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "72KYEnp0"
+          "trello": "72KYEnp0",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "5650f737f070d01ef2244a345fc9439610702ddb",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0066",
@@ -447,7 +594,13 @@
             }
           ],
           "priority": "P2",
-          "trello": "wxqchYxH"
+          "trello": "wxqchYxH",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "5ce7bea306963263af5710d79e3b44e3bf0c66f9",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         }
       ],
       "set": "dimao",
@@ -455,14 +608,18 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         },
         {
-          "label": "Mapa privado DIMAO",
-          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
-          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+          "label": "Expedientes de origen conciliados por código",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
+          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02",
+      "coverageStatus": "complete"
     },
     {
       "id": "ga-residuos",
@@ -476,7 +633,7 @@
       "items": [
         {
           "id": "GA-T-2026-0004",
-          "status": "planned",
+          "status": "waiting",
           "mode": "human",
           "title": "Visita técnica a centro de acopio",
           "next": "Confirmar la realización o reprogramación y su factibilidad en terreno.",
@@ -486,7 +643,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "4VccpJxX"
+          "trello": "4VccpJxX",
+          "sourceStatus": "esperando",
+          "sourceVersion": "05bfc1117d8969d76073e268eeb50fc6103e40a4",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-27",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0006",
@@ -500,7 +663,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P0",
-          "trello": "CnHTDvDk"
+          "trello": "CnHTDvDk",
+          "sourceStatus": "esperando",
+          "sourceVersion": "59636da528623e3972335ef10c04d5b93e900585",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-28",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0007",
@@ -514,7 +683,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P0",
-          "trello": "1FAUco0T"
+          "trello": "1FAUco0T",
+          "sourceStatus": "esperando",
+          "sourceVersion": "5cb7bcd0a5717cf8e0d7b7270df8e902b014f91d",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-28",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0010",
@@ -528,7 +703,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "JGUh6MZ3"
+          "trello": "JGUh6MZ3",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "64c655093330e5c9756a3f9c814cc4a79d0c2bb2",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0014",
@@ -542,7 +723,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "psa0NuFD"
+          "trello": "psa0NuFD",
+          "sourceStatus": "coordinado_pendiente_verificacion",
+          "sourceVersion": "fece7813b4df4407018f30212bca619accac7dba",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-28",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0018",
@@ -556,7 +743,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trelloState": "ambiguous"
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "863d3825cd86c76b7412b28eb47c560b9e6def3c",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trello": "nu9W623F",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0020",
@@ -570,7 +763,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trelloState": "ambiguous"
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "f8335a4fb7187a828c0ce4b4c4577b4243828f5e",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-11",
+          "trello": "uuRJOayi",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0021",
@@ -584,7 +783,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "CUkfKFZc"
+          "trello": "CUkfKFZc",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "c2df280e641e0117683f54c2316a4ba2f137fa94",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0025",
@@ -598,7 +803,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "Kq3WQR6m"
+          "trello": "Kq3WQR6m",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "a275b194e007f428ceddb2bc39fb7dbc9a8c5c60",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0029",
@@ -612,7 +823,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "oUFwxHYj"
+          "trello": "oUFwxHYj",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "df195eca069f5444bc3cec1df3a70fdd3c727717",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0030",
@@ -626,7 +843,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "WOvuKhDc"
+          "trello": "WOvuKhDc",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "56986593e3c882aa45f8c64efbc7682ab1c23f32",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0031",
@@ -640,7 +863,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "bjU7M7qA"
+          "trello": "bjU7M7qA",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "bb24859ad6123f71fa3152c401773556f1cb3be3",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0050",
@@ -654,7 +883,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "SGjep7Vu"
+          "trello": "SGjep7Vu",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "cd4cdca488870d26205b08391061fe025bada939",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-09",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0052",
@@ -668,7 +903,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "8KZBpnqC"
+          "trello": "8KZBpnqC",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "e6ccfeef4c9aa9761245c08bd3d989d18d7595cc",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0055",
@@ -682,7 +923,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P1",
-          "trello": "O4Qk04tE"
+          "trello": "O4Qk04tE",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "d5a679521673acf3735589f1fa2a2c4ec72f0f4d",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-26",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0057",
@@ -696,7 +943,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "JYvjzLKV"
+          "trello": "JYvjzLKV",
+          "sourceStatus": "coordinado_pendiente_verificacion",
+          "sourceVersion": "f4b10af38a4e37044a12d6e94d76b158b72a9591",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0068",
@@ -710,7 +963,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "ZeMVQKAA"
+          "trello": "ZeMVQKAA",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "c15f0feb9cf1966cc0d8f49bef871e170067bfc7",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0070",
@@ -724,7 +983,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "S84H15LB"
+          "trello": "S84H15LB",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "e64d8d38bc0a7e665612a74852b5ae064c0cd3ad",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0071",
@@ -738,7 +1003,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P1",
-          "trello": "nxIKU4KC"
+          "trello": "nxIKU4KC",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "7ee3596a5f5424a9d2e85690490854ee458de650",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0072",
@@ -752,7 +1023,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "sOEl5Gnh"
+          "trello": "sOEl5Gnh",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "435cdee2c178ba87c0f28247dcdadfd3b35149db",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0073",
@@ -766,7 +1043,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "i3aZuI7u"
+          "trello": "i3aZuI7u",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "55a51462f22bb01601fbcb38c77b1c99a81f3cbc",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0080",
@@ -780,7 +1063,13 @@
           "deadlineKind": "official",
           "subtasks": [],
           "priority": "P1",
-          "trello": "ZTLoExtw"
+          "trello": "ZTLoExtw",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "d6dbb2fb97d55bec1da2a51ef40bb5e3ecd92aa9",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-01",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0081",
@@ -794,7 +1083,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "I3Rxj2CH"
+          "trello": "I3Rxj2CH",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "3dd6cb06b3b56c863795cd4e0782759a163c1475",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-01",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0087",
@@ -808,7 +1103,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "T1VGPMbM"
+          "trello": "T1VGPMbM",
+          "sourceStatus": "esperando",
+          "sourceVersion": "13fac6bbcea54e2d053af96ab1e0c484604cbae3",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-05",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0094",
@@ -833,7 +1134,13 @@
             }
           ],
           "priority": "P1",
-          "trello": "FjzuIKxY"
+          "trello": "FjzuIKxY",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "f14bae211a8f5d6037da0f55a9075aa1a93f8598",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-24",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0098",
@@ -846,7 +1153,13 @@
           "deadline": "Editado 16-11-2026; sin plazo legal de producción histórica",
           "deadlineKind": "historical",
           "subtasks": [],
-          "priority": "P1"
+          "priority": "P1",
+          "sourceStatus": "completada",
+          "sourceVersion": "17f8019f26ece30fc0223bd2f8158a315e06ee39",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "trello": "hAZaHhnt",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0099",
@@ -860,7 +1173,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trello": "zjj4rINs"
+          "trello": "zjj4rINs",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "5b21bc2539946ef66a5de108386e7a5f15097427",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-19",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0103",
@@ -874,7 +1193,33 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P2",
-          "trello": "2lMKL1k3"
+          "trello": "2lMKL1k3",
+          "sourceStatus": "esperando",
+          "sourceVersion": "39f6068fbc26011ac21a883cf1458aa0c8990936",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-25",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0114",
+          "title": "DS 29 · revisar adecuación sanitaria de instalaciones",
+          "next": "La unidad competente verifica aplicabilidad, titularidad, autorizaciones y plazos de las instalaciones. Mantener separado el antecedente de reunión ya cerrado.",
+          "mode": "human",
+          "activity": "Regulación, planificación y valorización",
+          "deadline": "Control interno 04-12-2026; plazo normativo y aplicabilidad por validar.",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0114.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "46b143db1b14abbd22b100fd40d01c3f9ee89f8d",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "zEjTMyS5",
+          "trelloBasis": "canonical_task_id"
         }
       ],
       "set": "dimao",
@@ -882,19 +1227,23 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
-        },
-        {
-          "label": "Mapa privado DIMAO",
-          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
-          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         },
         {
           "label": "Continuidad técnica de residuos",
           "url": "https://github.com/germaquintana/Gestionresiduos_recoleta/blob/main/estado_proyecto.json",
           "version": "28cce9fe3e17b1f46a677009a09387ee52f1982b"
+        },
+        {
+          "label": "Expedientes de origen conciliados por código",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
+          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02",
+      "coverageStatus": "complete"
     },
     {
       "id": "ga-energia-agua",
@@ -918,7 +1267,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trelloState": "ambiguous"
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "7fdc0677f2ffd660fb710467f20c0abca5e53861",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trello": "ETq6LfJd",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0008",
@@ -948,7 +1303,13 @@
             }
           ],
           "priority": "P0",
-          "trelloState": "ambiguous"
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "155c052022f9a2b7326214dab485743b1d90d578",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-30",
+          "trello": "1CBTKuiT",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0023",
@@ -962,7 +1323,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "HHB1I80D"
+          "trello": "HHB1I80D",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "5fd600cc1e4ad21701615eb33280b6f7829de2ba",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-04",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0076",
@@ -976,7 +1343,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trello": "mUXCDWO6"
+          "trello": "mUXCDWO6",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "00551902aced3fcb0e0212e7cd51bb78e71b4799",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-04",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0077",
@@ -990,7 +1363,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "jDVBLans"
+          "trello": "jDVBLans",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "2aafff21c6e6c3c408747349cc6254f2e7805ab8",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0078",
@@ -1004,7 +1383,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "G2sGCA7G"
+          "trello": "G2sGCA7G",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "142be511975535bf4d825db7b3ebb823de5420e9",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0089",
@@ -1018,7 +1403,12 @@
           "deadlineKind": "official",
           "subtasks": [],
           "priority": "P0",
-          "trello": "jRYn66Lp"
+          "trello": "jRYn66Lp",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "ec18df151d1f9d1b79fa1643a9902b204247492d",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0097",
@@ -1031,7 +1421,11 @@
           "deadline": "Inicio 12-11-2026; sin plazo oficial; horizonte 2027–2035 propuesto",
           "deadlineKind": "unverified",
           "subtasks": [],
-          "priority": "P2"
+          "priority": "P2",
+          "sourceStatus": "en_planificacion",
+          "sourceVersion": "21c68e9a763f3dd336dfbad61c4b53753788cff5",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         }
       ],
       "set": "dimao",
@@ -1039,14 +1433,18 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         },
         {
-          "label": "Mapa privado DIMAO",
-          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
-          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+          "label": "Expedientes de origen conciliados por código",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
+          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02",
+      "coverageStatus": "complete"
     },
     {
       "id": "ga-territorio",
@@ -1061,16 +1459,22 @@
         {
           "id": "GA-T-2026-0016",
           "status": "review",
-          "mode": "condition",
-          "title": "Feria Escolar Comunal 24/11 — reconfirmar stand DIMAO/GIRO",
-          "next": "Acta, fotos u otro verificador de la Feria Escolar del 24-11 para incorporar el resultado efectivo.",
+          "mode": "human",
+          "title": "Feria Escolar Comunal 04/12 · reconfirmar stand DIMAO/GIRO",
+          "next": "Reconfirmar el stand para la fecha reprogramada al 04-12 09:00–13:00 y comprobar la participación de la contraparte. La fecha histórica 24-11 quedó superada; no se presume confirmación.",
           "activity": "Educación, participación y articulación",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0016.md",
-          "deadline": "24-11-2026 09:00–13:00 (evento)",
-          "deadlineKind": "internal",
+          "deadline": "04-12-2026 09:00–13:00, evento reprogramado; no plazo legal.",
+          "deadlineKind": "event",
           "subtasks": [],
           "priority": "P1",
-          "trello": "TofRI3CH"
+          "trello": "TofRI3CH",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "02d7458301df530eb482fdab408a031a3e094b9d",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0049",
@@ -1084,7 +1488,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "iNXxFc8b"
+          "trello": "iNXxFc8b",
+          "sourceStatus": "esperando",
+          "sourceVersion": "c30f356769196c674f3e8af8e0441b9ef5d3fda4",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0051",
@@ -1098,7 +1508,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P2",
-          "trello": "RdqRRLdj"
+          "trello": "RdqRRLdj",
+          "sourceStatus": "cerrado_para_gestion_ambiental",
+          "sourceVersion": "6c76b277ced4a4d54123b09e82205b08c6b369a8",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0053",
@@ -1112,7 +1528,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "Q6ClLzzP"
+          "trello": "Q6ClLzzP",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "efe92ef88bd17f12039c78230a9fe1dda275c2e1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0054",
@@ -1126,7 +1548,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "pSMxLrEP"
+          "trello": "pSMxLrEP",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "d0fe0a4ee288489143bd32e39464212286d8e3ef",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0056",
@@ -1140,7 +1568,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "Zf6I4ylP"
+          "trello": "Zf6I4ylP",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "060f56b2900d412ceeba1cc30fd5b01d94e555e0",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0058",
@@ -1154,7 +1588,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P0",
-          "trello": "tEgDxKmX"
+          "trello": "tEgDxKmX",
+          "sourceStatus": "completada",
+          "sourceVersion": "4974318b16b182931ce35fa8a47f0823108ce758",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0074",
@@ -1179,21 +1619,33 @@
             }
           ],
           "priority": "P1",
-          "trello": "gtzhokc0"
+          "trello": "gtzhokc0",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "f86082e7423cd59b158060ec37210ce52deac64b",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-20",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0075",
           "status": "waiting",
           "mode": "human",
-          "title": "Oficio GORE 4986 humedales — contraparte, iniciativas y respuesta por verificar",
-          "next": "Dirección define contraparte y verifica respuesta/recepción del oficio GORE de humedales.",
+          "title": "Humedales · oficios GORE 4986/5823 y anexo pendiente",
+          "next": "Reunir polígono y antecedentes de titularidad o administración acreditados con las unidades competentes; preparar el anexo requerido por el Oficio 5823 sin remitirlo. Mantener separado el seguimiento histórico del 4986.",
           "activity": "Arbolado, humedales y clima urbano",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0075.md",
-          "deadline": "23-10-2026 plazo externo, hora no acreditada; control 02-11",
-          "deadlineKind": "internal",
+          "deadline": "28-12-2026 sin hora, nuevo requerimiento del Oficio 5823; plazo 23-10 del 4986 conserva carácter histórico.",
+          "deadlineKind": "official",
           "subtasks": [],
           "priority": "P0",
-          "trello": "oRwNqHqq"
+          "trello": "oRwNqHqq",
+          "sourceStatus": "cumplimiento_por_verificar",
+          "sourceVersion": "d9c5861da239c0611aafd64e1e58678295803e77",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0082",
@@ -1207,7 +1659,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trelloState": "ambiguous"
+          "sourceStatus": "revision_humana_urgente",
+          "sourceVersion": "3da0a98f3ad4f69b4241dd553e68b4ec9a014fb9",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-04",
+          "trello": "fBpjdJGn",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0083",
@@ -1221,7 +1679,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "BYfepa2P"
+          "trello": "BYfepa2P",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "3e8ba7f0e2b74aac3acb30ca14672ac7097c803a",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-04",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0084",
@@ -1235,21 +1699,32 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "j7vXwAm4"
+          "trello": "j7vXwAm4",
+          "sourceStatus": "esperando_tercero_y_antecedentes",
+          "sourceVersion": "7bceb025d81309ee8a6bf551c8cec24f5469ff88",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-04",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0090",
-          "status": "review",
-          "mode": "human",
+          "status": "closed",
+          "mode": "na",
           "title": "Participar en Comité Intersectorial de Promoción de la Salud",
-          "next": "La representación municipal y sus actuaciones ante el comité corresponden a las personas designadas.",
+          "next": "Gestión inicial cerrada por decisión humana: la designación fue recibida. No hay convocatoria posterior acreditada; no inferir asistencia ni abrir seguimiento sin señal nueva.",
           "activity": "Educación, participación y articulación",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0090.md",
           "deadline": "12-11-2026 11:23 (seguimiento operativo)",
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "gYTqS5RD"
+          "trello": "gYTqS5RD",
+          "sourceStatus": "completada",
+          "sourceVersion": "bfaf8d60cd1fbfe6a0d4e8067b405886d4cc8f2f",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0091",
@@ -1263,7 +1738,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trello": "a9z6OMYM"
+          "trello": "a9z6OMYM",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "d38fe423aff4c4e1193bc303f3e395b7bc293729",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0093",
@@ -1277,7 +1758,93 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "6XpIB8ZZ"
+          "trello": "6XpIB8ZZ",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "c9dfcc22bc7c8143167e7226a61e71218603e1a5",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0105",
+          "title": "Congreso Barrial · coordinación DIMAO de segunda etapa",
+          "next": "Revisar disponibilidad, acuerdos y coordinación de Dirección; resolver los cruces de agenda de los hitos 02/03/05-12. No se presume asistencia.",
+          "mode": "human",
+          "activity": "Educación, participación y articulación",
+          "deadline": "Hitos 02/03/05-12-2026; son eventos y coordinación, sin plazo legal acreditado.",
+          "deadlineKind": "event",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0105.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "ce13cebe5efef671c2e66ae1e4cf5a2ff41a35c1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "EuGKtNJf",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0107",
+          "title": "Oficio GORE 5791 · verificar recepción de bosque de bolsillo",
+          "next": "Verificar con las unidades competentes acta de recepción, coordinación y responsabilidades de custodia y mantención. La falta de respaldo localizado no prueba que la recepción no ocurrió.",
+          "mode": "human",
+          "activity": "Arbolado, humedales y clima urbano",
+          "deadline": "27-11 recepción programada; 03-12-2026 término contractual documentado. Vigencia y cumplimiento por comprobar.",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P0",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0107.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "b1d2b42e599a3f94a69914011e608a7cbefd8795",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "F4xoBkTz",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0109",
+          "title": "Feria Integral 10/12 · confirmar stand",
+          "next": "La unidad competente decide la participación y, si corresponde, confirma el stand con su programa. Es distinta de la Feria Escolar Comunal del 04-12.",
+          "mode": "human",
+          "activity": "Educación, participación y articulación",
+          "deadline": "Confirmación solicitada hasta 04-12-2026, sin hora; evento 10-12 09:00–12:30.",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0109.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "9799bdb3c6c55f6297af028a5cc9a0a1a425621d",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "hp3FCaWS",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0112",
+          "title": "Memo 148 · cuidado infantil en actividades comunitarias",
+          "next": "Verificar aplicabilidad y coordinación competente para próximas actividades. Recursos, ejecución y compromisos requieren sus decisiones y evidencias.",
+          "mode": "human",
+          "activity": "Educación, participación y articulación",
+          "deadline": "Sin fecha oficial específica; control interno 02-12-2026.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0112.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "635918609bba6c56e4122b8a0e32e818ebbb924b",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "qjIRmwHU",
+          "trelloBasis": "canonical_task_id"
         }
       ],
       "set": "dimao",
@@ -1285,14 +1852,18 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
+          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         },
         {
-          "label": "Mapa privado DIMAO",
-          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
-          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+          "label": "Expedientes de origen conciliados por código",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
+          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02",
+      "coverageStatus": "complete"
     },
     {
       "id": "ga-control",
@@ -1327,11 +1898,17 @@
             }
           ],
           "priority": "P0",
-          "trello": "moEmDhQf"
+          "trello": "moEmDhQf",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "1a4cd4711068931d4aad073ce25003d8ea70300a",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0009",
-          "status": "waiting",
+          "status": "review",
           "mode": "condition",
           "title": "Transparencia — acceso a diez documentos",
           "next": "Originales y autorización de Transparencia para conciliar cifras y accesibilidad de diez documentos.",
@@ -1341,7 +1918,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "8eD9XLLv"
+          "trello": "8eD9XLLv",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "edf4051c23687c521b17bd0cd2119d36ee9e04a7",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-27",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0011",
@@ -1355,7 +1938,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P0",
-          "trello": "ABCEW7FK"
+          "trello": "ABCEW7FK",
+          "sourceStatus": "completada",
+          "sourceVersion": "a49a1c28e0f9ad4c2c599cd9444b5a363aa0a56e",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0012",
@@ -1369,7 +1958,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "TVRKsqUb"
+          "trello": "TVRKsqUb",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "edd4a0f169ce33e4c90d9f90eb580207262844b1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0013",
@@ -1383,7 +1978,13 @@
           "deadlineKind": "official",
           "subtasks": [],
           "priority": "P0",
-          "trello": "1BLo8hrR"
+          "trello": "1BLo8hrR",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "9042411a1b7da3fdee901ab975adf668b8e82ffd",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-16",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0015",
@@ -1397,7 +1998,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P0",
-          "trello": "uw8FPc32"
+          "trello": "uw8FPc32",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "ad23d4d350b1192cfd2e2b1ba743e3fdca3b03e1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-28",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0017",
@@ -1411,7 +2018,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trelloState": "ambiguous"
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "3f1eb8eafe7b985f48d61115413081d26825b5db",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-24",
+          "trello": "YUR0qfVU",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0022",
@@ -1425,7 +2038,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "atTIksyE"
+          "trello": "atTIksyE",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "a9ae7630bce8d8e7d624ec2a4d79df426fb370c2",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0024",
@@ -1439,7 +2058,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trello": "Y8xthFo4"
+          "trello": "Y8xthFo4",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "8fb8248d017a1a1e8f12fc282ff9486bad797556",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0067",
@@ -1453,7 +2078,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "TiPGh6QO"
+          "trello": "TiPGh6QO",
+          "sourceStatus": "en_planificacion",
+          "sourceVersion": "d14417fee8a169e9238eafcfac6ca42e4352ec79",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-25",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0092",
@@ -1467,7 +2098,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P0",
-          "trello": "pPAuWxFT"
+          "trello": "pPAuWxFT",
+          "sourceStatus": "cerrada",
+          "sourceVersion": "1808cb6df73c3e8331e90267c5e86ca51a122307",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0095",
@@ -1481,7 +2118,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P0",
-          "trello": "gmNEYk0m"
+          "trello": "gmNEYk0m",
+          "sourceStatus": "en_ejecucion_espera_validacion_humana",
+          "sourceVersion": "34e1d45c18290c4bfde2c3bdb95f9c6b3b24bcbe",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0096",
@@ -1495,7 +2138,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "mKFMNFZs"
+          "trello": "mKFMNFZs",
+          "sourceStatus": "cerrada",
+          "sourceVersion": "92c9308859b1393d6d277d14801aa4479aa3ed78",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-11",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0102",
@@ -1508,7 +2157,54 @@
           "deadline": "22-12-2026 oficial al solicitante, sin hora; plazo interno 13 días hábiles",
           "deadlineKind": "internal",
           "subtasks": [],
-          "priority": "P1"
+          "priority": "P1",
+          "sourceStatus": "cerrada",
+          "sourceVersion": "175e05b12c63535bc301fdfff7fbd9d1333a93d3",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-26",
+          "trello": "C6VmTJYD",
+          "trelloBasis": "canonical_task_and_card_read"
+        },
+        {
+          "id": "GA-T-2026-0111",
+          "title": "Memo 367/2026 · verificar enlaces de Transparencia Activa",
+          "next": "Comprobar la remisión ya registrada y la aceptación del enlace funcional por la unidad competente. Conservar cerrado el expediente anterior de Transparencia Activa.",
+          "mode": "human",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "deadline": "30-11 sin hora; firma y remisión posteriores registradas. No se concluye incumplimiento por ese desfase.",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P0",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0111.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "4c69b837293ba6f9b68726c3acf89131f3aeb5a7",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "fLidkhhN",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0118",
+          "title": "Sistema de gestión de solicitudes de Transparencia (SAI)",
+          "next": "Recibir el traspaso pendiente y conciliar folios, plazos, expedientes y responsables con los registros existentes. Definir el PMV sin reabrir cierres ni duplicar casos.",
+          "mode": "condition",
+          "activity": "Obligaciones, transparencia y remisiones",
+          "deadline": "04-12-2026 control interno propuesto; sin plazo oficial acreditado.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0118.md",
+          "status": "waiting",
+          "sourceStatus": "esperando",
+          "sourceVersion": "3a6696d078968f2b3c785fe383d894ed2614c93e",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "PC891yfa",
+          "trelloBasis": "canonical_task_id"
         }
       ],
       "set": "dimao",
@@ -1516,19 +2212,23 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
-        },
-        {
-          "label": "Mapa privado DIMAO",
-          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
-          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         },
         {
           "label": "Estado técnico de Derechos de Aseo",
           "url": "https://github.com/germaquintana/derechosdeaseo_auditoria/blob/main/estado_proyecto.json",
           "version": "7f17de290695a4c6227ae9116220b853e8f64fb7"
+        },
+        {
+          "label": "Expedientes de origen conciliados por código",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
+          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02",
+      "coverageStatus": "complete"
     },
     {
       "id": "ga-gestion",
@@ -1552,7 +2252,12 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P0",
-          "trelloState": "ambiguous"
+          "trelloState": "ambiguous",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "aebfaadd725651aebffbcf2ac553169d942cfe3c",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-02"
         },
         {
           "id": "GA-T-2026-0005",
@@ -1566,7 +2271,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "H9snRCyL"
+          "trello": "H9snRCyL",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "4b3a7e839bcb49437d94a9824a0713ebf5e41b6e",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-10",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0019",
@@ -1580,7 +2291,13 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P1",
-          "trello": "2XIgcvvx"
+          "trello": "2XIgcvvx",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "d8f644d5a2bb69bde4ac070b665e8d5f22ca13a5",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0026",
@@ -1594,7 +2311,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trelloState": "ambiguous"
+          "sourceStatus": "en_ejecucion_automatizada",
+          "sourceVersion": "cad9e0c6a1c3b9992344dd0d693bc942b290b453",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-21",
+          "trello": "NrMDB3bE",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0027",
@@ -1608,14 +2331,20 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "kxNeUkli"
+          "trello": "kxNeUkli",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "006cc96add929bfe068de926fba3a50ec8759e4b",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-29",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0028",
           "status": "review",
           "mode": "auto",
           "title": "Constancias de horas extra y flujo digital",
-          "next": "Probar el flujo con casos ficticios de constancia pagada, compensada y recepción posterior al corte interno. Reutilizar el control existente y dejar días 7/22 pendientes de confirmación primaria. Las nóminas, asistencia, firma, presentación y pago quedan fuera.",
+          "next": "Desarrollar el PMV solicitado: verificar el procedimiento original y probar tres casos sintéticos, reutilizando el registro y flujo existentes. La nueva solicitud no acredita implementación; firma, presentación y pago conservan intervención humana.",
           "activity": "Capacidad, gestión presupuestaria y operación",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0028.md",
           "deadline": "Corte interno recurrente día 3; 7/22 por validar en memo",
@@ -1638,7 +2367,13 @@
             }
           ],
           "priority": "P1",
-          "trello": "jZQCzoHr"
+          "trello": "jZQCzoHr",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "073ff976dfaba20df8b8189fef1d7c0770c80598",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0069",
@@ -1652,7 +2387,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trelloState": "ambiguous"
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "49ade49a1a7b18411b585db55eb455ccce60c630",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-30",
+          "trello": "ZqDbLVBr",
+          "trelloBasis": "canonical_task_and_card_read"
         },
         {
           "id": "GA-T-2026-0079",
@@ -1666,7 +2407,13 @@
           "deadlineKind": "historical",
           "subtasks": [],
           "priority": "P2",
-          "trello": "p0tULcHx"
+          "trello": "p0tULcHx",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "c10bd70fcc1f95c65c9da9ca3ab3478acd23c96c",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-10-31",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0085",
@@ -1680,7 +2427,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P2",
-          "trello": "CGB9bf2d"
+          "trello": "CGB9bf2d",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "17a8a897e1c1c0bb2ab4fffaa17c3bbf0334b644",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-05",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0086",
@@ -1694,21 +2447,32 @@
           "deadlineKind": "internal",
           "subtasks": [],
           "priority": "P2",
-          "trello": "heQGeYTb"
+          "trello": "heQGeYTb",
+          "sourceStatus": "esperando",
+          "sourceVersion": "16ce9919d99f0b846fa194c77623706e848e1d83",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-13",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0088",
           "status": "review",
           "mode": "human",
           "title": "Confirmar PAC 2027 y designación DIMAO",
-          "next": "DAF confirma la convocatoria y DIMAO designa titular o suplente del PAC 2027.",
+          "next": "Verificar avance del PAC departamental solicitado por Dirección, designación y eventual remisión. Confirmar el plazo real y conservar las fechas históricas en conflicto como tales.",
           "activity": "Capacidad, gestión presupuestaria y operación",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0088.md",
           "deadline": "12-11-2026 15:30 (POR CONFIRMAR; conflicto con invitación 18-11)",
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P1",
-          "trello": "TpZDmW6g"
+          "trello": "TpZDmW6g",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "930d5a80c0d0723e6e4d33422ac08f6536676ad5",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0100",
@@ -1722,7 +2486,13 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P2",
-          "trello": "UOkRa68y"
+          "trello": "UOkRa68y",
+          "sourceStatus": "en_planificacion",
+          "sourceVersion": "ed9f732066e64c531f1e891f589755900c06f4e8",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-20",
+          "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0101",
@@ -1736,7 +2506,193 @@
           "deadlineKind": "unverified",
           "subtasks": [],
           "priority": "P2",
-          "trello": "FOwBTKgH"
+          "trello": "FOwBTKgH",
+          "sourceStatus": "esperando",
+          "sourceVersion": "26a8549fea1bfe01fe305f686e582b30b016122a",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-11-23",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0104",
+          "title": "Memo 379/2026 · revisión de pertinencia GA cerrada",
+          "next": "Sin acción activa para este aviso. La rectificación conserva la decisión humana; solo una señal material nueva justifica revisar su pertinencia.",
+          "mode": "na",
+          "activity": "Coordinación interna",
+          "deadline": "30-11 histórico; control del 02-12 retirado por rectificación.",
+          "deadlineKind": "historical",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0104.md",
+          "status": "closed",
+          "sourceStatus": "cerrada",
+          "sourceVersion": "0debcdfdc93c61ba2301a32579c7379ddd740d61",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "Tu6XYh1v",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0106",
+          "title": "Ord. 151/201 · control de CDP y cierre presupuestario",
+          "next": "Inventariar CDP propios, saldos, acto o proceso y constancias con la unidad competente. La continuidad requiere su decisión; no crear ni aprobar CDP desde el tablero.",
+          "mode": "human",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "deadline": "15-12 según tarjeta del Ord.151, por contrastar; rebaja al 31-12 según registro del Ord.201.",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0106.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "a68cf451fdf972d3d83eefa663eed022d3bfede9",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "252FdvS4",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0108",
+          "title": "Probidad 2026 · verificar cumplimiento y regularización",
+          "next": "Comprobar por el canal competente la aplicabilidad y las constancias requeridas, sin publicar nóminas ni inferir incumplimiento.",
+          "mode": "human",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "deadline": "30-11-2026 plazo administrativo comunicado, sin hora; control 02-12. Cumplimiento por verificar.",
+          "deadlineKind": "official",
+          "subtasks": [],
+          "priority": "P0",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0108.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "44bbedcd74696838ce8c65f713002d6c4c2444a1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "r1LMSEOI",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0110",
+          "title": "Formalizar informe de recuperación de bienes",
+          "next": "Verificar versión, revisión y firma competente del informe ya remitido. La remisión no acredita firma; evitar duplicar el informe o sus casos.",
+          "mode": "human",
+          "activity": "Coordinación interna",
+          "deadline": "Sin plazo explícito; control interno 02-12-2026.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0110.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "e315cee3b73eae6e4bc9b0589ae65d2abad7e7ae",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "WOzBv8I9",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0113",
+          "title": "Providencia 3275 · coordinación de custodia y retiro de bienes",
+          "next": "Confirmar unidad custodio, competencia y coordinación del retiro. No disponer bienes ni tratarlos como residuos por esta referencia.",
+          "mode": "human",
+          "activity": "Coordinación interna",
+          "deadline": "Sin plazo explícito; control interno 03-12-2026.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0113.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "a0c56f074758d34d472152e5e182c15af4bb2db1",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "gSzkO52F",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0115",
+          "title": "Plan de Acción DIMAO 2027 · consolidar entrega ambiental",
+          "next": "Revisar alcance solicitado y consolidar líneas, actividades y recursos con los instrumentos existentes. Resolver la coordinación horaria y validar la entrega con Dirección.",
+          "mode": "human",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "deadline": "11-12-2026 12:00–13:00, hito; seguimiento 02-12 15:30–16:30.",
+          "deadlineKind": "event",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0115.md",
+          "status": "review",
+          "sourceStatus": "revision_humana",
+          "sourceVersion": "11aebfeca17fcf670e7452e1ad0243c9dd623a99",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "v4WIaBnU",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0116",
+          "title": "CERI · análisis de bitácoras de la Central de Radios 2025",
+          "next": "Obtener acceso institucional a la fuente y confirmar alcance del encargo. Después inventariar archivos, períodos y variables; el análisis no se acredita sin acceso.",
+          "mode": "condition",
+          "activity": "Coordinación interna",
+          "deadline": "03-12-2026 control interno propuesto; sin plazo oficial acreditado.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0116.md",
+          "status": "waiting",
+          "sourceStatus": "esperando",
+          "sourceVersion": "686741d1c3c964c4acda3a7d88eded812540bb79",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "YSGQqdN4",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0117",
+          "title": "Remisión administrativa de contrato · preparar borrador",
+          "next": "Falta el documento inequívoco. Localizar la versión autorizada y preparar un borrador privado con el adjunto correcto para revisión humana; no se considera listo ni enviado.",
+          "mode": "condition",
+          "activity": "Capacidad, gestión presupuestaria y operación",
+          "deadline": "03-12-2026 control interno propuesto; sin plazo oficial acreditado.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P1",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0117.md",
+          "status": "waiting",
+          "sourceStatus": "esperando",
+          "sourceVersion": "e0ed7526388af3ca3a8f414b430cd552e84a641a",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "bE8rgyRC",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0119",
+          "title": "Gestión ambiental del Mercado Diego Silva",
+          "next": "Identificar administración, custodios y antecedentes; delimitar alcance y línea base antes de planificar actuaciones. La modalidad y el encuadre definitivo requieren evaluación.",
+          "mode": "unknown",
+          "activity": "Coordinación interna",
+          "deadline": "09-12-2026 control interno propuesto; sin plazo oficial acreditado.",
+          "deadlineKind": "internal",
+          "subtasks": [],
+          "priority": "P2",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0119.md",
+          "status": "planned",
+          "sourceStatus": "en_planificacion",
+          "sourceVersion": "dbb56527e57bbd76153f602676e9189e3251d7b3",
+          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
+          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceUpdated": "2026-12-02",
+          "trello": "qyQoThpD",
+          "trelloBasis": "canonical_task_id"
         }
       ],
       "set": "dimao",
@@ -1744,19 +2700,23 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "a6e7a2740e8251bff441df84570895541bf8d637"
-        },
-        {
-          "label": "Mapa privado DIMAO",
-          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/02_PRODUCTOS/MAPA_ESTRATEGICO_TRABAJO_DIMAO_2026-12-01.md",
-          "version": "1bb9549547d6eecde7a15641b2babaabb6c2b2c3"
+          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         },
         {
           "label": "Observatorio de compras",
           "url": "https://github.com/germaquintana/mercadopublico_busqueda/blob/main/estado_proyecto.json",
           "version": "e281bdd7382e1c4858ea23d9e61dea930155f86f"
+        },
+        {
+          "label": "Expedientes de origen conciliados por código",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
+          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02",
+      "coverageStatus": "complete"
     },
     {
       "id": "congreso",
@@ -1840,7 +2800,10 @@
           "url": "https://github.com/germaquintana/congresobarrial/blob/main/estado_proyecto.json",
           "version": "4a57c02da656204b5e99b3dc5c235ef4ff08383c"
         }
-      ]
+      ],
+      "coverageStatus": "complete",
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02"
     },
     {
       "id": "ical",
@@ -2027,7 +2990,10 @@
           "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/estado_proyecto.json",
           "version": "7a9e907dc41aa27e16f6a71cf03afad2fcc2c5d2"
         }
-      ]
+      ],
+      "coverageStatus": "complete",
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02"
     },
     {
       "id": "tecnica",
@@ -2159,7 +3125,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
           "version": "669c173e3f52c4b9fe6612eee98a8054b5c2336e"
         }
-      ]
+      ],
+      "coverageStatus": "complete",
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02"
     },
     {
       "id": "formacion",
@@ -2176,12 +3145,15 @@
           "status": "active",
           "mode": "human",
           "title": "#21 Manual y ensayo",
-          "next": "En curso: versión de trabajo mejorada disponible; ensayo con participante pendiente",
+          "next": "Revisar el piloto metodológico propuesto sobre Mercado Público y realizar el ensayo con una persona principiante. Conservar el manual vigente y los insumos bajo custodia autorizada; no se presume ejecución del piloto.",
           "activity": "Manual y ejercicios",
           "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/21",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceVersion": "2026-11-21T18:46:11Z",
+          "sourceStatus": "open",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "FOR-02",
@@ -2204,19 +3176,25 @@
               "mode": "human",
               "status": "Pendiente"
             }
-          ]
+          ],
+          "sourceVersion": "2026-11-20T15:00:22Z",
+          "sourceStatus": "open",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "FOR-03",
           "status": "planned",
           "mode": "human",
           "title": "#23 Acompañamiento 7/14/30",
-          "next": "Planificado: crear pauta de prueba y coordinar con personas autorizadas",
+          "next": "Coordinar humanamente una primera sesión voluntaria sobre el diseño de acompañamiento ya disponible; ratificar participantes, permisos y fechas antes de realizarla.",
           "activity": "Acompañamiento y evaluación",
           "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/23",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceVersion": "2026-11-09T20:39:12Z",
+          "sourceStatus": "open",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "ISSUE-15",
@@ -2228,7 +3206,10 @@
           "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/15",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceVersion": "2026-11-03T15:19:01Z",
+          "sourceStatus": "open",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         }
       ],
       "sources": [
@@ -2236,8 +3217,16 @@
           "label": "Cartera de formación",
           "url": "https://github.com/germaquintana/Capacidadesinformaticas/blob/main/gestion/CARTERA_TAREAS_FORMACION.md",
           "version": "71b7ee178a1b8ee03399b7b16aa36bb7c5f94790"
+        },
+        {
+          "label": "Issues operativas y archivo histórico",
+          "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues",
+          "version": "Consulta 02-12-2026; versiones por registro"
         }
-      ]
+      ],
+      "coverageStatus": "complete",
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02"
     },
     {
       "id": "celula",
@@ -2259,7 +3248,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Pendiente",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-02",
@@ -2271,7 +3263,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Pendiente",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-03",
@@ -2283,7 +3278,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Pendiente",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-04",
@@ -2295,7 +3293,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Propuesta",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-05",
@@ -2307,7 +3308,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Propuesta",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-06",
@@ -2319,7 +3323,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Pendiente",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-07",
@@ -2331,7 +3338,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "En preparación",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "TF-08",
@@ -2343,7 +3353,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "Permanente",
+          "sourceVersion": "plan-v0.1@2026-10-30T15:43:39.452Z",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         }
       ],
       "sources": [
@@ -2352,7 +3365,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-celula",
           "version": "6153addc2f9922f0ac953e2a0b3d87af83aba764"
         }
-      ]
+      ],
+      "coverageStatus": "complete",
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-10-30"
     },
     {
       "id": "tienda",
@@ -2383,7 +3399,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#linea-tienda",
           "version": "6153addc2f9922f0ac953e2a0b3d87af83aba764"
         }
-      ]
+      ],
+      "coverageStatus": "no_base",
+      "checkedAt": null,
+      "dataCut": "2026-12-01"
     },
     {
       "id": "cola",
@@ -2399,25 +3418,31 @@
           "id": "MT-W-2026-0003",
           "status": "planned",
           "mode": "auto",
-          "title": "DIMAO — trabajo/normalización: newsletter GA-T-0056",
+          "title": "DIMAO — trabajo/normalización: newsletter GA-T-0056 (P2 sujeto a P0)",
           "next": "Consultar el puntero y validar el origen competente.",
           "activity": "Despacho y selección",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready_subject_to_source",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0004",
           "status": "planned",
           "mode": "auto",
-          "title": "DIMAO — captura incremental de UN correo real",
-          "next": "Consultar el puntero y validar el origen competente.",
+          "title": "DIMAO — captura y conciliación incremental de correo institucional",
+          "next": "Contrastar descubrimiento genérico e incorporaciones reales de correo con el registro y las ejecuciones de origen. La presencia de este puntero no acredita cobertura completa del buzón.",
           "activity": "Despacho y selección",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready_subject_to_source",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0001",
@@ -2429,7 +3454,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "completed",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0002",
@@ -2441,7 +3469,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready_subject_to_source",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0005",
@@ -2453,7 +3484,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready_subject_to_source_lock",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0006",
@@ -2465,19 +3499,25 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "waiting_human",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0007",
           "status": "waiting",
           "mode": "condition",
           "title": "Continuidad conciliación documental de residuos",
-          "next": "Consultar el puntero y validar el origen competente.",
+          "next": "Falta la fuente exigida por el origen. Revalidar ese insumo antes de despachar una unidad.",
           "activity": "Despacho y selección",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "blocked_missing_source",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0008",
@@ -2489,19 +3529,25 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "waiting_human",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0009",
           "status": "planned",
           "mode": "condition",
-          "title": "Calidad B09 — revisión diaria por delta",
+          "title": "Calidad B09 — revisión diaria por delta (desde 07:00 Chile)",
           "next": "Consultar el puntero y validar el origen competente.",
           "activity": "Despacho y selección",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0010",
@@ -2513,7 +3559,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready_subject_to_source",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0011",
@@ -2525,7 +3574,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "completed",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0012",
@@ -2537,7 +3589,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "completed",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0013",
@@ -2549,19 +3604,25 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "waiting_human",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0014",
           "status": "closed",
           "mode": "na",
-          "title": "Piloto técnico FOR-02 de validación ficticia",
+          "title": "Piloto técnico FOR-02 de validación ficticia (una ejecución)",
           "next": "Sin próxima acción activa en el corte.",
           "activity": "Evidencia cerrada",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "completed",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0015",
@@ -2573,7 +3634,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "completed",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         },
         {
           "id": "MT-W-2026-0016",
@@ -2585,7 +3649,10 @@
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
           "deadline": "",
           "deadlineKind": "unknown",
-          "subtasks": []
+          "subtasks": [],
+          "sourceStatus": "ready_subject_to_source",
+          "sourceVersion": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+          "checkedAt": "2026-12-02T16:15:15-03:00"
         }
       ],
       "referenceSet": true,
@@ -2593,14 +3660,673 @@
         {
           "label": "Cola federada",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
-          "version": "be36d4b81a81ca93a6aa3d5fe9bbd3cc45506400"
+          "version": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6"
         },
         {
           "label": "Entrada de ejecución",
           "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/EJECUTAR.md",
-          "version": "a14e0200949c75c3ac9728a5c8b25e183d3b1443"
+          "version": "9aec2105ff95ac7dc5bf686dcfe75f99565183f7"
         }
-      ]
+      ],
+      "coverageStatus": "complete",
+      "checkedAt": "2026-12-02T16:15:15-03:00",
+      "dataCut": "2026-12-02"
     }
-  ]
+  ],
+  "archive": [
+    {
+      "id": "ISSUE-20",
+      "title": "Clasificar proyectos propuestos y enviar instrucciones individuales",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/20",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:11:06Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-19",
+      "title": "Completar M08 proyecto integrador",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/19",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:19:11Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-18",
+      "title": "Completar M07 privacidad y ética",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/18",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:19:09Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-17",
+      "title": "Completar M05 análisis de datos e IA",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/17",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:19:05Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-16",
+      "title": "Completar M02 productividad y colaboración",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/16",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:19:03Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-14",
+      "title": "Impartir laboratorio de proyectos individuales",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/14",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:11:04Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-13",
+      "title": "Abrir sala y realizar verificación preinicio",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/13",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:57Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-12",
+      "title": "Ensayo ABP con rutas A/B/C/D y prueba de plataforma",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/12",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:11:01Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-11",
+      "title": "Validar ficha personal ABP, ejemplos y rúbrica de resultados",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/11",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:10:39Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-10",
+      "title": "Revisar y distribuir presentación ABP de 16 láminas",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/10",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:10:37Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-9",
+      "title": "Revisar M06 ciberseguridad y simulación defensiva",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/9",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:48Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-8",
+      "title": "Revisar M03 investigación y enlaces de fuentes",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/8",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:46Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-7",
+      "title": "Revisar M04 IA y verificar ejercicios de prompting",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/7",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:44Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-6",
+      "title": "Revisar M01 fundamentos y preparar demostración",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/6",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:42Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-5",
+      "title": "Enviar instrucciones y recordatorio final a confirmados",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/5",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:36Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-4",
+      "title": "Definir plataforma, crear enlace seguro y probar acceso",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/4",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:33Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-3",
+      "title": "Confirmar inscripciones y propuestas de proyecto (RSVP)",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/3",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:10:34Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-2",
+      "title": "Aprobar y enviar convocatoria con formulario de proyecto",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/2",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T17:10:32Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    },
+    {
+      "id": "ISSUE-1",
+      "title": "Aprobar coordinación, facilitación, público y lista de invitados",
+      "status": "unknown",
+      "mode": "unknown",
+      "next": "Registro histórico fuera de la cartera formativa actual. Revisar pertinencia y estado en el origen antes de reactivar trabajo; la issue permanece abierta en GitHub.",
+      "activity": "Archivo de preparación del taller",
+      "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues/1",
+      "deadline": "Preparación histórica; vigencia y fecha de trabajo por ratificar.",
+      "deadlineKind": "historical",
+      "subtasks": [],
+      "line": "formacion",
+      "scope": "formacion",
+      "archived": true,
+      "sourceStatus": "open",
+      "sourceVersion": "2026-11-03T15:18:27Z",
+      "checkedAt": "2026-12-02T16:15:15-03:00"
+    }
+  ],
+  "coverage": {
+    "checkedAt": "2026-12-02T16:15:15-03:00",
+    "sources": [
+      {
+        "id": "dimao",
+        "label": "DIMAO",
+        "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
+        "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+        "expectedIds": [
+          "GA-T-2026-0001",
+          "GA-T-2026-0002",
+          "GA-T-2026-0003",
+          "GA-T-2026-0004",
+          "GA-T-2026-0005",
+          "GA-T-2026-0006",
+          "GA-T-2026-0007",
+          "GA-T-2026-0008",
+          "GA-T-2026-0009",
+          "GA-T-2026-0010",
+          "GA-T-2026-0011",
+          "GA-T-2026-0012",
+          "GA-T-2026-0013",
+          "GA-T-2026-0014",
+          "GA-T-2026-0015",
+          "GA-T-2026-0016",
+          "GA-T-2026-0017",
+          "GA-T-2026-0018",
+          "GA-T-2026-0019",
+          "GA-T-2026-0020",
+          "GA-T-2026-0021",
+          "GA-T-2026-0022",
+          "GA-T-2026-0023",
+          "GA-T-2026-0024",
+          "GA-T-2026-0025",
+          "GA-T-2026-0026",
+          "GA-T-2026-0027",
+          "GA-T-2026-0028",
+          "GA-T-2026-0029",
+          "GA-T-2026-0030",
+          "GA-T-2026-0031",
+          "GA-T-2026-0032",
+          "GA-T-2026-0033",
+          "GA-T-2026-0034",
+          "GA-T-2026-0035",
+          "GA-T-2026-0036",
+          "GA-T-2026-0037",
+          "GA-T-2026-0038",
+          "GA-T-2026-0039",
+          "GA-T-2026-0040",
+          "GA-T-2026-0041",
+          "GA-T-2026-0042",
+          "GA-T-2026-0043",
+          "GA-T-2026-0044",
+          "GA-T-2026-0045",
+          "GA-T-2026-0046",
+          "GA-T-2026-0047",
+          "GA-T-2026-0048",
+          "GA-T-2026-0049",
+          "GA-T-2026-0050",
+          "GA-T-2026-0051",
+          "GA-T-2026-0052",
+          "GA-T-2026-0053",
+          "GA-T-2026-0054",
+          "GA-T-2026-0055",
+          "GA-T-2026-0056",
+          "GA-T-2026-0057",
+          "GA-T-2026-0058",
+          "GA-T-2026-0059",
+          "GA-T-2026-0060",
+          "GA-T-2026-0061",
+          "GA-T-2026-0062",
+          "GA-T-2026-0063",
+          "GA-T-2026-0064",
+          "GA-T-2026-0065",
+          "GA-T-2026-0066",
+          "GA-T-2026-0067",
+          "GA-T-2026-0068",
+          "GA-T-2026-0069",
+          "GA-T-2026-0070",
+          "GA-T-2026-0071",
+          "GA-T-2026-0072",
+          "GA-T-2026-0073",
+          "GA-T-2026-0074",
+          "GA-T-2026-0075",
+          "GA-T-2026-0076",
+          "GA-T-2026-0077",
+          "GA-T-2026-0078",
+          "GA-T-2026-0079",
+          "GA-T-2026-0080",
+          "GA-T-2026-0081",
+          "GA-T-2026-0082",
+          "GA-T-2026-0083",
+          "GA-T-2026-0084",
+          "GA-T-2026-0085",
+          "GA-T-2026-0086",
+          "GA-T-2026-0087",
+          "GA-T-2026-0088",
+          "GA-T-2026-0089",
+          "GA-T-2026-0090",
+          "GA-T-2026-0091",
+          "GA-T-2026-0092",
+          "GA-T-2026-0093",
+          "GA-T-2026-0094",
+          "GA-T-2026-0095",
+          "GA-T-2026-0096",
+          "GA-T-2026-0097",
+          "GA-T-2026-0098",
+          "GA-T-2026-0099",
+          "GA-T-2026-0100",
+          "GA-T-2026-0101",
+          "GA-T-2026-0102",
+          "GA-T-2026-0103",
+          "GA-T-2026-0104",
+          "GA-T-2026-0105",
+          "GA-T-2026-0106",
+          "GA-T-2026-0107",
+          "GA-T-2026-0108",
+          "GA-T-2026-0109",
+          "GA-T-2026-0110",
+          "GA-T-2026-0111",
+          "GA-T-2026-0112",
+          "GA-T-2026-0113",
+          "GA-T-2026-0114",
+          "GA-T-2026-0115",
+          "GA-T-2026-0116",
+          "GA-T-2026-0117",
+          "GA-T-2026-0118",
+          "GA-T-2026-0119"
+        ],
+        "sourceCount": 119,
+        "projectedCount": 119,
+        "status": "complete",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "Índice y 119 expedientes leídos a un mismo commit. En discrepancia de estado prevalece el expediente; la lectura no acredita actuaciones externas."
+      },
+      {
+        "id": "congreso",
+        "label": "Congreso Barrial",
+        "url": "https://github.com/germaquintana/congresobarrial/blob/main/00_SISTEMA/COLA_TRABAJO_COMPARTIDA_V1.json",
+        "version": "46e479c34fa3c0bfd0cb131c99dd6b4b0976e07a",
+        "expectedIds": [
+          "CB-ANALISIS-UV21-2026",
+          "CB-CALIDAD-DASHBOARDS-2026",
+          "CB-ENTREGA-INFORMES-2026",
+          "CB-INFO-15UV-2026",
+          "CB-TRAZABILIDAD-FUENTES-2026"
+        ],
+        "sourceCount": 5,
+        "projectedCount": 5,
+        "status": "complete",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "Cinco encargos especializados. La coordinación DIMAO tiene su propio expediente y alcance."
+      },
+      {
+        "id": "ical",
+        "label": "Investigación ICAL",
+        "url": "https://github.com/germaquintana/ICAL_centro_investigacion/blob/main/tareas.json",
+        "version": "2ddbec88957386c367234a5a1afccf80347cca12",
+        "expectedIds": [
+          "ICAL-T-001",
+          "ICAL-T-002",
+          "ICAL-T-003",
+          "ICAL-T-004",
+          "ICAL-T-005",
+          "ICAL-T-006",
+          "ICAL-T-007",
+          "ICAL-T-008",
+          "ICAL-T-009",
+          "ICAL-T-010",
+          "ICAL-T-011"
+        ],
+        "sourceCount": 11,
+        "projectedCount": 11,
+        "status": "complete",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "Registro técnico de propuestas y cierres; no acredita ratificación institucional."
+      },
+      {
+        "id": "tecnica",
+        "label": "Agenda I+D",
+        "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/investigacion/agenda_recurrente.json",
+        "version": "669c173e3f52c4b9fe6612eee98a8054b5c2336e",
+        "expectedIds": [
+          "RD-001",
+          "RD-002",
+          "RD-003",
+          "RD-004",
+          "RD-005",
+          "RD-006",
+          "RD-007",
+          "RD-008"
+        ],
+        "sourceCount": 8,
+        "projectedCount": 8,
+        "status": "complete",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "Agenda registrada; calendarios propuestos no equivalen a ejecuciones programadas."
+      },
+      {
+        "id": "formacion",
+        "label": "Formación · cartera actual",
+        "url": "https://github.com/germaquintana/Capacidadesinformaticas/blob/main/gestion/CARTERA_TAREAS_FORMACION.md",
+        "version": "71b7ee178a1b8ee03399b7b16aa36bb7c5f94790",
+        "expectedIds": [
+          "FOR-01",
+          "FOR-02",
+          "FOR-03",
+          "ISSUE-15"
+        ],
+        "sourceCount": 4,
+        "projectedCount": 4,
+        "status": "complete",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "Cuatro registros vigentes de cartera contrastados con sus issues. Otras 19 issues se conservan en archivo histórico, sin sumarlas al volumen actual."
+      },
+      {
+        "id": "archivo",
+        "label": "Formación · archivo de issues",
+        "url": "https://github.com/germaquintana/Capacidadesinformaticas/issues",
+        "version": "issues-list-2026-12-02",
+        "expectedIds": [
+          "ISSUE-1",
+          "ISSUE-10",
+          "ISSUE-11",
+          "ISSUE-12",
+          "ISSUE-13",
+          "ISSUE-14",
+          "ISSUE-16",
+          "ISSUE-17",
+          "ISSUE-18",
+          "ISSUE-19",
+          "ISSUE-2",
+          "ISSUE-20",
+          "ISSUE-3",
+          "ISSUE-4",
+          "ISSUE-5",
+          "ISSUE-6",
+          "ISSUE-7",
+          "ISSUE-8",
+          "ISSUE-9"
+        ],
+        "sourceCount": 19,
+        "projectedCount": 19,
+        "status": "archive",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "19 registros fuera de la cartera actual; estado de ejecución por revisar, sin atribuir cierre ni urgencia."
+      },
+      {
+        "id": "cola",
+        "label": "Coordinación · punteros",
+        "url": "https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/cola/trabajo.json",
+        "version": "697b1a8e6e6ea9df8819f1ced14df6daec666bf6",
+        "expectedIds": [
+          "MT-W-2026-0001",
+          "MT-W-2026-0002",
+          "MT-W-2026-0003",
+          "MT-W-2026-0004",
+          "MT-W-2026-0005",
+          "MT-W-2026-0006",
+          "MT-W-2026-0007",
+          "MT-W-2026-0008",
+          "MT-W-2026-0009",
+          "MT-W-2026-0010",
+          "MT-W-2026-0011",
+          "MT-W-2026-0012",
+          "MT-W-2026-0013",
+          "MT-W-2026-0014",
+          "MT-W-2026-0015",
+          "MT-W-2026-0016"
+        ],
+        "sourceCount": 16,
+        "projectedCount": 16,
+        "status": "complete",
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "note": "16 referencias de despacho. No se suman como tareas nuevas."
+      },
+      {
+        "id": "celula",
+        "label": "Trabajo político",
+        "status": "complete",
+        "sourceCount": 8,
+        "projectedCount": 8,
+        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "dataCut": "2026-10-30",
+        "note": "Ocho registros del borrador contrastados en su fuente. Las propuestas y decisiones pendientes no acreditan acuerdos ni ejecución. Se mantiene la proyección depurada sin datos individuales.",
+        "expectedIds": [
+          "TF-01",
+          "TF-02",
+          "TF-03",
+          "TF-04",
+          "TF-05",
+          "TF-06",
+          "TF-07",
+          "TF-08"
+        ],
+        "version": "plan-v0.1@2026-10-30T15:43:39.452Z"
+      },
+      {
+        "id": "tienda",
+        "label": "Personal y comercial",
+        "status": "no_base",
+        "sourceCount": null,
+        "projectedCount": 1,
+        "checkedAt": null,
+        "dataCut": "2026-12-01",
+        "note": "Referencia de continuidad; falta una fuente de seguimiento para afirmar cobertura completa."
+      }
+    ],
+    "mailCoverage": "Esta conciliación cubre tareas registradas; no demuestra que todo el correo o todo Trello haya sido capturado.",
+    "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+  },
+  "checkedAt": "2026-12-02T16:15:15-03:00"
 }

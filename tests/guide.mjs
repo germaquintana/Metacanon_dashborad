@@ -5,7 +5,7 @@ import {scopeGoals,lineGoals,activityGoals,taskGoal,objectiveChain} from '../goa
 import {environmentalSublines,primaryAssignments} from '../structure.mjs';
 import {graphLayout} from '../graph.mjs';
 import {guideContext,renderGuide,makeWorkBrief} from '../guide.mjs';
-const d=JSON.parse(fs.readFileSync(new URL('../snapshot.json',import.meta.url))),before=JSON.stringify(d),all=allItems(d);
+const d=JSON.parse(fs.readFileSync(new URL('../snapshot.json',import.meta.url))),before=JSON.stringify(d),all=allItems(d,true);
 for(const s of d.scopes)assert.ok(scopeGoals[s.id],'Objetivo de ámbito '+s.id);
 for(const l of d.lines){assert.ok(lineGoals[l.id]?.outcome);for(const t of l.items)assert.ok(activityGoals[t.activity],'Objetivo de actividad '+t.activity);}
 for(const t of all){
@@ -36,9 +36,9 @@ assert.equal(JSON.stringify(d),before,'La vista no modifica datos ni registra tr
 console.log(JSON.stringify({ok:true,scopeGoals:d.scopes.length,lineGoals:d.lines.length,activityGoals:new Set(all.map(t=>t.activity)).size,taskPaths:all.length,checks:'cadena de objetivos, cobertura, enlaces profundos, filtros, preparación, cierre, datos inmutables'}));
 
 const ga=all.filter(t=>t.area==='gestion-ambiental');
-assert.equal(ga.length,103);assert.deepEqual(Object.keys(primaryAssignments).sort(),ga.map(t=>t.id).sort(),'Un expediente, una ubicación principal explícita');
+assert.equal(ga.length,d.coverage?.sources.find(s=>s.id==='dimao').sourceCount||103);assert.deepEqual(Object.keys(primaryAssignments).sort(),ga.map(t=>t.id).sort(),'Un expediente, una ubicación principal explícita');
 assert.deepEqual(environmentalSublines.map(s=>s.id),['01','02','03','04','05','06','07','08','09','10','11','GA01','GA02','GA03','GA04','GA05','GA06','GA07']);
-assert.equal(environmentalSublines.reduce((n,s)=>n+ga.filter(t=>t.subline===s.id).length,0),103,'La nueva jerarquía no duplica volumen');
+assert.equal(environmentalSublines.reduce((n,s)=>n+ga.filter(t=>t.subline===s.id).length,0),ga.length,'La nueva jerarquía no duplica volumen');
 assert.deepEqual(selectItems(d,{area:'gestion-ambiental',subline:'03'}).map(t=>t.id).sort(),['GA-T-2026-0040','GA-T-2026-0076','GA-T-2026-0077','GA-T-2026-0078']);
 assert.deepEqual(selectItems(d,{area:'gestion-ambiental',subline:'04'}).map(t=>t.id).sort(),['GA-T-2026-0003','GA-T-2026-0008','GA-T-2026-0047']);
 assert.equal(selectItems(d,{area:'gestion-ambiental',subline:'02',status:'waiting',mode:'condition'}).length,4);
@@ -55,3 +55,17 @@ assert.ok(renderGuide(d,{view:'recorrido',scope:'laboral',area:'gestion-ambienta
 assert.ok(!renderGuide(d,{view:'recorrido',scope:'laboral',area:'gestion-ambiental',subline:'11'}).includes('0/0'));
 assert.ok(renderGuide(d,{view:'recorrido',scope:'laboral'}).includes('Explorar Gestión Ambiental'));
 console.log(JSON.stringify({ok:true,mode:'pedagogico',environmentalTasks:ga.length,canonicalAreas:11,transversalSections:7,water:4,energy:3,closedWorldSnapshotUnchanged:JSON.stringify(d)===before}));
+
+if(d.archive){
+ assert.equal(d.archive.length,19);assert.equal(selectItems(d,{universe:'archive'}).length,19);
+ assert.equal(selectItems(d,{}).filter(t=>t.archived).length,0,'Archivo fuera del volumen actual');
+ assert.equal(selectItems(d,{universe:'all'}).length,191,'Cartera, punteros y archivo consultables');
+ assert.equal(selectItems(d,{universe:'all',q:'CERI'})[0].id,'GA-T-2026-0116');
+ assert.equal(selectItems(d,{universe:'all',q:'MT-W-2026-0004'})[0].reference,true);
+ assert.equal(selectItems(d,{universe:'archive',q:'ISSUE-1'}).some(t=>t.id==='ISSUE-1'),true);
+ const ar={view:'recorrido',line:'formacion',task:'ISSUE-1',activity:'Archivo de preparación del taller',universe:'archive'},ctx=guideContext(d,ar);
+ assert.ok(!ctx.error);assert.ok(makeWorkBrief(d,ctx).startsWith('Consulta'));assert.ok(makeWorkBrief(d,ctx).includes('no reabras'));
+ const html=renderGuide(d,ar);assert.ok(html.includes('Este registro está en el archivo histórico.'));assert.ok(!html.includes('Esta tarea tiene un cierre registrado.'));
+ assert.ok(renderGuide(d,{view:'recorrido',universe:'all'}).includes('GA-T-2026-0119'));
+ console.log(JSON.stringify({ok:true,consultable:all.length,archives:d.archive.length,sourceCoverage:ga.length,checks:'cobertura, búsqueda global, archivo, no reapertura, contexto'}));
+}

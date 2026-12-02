@@ -1,4 +1,4 @@
-import {routeURL, counts, matches, statuses} from './model.mjs?v=1.2.0';
+import {routeURL, counts, matches, statuses} from './model.mjs?v=1.3.0';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const wrap=(s,n=30)=>{const words=s.split(/\s+/),out=[''];for(const w of words){if((out.at(-1)+' '+w).length>n)out.push(w);else out[out.length-1]+=(out.at(-1)?' ':'')+w;}return out;};
 export function graphLayout(data,r,narrow=false) {

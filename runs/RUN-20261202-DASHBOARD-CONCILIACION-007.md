@@ -1,0 +1,33 @@
+# RUN-20261202-DASHBOARD-CONCILIACION-007
+
+Revisión iniciada y documentada el 2026-12-02T16:23:33-03:00, America/Santiago. Solicitud expresa: revisar las tareas que faltan y actualizar el dashboard. Permiso previo de proyección mínima depurada, reafirmado por la solicitud de actualización; sin ampliar clases de datos ni modificar fuentes, credenciales, automatizaciones o permisos.
+
+## Diagnóstico acreditado
+
+Dashboard `3e50ab5f8380119d1f97fb45178116836e3d090c`, datos `1.0.3` y corte 01-12: 103 expedientes DIMAO, 140 registros de cartera. La cartera intermedia JSON `90d71de7b5ca4df612d38b39b7c9e9aed7b80bdc` tampoco se actualizó. El origen competente contiene 119 expedientes y el RUN de incorporación reciente dice que no actualizó dashboard ni cartera. El problema es de conciliación de datos, además de búsqueda limitada al universo seleccionado.
+
+## Lecturas y versiones
+
+- AGENTS públicos, metacanon y core DIMAO; estado y contratos de cascadas, catálogo y fuentes pertinentes, sin escrituras operativas.
+- DIMAO: commit `d59c7f7bc93674291f3af067ba8d4388245865d8`; índice `587ba0b1922489bd2a733f7b5ce951760cdf7983`. Se leyeron **119/119 expedientes completos**, sin fallos; cada blob y versión quedan en la proyección. La segunda consulta del árbol mantuvo exactamente los mismos 119 blobs e índice.
+- Congreso: cola `46e479c34fa3c0bfd0cb131c99dd6b4b0976e07a`, cinco encargos; estado `4a57c02da656204b5e99b3dc5c235ef4ff08383c`. ICAL: once tareas `2ddbec88957386c367234a5a1afccf80347cca12`. I+D: ocho tareas `669c173e3f52c4b9fe6612eee98a8054b5c2336e`.
+- Formación: cartera `71b7ee178a1b8ee03399b7b16aa36bb7c5f94790`; 23 issues existentes leídas, cuatro vinculadas a cartera actual y 19 históricas según su propio contrato. No se crean issues ni se asume que están resueltas.
+- Borrador político: ocho IDs contrastados con su matriz V0.1, fecha de modificación observada 30-10-2026. Se conserva la salida depurada, sin datos de personas o participación individual.
+- Punteros: cola revisión 205, blob `697b1a8e6e6ea9df8819f1ced14df6daec666bf6`, 16 IDs. Entrada de ejecución `9aec2105ff95ac7dc5bf686dcfe75f99565183f7` consultada. Estados especializados de residuos, derechos de aseo y compras se releyeron y conservan sus blobs de referencia.
+- Diez tarjetas antes omitidas se leyeron con el conector. Nueve coinciden por card_id del expediente; GA-T-0082 por URL de expediente y código explícito en tarjeta. Se proyecta solo el enlace, sin contenido ni datos privados.
+
+## Cambio revisado
+
+Datos 1.1.0; interfaz 1.3.0. Se incorporan GA-T-0104…0119, se concilian cuatro estados que diferían (0004, 0009, 0063, 0090), se actualizan fechas/acciones de 0016, 0028, 0060, 0075, 0088 y dos registros formativos. Memo379 queda cerrado y sin acción; se mantiene el avance P06 sin atribuir productos a esta revisión. Nuevos registros CERI, remisión administrativa, SAI y Mercado reflejan los bloqueos y alcance reales, no entregables terminados.
+
+La salida separa **156 registros de cartera**, **16 punteros** y **19 registros históricos**: 191 consultables, nunca 191 tareas activas. Cartera: 108 abordados, 12 cierres sobre 147 con base y 25 esperas. DIMAO: 119/119 y nueve cierres. 23 subtareas y 117 vínculos Trello acreditados. Personal/comercial permanece sin inventario verificable; no se declara cobertura total de esa referencia ni del correo/Trello.
+
+Se añaden búsqueda global y archivo, etiquetas de categoría, cobertura por origen y versiones. El histórico no entra al volumen por defecto y su preparación es de consulta sin reapertura automática. El modo pedagógico mantiene todas las fichas, incluidas nuevas asignaciones explícitas y GA07 para encuadre pendiente. No se escriben el metacanon ni orígenes privados.
+
+## QA local
+
+`node tests/check.mjs` y `node tests/guide.mjs`: PASS con conjuntos exactos de origen, 191 rutas, archivo separado y búsqueda de CERI, puntero e histórico. Sintaxis de módulos y `git diff --check`: PASS. Controles de datos sin correos, documentos privados, credenciales, RUT o los nombres/domicilios excluidos: PASS. La revisión no acredita captura completa del buzón.
+
+## Despliegue y pruebas web
+
+Pendientes al preparar el commit. Verificar versión servida y conteos; buscar CERI/SAI/Mercado y un código de puntero; abrir archivo histórico; recorrer tarea nueva desde modo pedagógico y volver con filtros y posición; pantalla estrecha. Distinguir vínculo acreditado de lectura privada en navegador.
