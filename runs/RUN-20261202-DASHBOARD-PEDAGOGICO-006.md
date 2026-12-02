@@ -23,4 +23,32 @@ En el modo pedagógico la cadena es global → ámbito → Gestión Ambiental �
 
 ## Publicación y QA web
 
-Pendientes al preparar el commit. Probar en la web el modo, Laboral → Gestión Ambiental → 03/04 por separado, tarea hídrica → ficha → regreso con filtro y posición, área sin expedientes, URL heredada, pantalla estrecha y versión/conteos. Los vínculos Trello no equivalen a lectura del contenido privado.
+Estado: **WEB_VERIFICADA**.
+
+Commit de interfaz `3c5fa00258ab998b4316a17f0c98865e8c35e445`, actualizado con CAS sobre la base indicada. [Despliegue Pages 46895226929](https://github.com/germaquintana/Metacanon_dashborad/actions/runs/46895226929): build, deploy y reporte completados con éxito para ese SHA; finalización informada 02-12-2026 10:47:52 Chile.
+
+Readback de 15 blobs contra el árbol remoto: coinciden con los archivos locales revisados. HTTP 200 e igualdad byte a byte en portada, CSS, seis módulos, manual y snapshot. El blob del snapshot permanece `ddf29976c3cc30e5ad9047721325a5c071c720ac`.
+
+| Prueba publicada | Observación efectiva | Resultado |
+|---|---|---|
+| Laboral → Gestión Ambiental | Dos líneas laborales: Gestión Ambiental y Congreso Barrial; modo explícito y botón de vuelta al panel directo | PASS |
+| Orden ambiental | Once códigos 01–11, seguidos por GA01–GA07; nombres del índice, 103 expedientes únicos, 88 abordados y 7 cierres | PASS |
+| 03 Gestión Hídrica | Cuatro expedientes; actividades Pilotos y preinversión y Gestión hídrica y suministros | PASS |
+| 04 Gestión Energética | Tres expedientes; actividades Pilotos y preinversión y Gestión energética; recorrido independiente de agua | PASS |
+| Agua → actividad → Revisión + Humana | Lista exacta de GA-T-2026-0077 y 0078, condiciones conservadas al entrar a tarea | PASS |
+| GA-T-0078 → preparar → ficha → regreso | Seis niveles de objetivos; instrucción con sublínea 03; vínculo `https://trello.com/c/G2sGCA7G`; vuelve con área, sublínea, filtros, tarea y preparación visibles | PASS |
+| Posición de regreso | Clic nativo en enlace visible; desplazamiento 374 px antes y 374 px después de volver | PASS |
+| Área 11 sin expedientes vinculados | Explicación de límite del corte, sin declarar ausencia de trabajo ni mostrar 0/0 | PASS |
+| Enlace antiguo Energía/agua/movilidad | Conserva el filtro de agrupación; 3 de agua, 2 de energía, 2 de movilidad y 1 de convenios/eventos: mismos ocho códigos de origen | PASS |
+| Marco estrecho 390 px | Ancho útil y scrollWidth 375 px en página de 18 secciones y tarea; seis niveles, preparación, ficha y regreso operables | PASS |
+| Salir del modo | Botón lleva a General, sin barra pedagógica; nueva entrada recupera el modo | PASS |
+
+Se verificó el vínculo Trello y la ficha derivada; **no se afirma nueva lectura del contenido privado de la tarjeta**. No se cambiaron credenciales ni permisos. El manual se actualizó para explicar sublíneas, límite de vinculación y camino de regreso.
+
+URL comprobada para revisar Gestión Ambiental: https://germaquintana.github.io/Metacanon_dashborad/#/recorrido?scope=laboral&area=gestion-ambiental
+
+## Continuidad
+
+Cualquier nuevo estado o próxima acción procede de su fuente competente. Al proyectar nuevos expedientes, revisar su ubicación editorial; mientras no se acredite una correspondencia temática, conservar GA07. El orden documental no ratifica metas ni competencias. No se crearon tareas ni RUN en fuentes privadas.
+
+Verificación registrada: 2026-12-02T10:52:20-03:00.
