@@ -2,7 +2,7 @@
 
 [Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/) · [Modo pedagógico](https://germaquintana.github.io/Metacanon_dashborad/#/recorrido) · [Manual rápido de usuario](https://germaquintana.github.io/Metacanon_dashborad/manual.html)
 
-Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Interfaz 1.3.1; proyección de datos 1.1.0; revisión de fuentes 02-12-2026, America/Santiago.
+Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Interfaz 1.3.2; proyección de datos 1.1.1; revisión incremental DIMAO 03-12-2026, America/Santiago.
 
 El recorrido es **General → selección combinada → línea → ficha → lector Trello**, con un mapa SVG alternativo de **ámbito → línea → actividad → tarea**. Cada línea y ficha tiene una URL; filtros, búsqueda y actividad viajan en el fragmento. El historial conserva desplazamiento y posición del mapa. Los enlaces históricos `#linea-1` a `#linea-13`, `#mapa`, `#cartera`, `#estrategia`, `#ambitos`, `#aprendizaje` y `#tarjeta/SHORTLINK` se resuelven a las vistas equivalentes.
 
@@ -12,7 +12,7 @@ La pestaña **Pedagógico** abre una vista identificada como **Modo pedagógico*
 
 La organización de Gestión Ambiental respeta el índice de `gestionambiental_recoleta/main/base_documental/INDICE.md`, blob `179bed6d0fa7d9d569e857b6741f0a466a5dd421`: **01 Justicia Climática y Adaptación; 02 Basura Cero; 03 Gestión Hídrica; 04 Gestión Energética; 05 Ecosistemas y Biodiversidad; 06 Uso de suelo y construcción; 07 Movilidad; 08 Educación y sensibilización; 09 Participación y planificación ciudadana; 10 Institucionalidad y SCAM; 11 Tenencia responsable**. Después aparecen **GA01–GA07**, con sus nombres documentales. No se fusionan energía y agua.
 
-`structure.mjs` conserva ese orden y una ubicación principal explícita por expediente GA-T. Esta adscripción de navegación es editorial, basada en el tema ya publicado, y no reemplaza la clasificación operativa. Los 119 expedientes DIMAO conciliados se cuentan una vez. Las áreas sin tareas vinculadas se muestran sin atribuir ausencia de actividad o conocimiento. La proyección se concilia por código y versión de origen; la cobertura visible distingue consulta, estado de trabajo y archivos históricos. General y Mapa conservan sus 13 agrupaciones comparativas; la nueva jerarquía es la del modo pedagógico.
+`structure.mjs` conserva ese orden y una ubicación principal explícita por expediente GA-T. Esta adscripción de navegación es editorial, basada en el tema ya publicado, y no reemplaza la clasificación operativa. Los 120 expedientes DIMAO conciliados se cuentan una vez. Las áreas sin tareas vinculadas se muestran sin atribuir ausencia de actividad o conocimiento. La proyección se concilia por código y versión de origen; la cobertura visible distingue consulta, estado de trabajo y archivos históricos. General y Mapa conservan sus 13 agrupaciones comparativas; la nueva jerarquía es la del modo pedagógico.
 
 `goals.mjs` conserva objetivos orientadores; no acredita metas aprobadas. `guide.mjs` reutiliza datos, filtros e historial. `area`, `subline`, `activity`, `task` y `work=1` viajan en la URL. Un enlace antiguo a una agrupación DIMAO conserva el mismo conjunto con `group` como filtro; no se descarta su selección. La columna de objetivos añade el nivel de sublínea. Preparar o copiar la instrucción no ejecuta la tarea ni registra avance; la ficha completa mantiene Trello y el regreso.
 

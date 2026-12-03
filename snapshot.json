@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2026-12-02",
+  "snapshot": "2026-12-03",
   "scopes": [
     {
       "id": "laboral",
@@ -27,7 +27,7 @@
       "title": "Mejora del ecosistema"
     }
   ],
-  "release": "1.1.0",
+  "release": "1.1.1",
   "detailApproved": true,
   "publication": {
     "authorized": "2026-12-01",
@@ -67,8 +67,8 @@
           "trello": "gfOhMr3R",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "7503ac9566d8eb2d2faeaddf4bcda4c7d97cf025",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -99,8 +99,8 @@
           "trello": "yJskACzs",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "fed9293b27c91c0f6402115d6a3b505097699d3a",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-01",
           "trelloBasis": "canonical_task_id"
         },
@@ -119,8 +119,8 @@
           "trello": "EqnHGv5W",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "e2c3926860a0130d99f367b110ca514e22cf27c6",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -139,8 +139,8 @@
           "trello": "oVTLVo3u",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "6fb607e0eb2eb1b74e7b8d0c3d7a17ad2bb65e08",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -159,8 +159,8 @@
           "trello": "Nc0QJpY0",
           "sourceStatus": "revision_humana",
           "sourceVersion": "62e652cde55b65cc1a7d62861091fbc93131dfa0",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -179,8 +179,8 @@
           "trello": "H7xiR8jT",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "075555cb85c3d8ea215eb68bf31cddbcf19218dd",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -199,8 +199,8 @@
           "trello": "a3FSnl6i",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "014daa93bc8e769ba146b3b4cd28e0d534f072b3",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-01",
           "trelloBasis": "canonical_task_id"
         },
@@ -219,8 +219,8 @@
           "trello": "L2FBJ9qZ",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "47676dae7a5c448601f5dce5e2d103a8eff15b97",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -239,8 +239,8 @@
           "trello": "S5fm5coY",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "0935736e0b1fa34789051ddfdc30b28b32a5fac9",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -259,8 +259,8 @@
           "trello": "pTaoGSza",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "5232ed293f862f7f70f961c15b8e52598da45bbc",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -279,8 +279,8 @@
           "trello": "Ki1kD0uR",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "61c0de0ed955812fbb653149c364dcc62c31744e",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -299,8 +299,8 @@
           "trello": "hCmuAk8a",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "8eb5a78fed21c2915684f8cacd162a4df5a8fe38",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -319,8 +319,8 @@
           "trello": "W19RUZLx",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "6e2d199d8ce3b5733579f558ba01081dbde58fac",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-01",
           "trelloBasis": "canonical_task_id"
         },
@@ -350,8 +350,8 @@
           "trello": "XB6LYUoB",
           "sourceStatus": "borrador_tecnico_condicionado_revision_humana",
           "sourceVersion": "03a79b309c50ce3cf9b6de10b6f6229cb44d3397",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -370,8 +370,8 @@
           "trello": "8vwNtpya",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "1b6af8c73cc937700636b1dd28fe5298ef43acda",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -390,8 +390,8 @@
           "trello": "A5bmovqL",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "bea6038616a9d57810aaff3463c0db8270f23253",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -410,8 +410,8 @@
           "trello": "0H8RovWC",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "4a1f636a0083db4d8bbcc4de341d6464b0881cbc",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -430,8 +430,8 @@
           "trello": "w6AiZMJa",
           "sourceStatus": "revision_humana",
           "sourceVersion": "c87d9ea1c7e201b3cfbef9439ebde59d1cdd2c43",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -450,8 +450,8 @@
           "trello": "w7dKbU86",
           "sourceStatus": "revision_humana",
           "sourceVersion": "82e0215c866ff432025f7296bac00fbcc2c148cf",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-01",
           "trelloBasis": "canonical_task_id"
         },
@@ -486,8 +486,8 @@
           "trello": "5npcLJC3",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "b07601a2556e7e2ef8c1897bd33ce1b459fde3f0",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -506,8 +506,8 @@
           "trello": "IiSuyc6m",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "7fffbd073aad0013eb8c7125cad2b3b72fd38ad1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -526,8 +526,8 @@
           "trello": "dlVUv953",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "c68b532e435e4c103eebeb2fc345af6a78268c4f",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -536,7 +536,7 @@
           "status": "review",
           "mode": "human",
           "title": "P27 — Aprobar plan operativo y presupuesto PAJC 2027",
-          "next": "DIMAO/DAF/Administración aprueban versión, presupuesto y acto del P27.",
+          "next": "Revisar la matriz y la presentación de planificación ambiental 2027 con Dirección. Registrar decisiones y confirmar vigencia del PLADECO, presupuesto y PAC por los canales competentes.",
           "activity": "Compras, financiamiento y presupuesto",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0064.md",
           "deadline": "23-12 meta interna descriptiva, sin due oficial",
@@ -545,10 +545,10 @@
           "priority": "P1",
           "trello": "zfzWdq61",
           "sourceStatus": "revision_humana",
-          "sourceVersion": "ec8ac2891b1835a4049bbc3ea87404038fbb64f3",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
-          "sourceUpdated": "2026-10-30",
+          "sourceVersion": "9afeca4906f295d0d656b3375723572efccd34b0",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
+          "sourceUpdated": "2026-12-02",
           "trelloBasis": "canonical_task_id"
         },
         {
@@ -566,8 +566,8 @@
           "trello": "72KYEnp0",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "5650f737f070d01ef2244a345fc9439610702ddb",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -597,8 +597,8 @@
           "trello": "wxqchYxH",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "5ce7bea306963263af5710d79e3b44e3bf0c66f9",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         }
@@ -608,17 +608,17 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
-          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "ab3be48012397112aff109cb5ed227f2396874a8",
+          "ref": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         },
         {
           "label": "Expedientes de origen conciliados por código",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
-          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         }
       ],
-      "checkedAt": "2026-12-02T16:15:15-03:00",
-      "dataCut": "2026-12-02",
+      "checkedAt": "2026-12-03T09:47:15-03:00",
+      "dataCut": "2026-12-03",
       "coverageStatus": "complete"
     },
     {
@@ -646,8 +646,8 @@
           "trello": "4VccpJxX",
           "sourceStatus": "esperando",
           "sourceVersion": "05bfc1117d8969d76073e268eeb50fc6103e40a4",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-27",
           "trelloBasis": "canonical_task_id"
         },
@@ -666,8 +666,8 @@
           "trello": "CnHTDvDk",
           "sourceStatus": "esperando",
           "sourceVersion": "59636da528623e3972335ef10c04d5b93e900585",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-28",
           "trelloBasis": "canonical_task_id"
         },
@@ -686,8 +686,8 @@
           "trello": "1FAUco0T",
           "sourceStatus": "esperando",
           "sourceVersion": "5cb7bcd0a5717cf8e0d7b7270df8e902b014f91d",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-28",
           "trelloBasis": "canonical_task_id"
         },
@@ -706,8 +706,8 @@
           "trello": "JGUh6MZ3",
           "sourceStatus": "revision_humana",
           "sourceVersion": "64c655093330e5c9756a3f9c814cc4a79d0c2bb2",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -726,8 +726,8 @@
           "trello": "psa0NuFD",
           "sourceStatus": "coordinado_pendiente_verificacion",
           "sourceVersion": "fece7813b4df4407018f30212bca619accac7dba",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-28",
           "trelloBasis": "canonical_task_id"
         },
@@ -745,8 +745,8 @@
           "priority": "P1",
           "sourceStatus": "revision_humana",
           "sourceVersion": "863d3825cd86c76b7412b28eb47c560b9e6def3c",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trello": "nu9W623F",
           "trelloBasis": "canonical_task_and_card_read"
@@ -765,8 +765,8 @@
           "priority": "P1",
           "sourceStatus": "revision_humana",
           "sourceVersion": "f8335a4fb7187a828c0ce4b4c4577b4243828f5e",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-11",
           "trello": "uuRJOayi",
           "trelloBasis": "canonical_task_and_card_read"
@@ -786,8 +786,8 @@
           "trello": "CUkfKFZc",
           "sourceStatus": "revision_humana",
           "sourceVersion": "c2df280e641e0117683f54c2316a4ba2f137fa94",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -806,8 +806,8 @@
           "trello": "Kq3WQR6m",
           "sourceStatus": "revision_humana",
           "sourceVersion": "a275b194e007f428ceddb2bc39fb7dbc9a8c5c60",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -826,8 +826,8 @@
           "trello": "oUFwxHYj",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "df195eca069f5444bc3cec1df3a70fdd3c727717",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -846,8 +846,8 @@
           "trello": "WOvuKhDc",
           "sourceStatus": "revision_humana",
           "sourceVersion": "56986593e3c882aa45f8c64efbc7682ab1c23f32",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -866,8 +866,8 @@
           "trello": "bjU7M7qA",
           "sourceStatus": "revision_humana",
           "sourceVersion": "bb24859ad6123f71fa3152c401773556f1cb3be3",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -886,8 +886,8 @@
           "trello": "SGjep7Vu",
           "sourceStatus": "revision_humana",
           "sourceVersion": "cd4cdca488870d26205b08391061fe025bada939",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-09",
           "trelloBasis": "canonical_task_id"
         },
@@ -906,8 +906,8 @@
           "trello": "8KZBpnqC",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "e6ccfeef4c9aa9761245c08bd3d989d18d7595cc",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -926,8 +926,8 @@
           "trello": "O4Qk04tE",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "d5a679521673acf3735589f1fa2a2c4ec72f0f4d",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-26",
           "trelloBasis": "canonical_task_id"
         },
@@ -946,8 +946,8 @@
           "trello": "JYvjzLKV",
           "sourceStatus": "coordinado_pendiente_verificacion",
           "sourceVersion": "f4b10af38a4e37044a12d6e94d76b158b72a9591",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -966,8 +966,8 @@
           "trello": "ZeMVQKAA",
           "sourceStatus": "revision_humana",
           "sourceVersion": "c15f0feb9cf1966cc0d8f49bef871e170067bfc7",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -986,8 +986,8 @@
           "trello": "S84H15LB",
           "sourceStatus": "revision_humana",
           "sourceVersion": "e64d8d38bc0a7e665612a74852b5ae064c0cd3ad",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -1006,8 +1006,8 @@
           "trello": "nxIKU4KC",
           "sourceStatus": "revision_humana",
           "sourceVersion": "7ee3596a5f5424a9d2e85690490854ee458de650",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -1026,8 +1026,8 @@
           "trello": "sOEl5Gnh",
           "sourceStatus": "revision_humana",
           "sourceVersion": "435cdee2c178ba87c0f28247dcdadfd3b35149db",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -1046,8 +1046,8 @@
           "trello": "i3aZuI7u",
           "sourceStatus": "revision_humana",
           "sourceVersion": "55a51462f22bb01601fbcb38c77b1c99a81f3cbc",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -1066,8 +1066,8 @@
           "trello": "ZTLoExtw",
           "sourceStatus": "revision_humana",
           "sourceVersion": "d6dbb2fb97d55bec1da2a51ef40bb5e3ecd92aa9",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-01",
           "trelloBasis": "canonical_task_id"
         },
@@ -1086,8 +1086,8 @@
           "trello": "I3Rxj2CH",
           "sourceStatus": "revision_humana",
           "sourceVersion": "3dd6cb06b3b56c863795cd4e0782759a163c1475",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-01",
           "trelloBasis": "canonical_task_id"
         },
@@ -1106,8 +1106,8 @@
           "trello": "T1VGPMbM",
           "sourceStatus": "esperando",
           "sourceVersion": "13fac6bbcea54e2d053af96ab1e0c484604cbae3",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-05",
           "trelloBasis": "canonical_task_id"
         },
@@ -1137,8 +1137,8 @@
           "trello": "FjzuIKxY",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "f14bae211a8f5d6037da0f55a9075aa1a93f8598",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-24",
           "trelloBasis": "canonical_task_id"
         },
@@ -1156,8 +1156,8 @@
           "priority": "P1",
           "sourceStatus": "completada",
           "sourceVersion": "17f8019f26ece30fc0223bd2f8158a315e06ee39",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "trello": "hAZaHhnt",
           "trelloBasis": "canonical_task_and_card_read"
         },
@@ -1176,8 +1176,8 @@
           "trello": "zjj4rINs",
           "sourceStatus": "revision_humana",
           "sourceVersion": "5b21bc2539946ef66a5de108386e7a5f15097427",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-19",
           "trelloBasis": "canonical_task_id"
         },
@@ -1196,8 +1196,8 @@
           "trello": "2lMKL1k3",
           "sourceStatus": "esperando",
           "sourceVersion": "39f6068fbc26011ac21a883cf1458aa0c8990936",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-25",
           "trelloBasis": "canonical_task_id"
         },
@@ -1215,10 +1215,30 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "46b143db1b14abbd22b100fd40d01c3f9ee89f8d",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "zEjTMyS5",
+          "trelloBasis": "canonical_task_id"
+        },
+        {
+          "id": "GA-T-2026-0120",
+          "status": "waiting",
+          "mode": "condition",
+          "title": "Evaluación GIRO y estrategia de reciclaje 2027",
+          "next": "Esperar la definición de Dirección. Con esa respuesta, preparar una matriz para la revisión conjunta.",
+          "activity": "Reciclaje municipal, establecimientos y comunidad",
+          "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0120.md",
+          "deadline": "Sin plazo oficial acreditado.",
+          "deadlineKind": "unverified",
+          "subtasks": [],
+          "priority": "P1",
+          "trello": "1QXlR9Rt",
+          "sourceStatus": "esperando",
+          "sourceVersion": "a6f4f2e32dafd1d6a4db1277ce81050f201767d4",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
+          "sourceUpdated": "2026-12-02",
           "trelloBasis": "canonical_task_id"
         }
       ],
@@ -1227,8 +1247,8 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
-          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "ab3be48012397112aff109cb5ed227f2396874a8",
+          "ref": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         },
         {
           "label": "Continuidad técnica de residuos",
@@ -1238,11 +1258,11 @@
         {
           "label": "Expedientes de origen conciliados por código",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
-          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         }
       ],
-      "checkedAt": "2026-12-02T16:15:15-03:00",
-      "dataCut": "2026-12-02",
+      "checkedAt": "2026-12-03T09:47:15-03:00",
+      "dataCut": "2026-12-03",
       "coverageStatus": "complete"
     },
     {
@@ -1269,8 +1289,8 @@
           "priority": "P1",
           "sourceStatus": "revision_humana",
           "sourceVersion": "7fdc0677f2ffd660fb710467f20c0abca5e53861",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trello": "ETq6LfJd",
           "trelloBasis": "canonical_task_and_card_read"
@@ -1304,9 +1324,9 @@
           ],
           "priority": "P0",
           "sourceStatus": "en_ejecucion",
-          "sourceVersion": "155c052022f9a2b7326214dab485743b1d90d578",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceVersion": "795e26d73570168a3e5bee72392ef87008a9cb82",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-30",
           "trello": "1CBTKuiT",
           "trelloBasis": "canonical_task_and_card_read"
@@ -1326,8 +1346,8 @@
           "trello": "HHB1I80D",
           "sourceStatus": "revision_humana",
           "sourceVersion": "5fd600cc1e4ad21701615eb33280b6f7829de2ba",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-04",
           "trelloBasis": "canonical_task_id"
         },
@@ -1346,8 +1366,8 @@
           "trello": "mUXCDWO6",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "00551902aced3fcb0e0212e7cd51bb78e71b4799",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-04",
           "trelloBasis": "canonical_task_id"
         },
@@ -1366,8 +1386,8 @@
           "trello": "jDVBLans",
           "sourceStatus": "revision_humana",
           "sourceVersion": "2aafff21c6e6c3c408747349cc6254f2e7805ab8",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -1386,8 +1406,8 @@
           "trello": "G2sGCA7G",
           "sourceStatus": "revision_humana",
           "sourceVersion": "142be511975535bf4d825db7b3ebb823de5420e9",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -1406,8 +1426,8 @@
           "trello": "jRYn66Lp",
           "sourceStatus": "revision_humana",
           "sourceVersion": "ec18df151d1f9d1b79fa1643a9902b204247492d",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "trelloBasis": "canonical_task_id"
         },
         {
@@ -1423,9 +1443,9 @@
           "subtasks": [],
           "priority": "P2",
           "sourceStatus": "en_planificacion",
-          "sourceVersion": "21c68e9a763f3dd336dfbad61c4b53753788cff5",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00"
+          "sourceVersion": "f5c8aef4285af9e56cd87c612c0f2c4d99313a2a",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00"
         }
       ],
       "set": "dimao",
@@ -1433,17 +1453,17 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
-          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "ab3be48012397112aff109cb5ed227f2396874a8",
+          "ref": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         },
         {
           "label": "Expedientes de origen conciliados por código",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
-          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         }
       ],
-      "checkedAt": "2026-12-02T16:15:15-03:00",
-      "dataCut": "2026-12-02",
+      "checkedAt": "2026-12-03T09:47:15-03:00",
+      "dataCut": "2026-12-03",
       "coverageStatus": "complete"
     },
     {
@@ -1471,8 +1491,8 @@
           "trello": "TofRI3CH",
           "sourceStatus": "revision_humana",
           "sourceVersion": "02d7458301df530eb482fdab408a031a3e094b9d",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -1491,8 +1511,8 @@
           "trello": "iNXxFc8b",
           "sourceStatus": "esperando",
           "sourceVersion": "c30f356769196c674f3e8af8e0441b9ef5d3fda4",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -1511,8 +1531,8 @@
           "trello": "RdqRRLdj",
           "sourceStatus": "cerrado_para_gestion_ambiental",
           "sourceVersion": "6c76b277ced4a4d54123b09e82205b08c6b369a8",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -1531,8 +1551,8 @@
           "trello": "Q6ClLzzP",
           "sourceStatus": "revision_humana",
           "sourceVersion": "efe92ef88bd17f12039c78230a9fe1dda275c2e1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -1551,8 +1571,8 @@
           "trello": "pSMxLrEP",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "d0fe0a4ee288489143bd32e39464212286d8e3ef",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -1571,8 +1591,8 @@
           "trello": "Zf6I4ylP",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "060f56b2900d412ceeba1cc30fd5b01d94e555e0",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trelloBasis": "canonical_task_id"
         },
@@ -1591,8 +1611,8 @@
           "trello": "tEgDxKmX",
           "sourceStatus": "completada",
           "sourceVersion": "4974318b16b182931ce35fa8a47f0823108ce758",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -1622,8 +1642,8 @@
           "trello": "gtzhokc0",
           "sourceStatus": "revision_humana",
           "sourceVersion": "f86082e7423cd59b158060ec37210ce52deac64b",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-20",
           "trelloBasis": "canonical_task_id"
         },
@@ -1642,8 +1662,8 @@
           "trello": "oRwNqHqq",
           "sourceStatus": "cumplimiento_por_verificar",
           "sourceVersion": "d9c5861da239c0611aafd64e1e58678295803e77",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -1661,8 +1681,8 @@
           "priority": "P1",
           "sourceStatus": "revision_humana_urgente",
           "sourceVersion": "3da0a98f3ad4f69b4241dd553e68b4ec9a014fb9",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-04",
           "trello": "fBpjdJGn",
           "trelloBasis": "canonical_task_and_card_read"
@@ -1682,8 +1702,8 @@
           "trello": "BYfepa2P",
           "sourceStatus": "revision_humana",
           "sourceVersion": "3e8ba7f0e2b74aac3acb30ca14672ac7097c803a",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-04",
           "trelloBasis": "canonical_task_id"
         },
@@ -1702,8 +1722,8 @@
           "trello": "j7vXwAm4",
           "sourceStatus": "esperando_tercero_y_antecedentes",
           "sourceVersion": "7bceb025d81309ee8a6bf551c8cec24f5469ff88",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-04",
           "trelloBasis": "canonical_task_id"
         },
@@ -1722,8 +1742,8 @@
           "trello": "gYTqS5RD",
           "sourceStatus": "completada",
           "sourceVersion": "bfaf8d60cd1fbfe6a0d4e8067b405886d4cc8f2f",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "trelloBasis": "canonical_task_id"
         },
         {
@@ -1741,8 +1761,8 @@
           "trello": "a9z6OMYM",
           "sourceStatus": "revision_humana",
           "sourceVersion": "d38fe423aff4c4e1193bc303f3e395b7bc293729",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -1761,8 +1781,8 @@
           "trello": "6XpIB8ZZ",
           "sourceStatus": "revision_humana",
           "sourceVersion": "c9dfcc22bc7c8143167e7226a61e71218603e1a5",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -1780,8 +1800,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "ce13cebe5efef671c2e66ae1e4cf5a2ff41a35c1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "EuGKtNJf",
           "trelloBasis": "canonical_task_id"
@@ -1789,7 +1809,7 @@
         {
           "id": "GA-T-2026-0107",
           "title": "Oficio GORE 5791 · verificar recepción de bosque de bolsillo",
-          "next": "Verificar con las unidades competentes acta de recepción, coordinación y responsabilidades de custodia y mantención. La falta de respaldo localizado no prueba que la recepción no ocurrió.",
+          "next": "Conciliar la respuesta de las unidades competentes y verificar acta de recepción, custodia y mantención. Si falta evidencia al control, evaluar escalamiento por el conducto competente.",
           "mode": "human",
           "activity": "Arbolado, humedales y clima urbano",
           "deadline": "27-11 recepción programada; 03-12-2026 término contractual documentado. Vigencia y cumplimiento por comprobar.",
@@ -1797,11 +1817,11 @@
           "subtasks": [],
           "priority": "P0",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0107.md",
-          "status": "review",
-          "sourceStatus": "revision_humana",
-          "sourceVersion": "b1d2b42e599a3f94a69914011e608a7cbefd8795",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "status": "waiting",
+          "sourceStatus": "esperando",
+          "sourceVersion": "59953b6e219ecc435ad2770edfe7d229aa3718f7",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "F4xoBkTz",
           "trelloBasis": "canonical_task_id"
@@ -1820,8 +1840,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "9799bdb3c6c55f6297af028a5cc9a0a1a425621d",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "hp3FCaWS",
           "trelloBasis": "canonical_task_id"
@@ -1840,8 +1860,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "635918609bba6c56e4122b8a0e32e818ebbb924b",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "qjIRmwHU",
           "trelloBasis": "canonical_task_id"
@@ -1852,17 +1872,17 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
-          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "ab3be48012397112aff109cb5ed227f2396874a8",
+          "ref": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         },
         {
           "label": "Expedientes de origen conciliados por código",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
-          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         }
       ],
-      "checkedAt": "2026-12-02T16:15:15-03:00",
-      "dataCut": "2026-12-02",
+      "checkedAt": "2026-12-03T09:47:15-03:00",
+      "dataCut": "2026-12-03",
       "coverageStatus": "complete"
     },
     {
@@ -1901,8 +1921,8 @@
           "trello": "moEmDhQf",
           "sourceStatus": "revision_humana",
           "sourceVersion": "1a4cd4711068931d4aad073ce25003d8ea70300a",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -1921,8 +1941,8 @@
           "trello": "8eD9XLLv",
           "sourceStatus": "revision_humana",
           "sourceVersion": "edf4051c23687c521b17bd0cd2119d36ee9e04a7",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-27",
           "trelloBasis": "canonical_task_id"
         },
@@ -1941,8 +1961,8 @@
           "trello": "ABCEW7FK",
           "sourceStatus": "completada",
           "sourceVersion": "a49a1c28e0f9ad4c2c599cd9444b5a363aa0a56e",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -1961,8 +1981,8 @@
           "trello": "TVRKsqUb",
           "sourceStatus": "revision_humana",
           "sourceVersion": "edd4a0f169ce33e4c90d9f90eb580207262844b1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -1981,8 +2001,8 @@
           "trello": "1BLo8hrR",
           "sourceStatus": "revision_humana",
           "sourceVersion": "9042411a1b7da3fdee901ab975adf668b8e82ffd",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-16",
           "trelloBasis": "canonical_task_id"
         },
@@ -2001,8 +2021,8 @@
           "trello": "uw8FPc32",
           "sourceStatus": "revision_humana",
           "sourceVersion": "ad23d4d350b1192cfd2e2b1ba743e3fdca3b03e1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-28",
           "trelloBasis": "canonical_task_id"
         },
@@ -2020,8 +2040,8 @@
           "priority": "P1",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "3f1eb8eafe7b985f48d61115413081d26825b5db",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-24",
           "trello": "YUR0qfVU",
           "trelloBasis": "canonical_task_and_card_read"
@@ -2041,8 +2061,8 @@
           "trello": "atTIksyE",
           "sourceStatus": "revision_humana",
           "sourceVersion": "a9ae7630bce8d8e7d624ec2a4d79df426fb370c2",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -2061,8 +2081,8 @@
           "trello": "Y8xthFo4",
           "sourceStatus": "revision_humana",
           "sourceVersion": "8fb8248d017a1a1e8f12fc282ff9486bad797556",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -2081,8 +2101,8 @@
           "trello": "TiPGh6QO",
           "sourceStatus": "en_planificacion",
           "sourceVersion": "d14417fee8a169e9238eafcfac6ca42e4352ec79",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-25",
           "trelloBasis": "canonical_task_id"
         },
@@ -2101,8 +2121,8 @@
           "trello": "pPAuWxFT",
           "sourceStatus": "cerrada",
           "sourceVersion": "1808cb6df73c3e8331e90267c5e86ca51a122307",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -2121,8 +2141,8 @@
           "trello": "gmNEYk0m",
           "sourceStatus": "en_ejecucion_espera_validacion_humana",
           "sourceVersion": "34e1d45c18290c4bfde2c3bdb95f9c6b3b24bcbe",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -2141,8 +2161,8 @@
           "trello": "mKFMNFZs",
           "sourceStatus": "cerrada",
           "sourceVersion": "92c9308859b1393d6d277d14801aa4479aa3ed78",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-11",
           "trelloBasis": "canonical_task_id"
         },
@@ -2160,8 +2180,8 @@
           "priority": "P1",
           "sourceStatus": "cerrada",
           "sourceVersion": "175e05b12c63535bc301fdfff7fbd9d1333a93d3",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-26",
           "trello": "C6VmTJYD",
           "trelloBasis": "canonical_task_and_card_read"
@@ -2180,8 +2200,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "4c69b837293ba6f9b68726c3acf89131f3aeb5a7",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "fLidkhhN",
           "trelloBasis": "canonical_task_id"
@@ -2189,7 +2209,7 @@
         {
           "id": "GA-T-2026-0118",
           "title": "Sistema de gestión de solicitudes de Transparencia (SAI)",
-          "next": "Recibir el traspaso pendiente y conciliar folios, plazos, expedientes y responsables con los registros existentes. Definir el PMV sin reabrir cierres ni duplicar casos.",
+          "next": "Revisar el archivo de traspaso autorizado y conciliar folios, plazos y expedientes. Definir el PMV preservando cierres y sin duplicar casos.",
           "mode": "condition",
           "activity": "Obligaciones, transparencia y remisiones",
           "deadline": "04-12-2026 control interno propuesto; sin plazo oficial acreditado.",
@@ -2197,11 +2217,11 @@
           "subtasks": [],
           "priority": "P1",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0118.md",
-          "status": "waiting",
-          "sourceStatus": "esperando",
-          "sourceVersion": "3a6696d078968f2b3c785fe383d894ed2614c93e",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "status": "active",
+          "sourceStatus": "en_ejecucion",
+          "sourceVersion": "b6b0fd44f17118bb9c94bd7a842f02cdb39f38c8",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "PC891yfa",
           "trelloBasis": "canonical_task_id"
@@ -2212,8 +2232,8 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
-          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "ab3be48012397112aff109cb5ed227f2396874a8",
+          "ref": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         },
         {
           "label": "Estado técnico de Derechos de Aseo",
@@ -2223,11 +2243,11 @@
         {
           "label": "Expedientes de origen conciliados por código",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
-          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         }
       ],
-      "checkedAt": "2026-12-02T16:15:15-03:00",
-      "dataCut": "2026-12-02",
+      "checkedAt": "2026-12-03T09:47:15-03:00",
+      "dataCut": "2026-12-03",
       "coverageStatus": "complete"
     },
     {
@@ -2255,8 +2275,8 @@
           "trelloState": "ambiguous",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "aebfaadd725651aebffbcf2ac553169d942cfe3c",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-02"
         },
         {
@@ -2274,8 +2294,8 @@
           "trello": "H9snRCyL",
           "sourceStatus": "revision_humana",
           "sourceVersion": "4b3a7e839bcb49437d94a9824a0713ebf5e41b6e",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-10",
           "trelloBasis": "canonical_task_id"
         },
@@ -2294,8 +2314,8 @@
           "trello": "2XIgcvvx",
           "sourceStatus": "revision_humana",
           "sourceVersion": "d8f644d5a2bb69bde4ac070b665e8d5f22ca13a5",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -2313,8 +2333,8 @@
           "priority": "P1",
           "sourceStatus": "en_ejecucion_automatizada",
           "sourceVersion": "cad9e0c6a1c3b9992344dd0d693bc942b290b453",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-21",
           "trello": "NrMDB3bE",
           "trelloBasis": "canonical_task_and_card_read"
@@ -2334,8 +2354,8 @@
           "trello": "kxNeUkli",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "006cc96add929bfe068de926fba3a50ec8759e4b",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-29",
           "trelloBasis": "canonical_task_id"
         },
@@ -2370,8 +2390,8 @@
           "trello": "jZQCzoHr",
           "sourceStatus": "revision_humana",
           "sourceVersion": "073ff976dfaba20df8b8189fef1d7c0770c80598",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trelloBasis": "canonical_task_id"
         },
@@ -2389,8 +2409,8 @@
           "priority": "P2",
           "sourceStatus": "revision_humana",
           "sourceVersion": "49ade49a1a7b18411b585db55eb455ccce60c630",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-30",
           "trello": "ZqDbLVBr",
           "trelloBasis": "canonical_task_and_card_read"
@@ -2410,8 +2430,8 @@
           "trello": "p0tULcHx",
           "sourceStatus": "en_ejecucion",
           "sourceVersion": "c10bd70fcc1f95c65c9da9ca3ab3478acd23c96c",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-10-31",
           "trelloBasis": "canonical_task_id"
         },
@@ -2430,8 +2450,8 @@
           "trello": "CGB9bf2d",
           "sourceStatus": "revision_humana",
           "sourceVersion": "17a8a897e1c1c0bb2ab4fffaa17c3bbf0334b644",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-05",
           "trelloBasis": "canonical_task_id"
         },
@@ -2450,8 +2470,8 @@
           "trello": "heQGeYTb",
           "sourceStatus": "esperando",
           "sourceVersion": "16ce9919d99f0b846fa194c77623706e848e1d83",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-13",
           "trelloBasis": "canonical_task_id"
         },
@@ -2470,8 +2490,8 @@
           "trello": "TpZDmW6g",
           "sourceStatus": "revision_humana",
           "sourceVersion": "930d5a80c0d0723e6e4d33422ac08f6536676ad5",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "trelloBasis": "canonical_task_id"
         },
         {
@@ -2489,8 +2509,8 @@
           "trello": "UOkRa68y",
           "sourceStatus": "en_planificacion",
           "sourceVersion": "ed9f732066e64c531f1e891f589755900c06f4e8",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-20",
           "trelloBasis": "canonical_task_id"
         },
@@ -2509,8 +2529,8 @@
           "trello": "FOwBTKgH",
           "sourceStatus": "esperando",
           "sourceVersion": "26a8549fea1bfe01fe305f686e582b30b016122a",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-11-23",
           "trelloBasis": "canonical_task_id"
         },
@@ -2528,8 +2548,8 @@
           "status": "closed",
           "sourceStatus": "cerrada",
           "sourceVersion": "0debcdfdc93c61ba2301a32579c7379ddd740d61",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "Tu6XYh1v",
           "trelloBasis": "canonical_task_id"
@@ -2548,8 +2568,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "a68cf451fdf972d3d83eefa663eed022d3bfede9",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "252FdvS4",
           "trelloBasis": "canonical_task_id"
@@ -2568,8 +2588,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "44bbedcd74696838ce8c65f713002d6c4c2444a1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "r1LMSEOI",
           "trelloBasis": "canonical_task_id"
@@ -2588,8 +2608,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "e315cee3b73eae6e4bc9b0589ae65d2abad7e7ae",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "WOzBv8I9",
           "trelloBasis": "canonical_task_id"
@@ -2608,8 +2628,8 @@
           "status": "review",
           "sourceStatus": "revision_humana",
           "sourceVersion": "a0c56f074758d34d472152e5e182c15af4bb2db1",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "gSzkO52F",
           "trelloBasis": "canonical_task_id"
@@ -2617,7 +2637,7 @@
         {
           "id": "GA-T-2026-0115",
           "title": "Plan de Acción DIMAO 2027 · consolidar entrega ambiental",
-          "next": "Revisar alcance solicitado y consolidar líneas, actividades y recursos con los instrumentos existentes. Resolver la coordinación horaria y validar la entrega con Dirección.",
+          "next": "Revisar la matriz integrada y la presentación 2027 con Dirección. Incorporar decisiones sobre prioridades, presupuesto, PAC y coherencia con los instrumentos vigentes.",
           "mode": "human",
           "activity": "Capacidad, gestión presupuestaria y operación",
           "deadline": "11-12-2026 12:00–13:00, hito; seguimiento 02-12 15:30–16:30.",
@@ -2627,9 +2647,9 @@
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0115.md",
           "status": "review",
           "sourceStatus": "revision_humana",
-          "sourceVersion": "11aebfeca17fcf670e7452e1ad0243c9dd623a99",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceVersion": "b81c0ebaf01e1d50efdbb7c24823e088d2d02dbf",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "v4WIaBnU",
           "trelloBasis": "canonical_task_id"
@@ -2637,7 +2657,7 @@
         {
           "id": "GA-T-2026-0116",
           "title": "CERI · análisis de bitácoras de la Central de Radios 2025",
-          "next": "Obtener acceso institucional a la fuente y confirmar alcance del encargo. Después inventariar archivos, períodos y variables; el análisis no se acredita sin acceso.",
+          "next": "Esperar acceso autorizado a la bitácora o su entrega. Una vez disponible, verificar cobertura y calidad antes del análisis.",
           "mode": "condition",
           "activity": "Coordinación interna",
           "deadline": "03-12-2026 control interno propuesto; sin plazo oficial acreditado.",
@@ -2647,29 +2667,29 @@
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0116.md",
           "status": "waiting",
           "sourceStatus": "esperando",
-          "sourceVersion": "686741d1c3c964c4acda3a7d88eded812540bb79",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceVersion": "47817742a0e7408cb3a368f10af4ce7136d53b17",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "YSGQqdN4",
           "trelloBasis": "canonical_task_id"
         },
         {
           "id": "GA-T-2026-0117",
-          "title": "Remisión administrativa de contrato · preparar borrador",
-          "next": "Falta el documento inequívoco. Localizar la versión autorizada y preparar un borrador privado con el adjunto correcto para revisión humana; no se considera listo ni enviado.",
-          "mode": "condition",
+          "title": "Antecedentes administrativos · verificación documental",
+          "next": "Obtener el antecedente oficial en la unidad competente y verificar su vigencia antes de adjuntarlo al borrador para revisión humana.",
+          "mode": "human",
           "activity": "Capacidad, gestión presupuestaria y operación",
           "deadline": "03-12-2026 control interno propuesto; sin plazo oficial acreditado.",
           "deadlineKind": "internal",
           "subtasks": [],
-          "priority": "P1",
+          "priority": "P0",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0117.md",
           "status": "waiting",
           "sourceStatus": "esperando",
-          "sourceVersion": "e0ed7526388af3ca3a8f414b430cd552e84a641a",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceVersion": "5d17c2d558e6a5177fc3a42afb3b13ae3b8f3074",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "bE8rgyRC",
           "trelloBasis": "canonical_task_id"
@@ -2687,9 +2707,9 @@
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-0119.md",
           "status": "planned",
           "sourceStatus": "en_planificacion",
-          "sourceVersion": "dbb56527e57bbd76153f602676e9189e3251d7b3",
-          "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8",
-          "checkedAt": "2026-12-02T16:15:15-03:00",
+          "sourceVersion": "7a93c5a9487917fdd0d6d66ed1d44435c092576b",
+          "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96",
+          "checkedAt": "2026-12-03T09:47:15-03:00",
           "sourceUpdated": "2026-12-02",
           "trello": "qyQoThpD",
           "trelloBasis": "canonical_task_id"
@@ -2700,8 +2720,8 @@
         {
           "label": "Índice canónico DIMAO",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-          "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
-          "ref": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "ab3be48012397112aff109cb5ed227f2396874a8",
+          "ref": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         },
         {
           "label": "Observatorio de compras",
@@ -2711,11 +2731,11 @@
         {
           "label": "Expedientes de origen conciliados por código",
           "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros",
-          "version": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+          "version": "b4467a47a22c18906aa0a9a774ffff039d326f96"
         }
       ],
-      "checkedAt": "2026-12-02T16:15:15-03:00",
-      "dataCut": "2026-12-02",
+      "checkedAt": "2026-12-03T09:47:15-03:00",
+      "dataCut": "2026-12-03",
       "coverageStatus": "complete"
     },
     {
@@ -4018,13 +4038,13 @@
     }
   ],
   "coverage": {
-    "checkedAt": "2026-12-02T16:15:15-03:00",
+    "checkedAt": "2026-12-03T09:47:15-03:00",
     "sources": [
       {
         "id": "dimao",
         "label": "DIMAO",
         "url": "https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/INDICE_TAREAS.md",
-        "version": "587ba0b1922489bd2a733f7b5ce951760cdf7983",
+        "version": "ab3be48012397112aff109cb5ed227f2396874a8",
         "expectedIds": [
           "GA-T-2026-0001",
           "GA-T-2026-0002",
@@ -4144,13 +4164,14 @@
           "GA-T-2026-0116",
           "GA-T-2026-0117",
           "GA-T-2026-0118",
-          "GA-T-2026-0119"
+          "GA-T-2026-0119",
+          "GA-T-2026-0120"
         ],
-        "sourceCount": 119,
-        "projectedCount": 119,
+        "sourceCount": 120,
+        "projectedCount": 120,
         "status": "complete",
-        "checkedAt": "2026-12-02T16:15:15-03:00",
-        "note": "Índice y 119 expedientes leídos a un mismo commit. En discrepancia de estado prevalece el expediente; la lectura no acredita actuaciones externas."
+        "checkedAt": "2026-12-03T09:47:15-03:00",
+        "note": "Índice, árbol de 120 expedientes y archivos nuevos o con versión distinta contrastados. Los expedientes con blob idéntico conservan su proyección revisada."
       },
       {
         "id": "congreso",
@@ -4167,7 +4188,7 @@
         "sourceCount": 5,
         "projectedCount": 5,
         "status": "complete",
-        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "checkedAt": "2026-12-03T09:47:15-03:00",
         "note": "Cinco encargos especializados. La coordinación DIMAO tiene su propio expediente y alcance."
       },
       {
@@ -4191,7 +4212,7 @@
         "sourceCount": 11,
         "projectedCount": 11,
         "status": "complete",
-        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "checkedAt": "2026-12-03T09:47:15-03:00",
         "note": "Registro técnico de propuestas y cierres; no acredita ratificación institucional."
       },
       {
@@ -4212,7 +4233,7 @@
         "sourceCount": 8,
         "projectedCount": 8,
         "status": "complete",
-        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "checkedAt": "2026-12-03T09:47:15-03:00",
         "note": "Agenda registrada; calendarios propuestos no equivalen a ejecuciones programadas."
       },
       {
@@ -4229,7 +4250,7 @@
         "sourceCount": 4,
         "projectedCount": 4,
         "status": "complete",
-        "checkedAt": "2026-12-02T16:15:15-03:00",
+        "checkedAt": "2026-12-03T09:47:15-03:00",
         "note": "Cuatro registros vigentes de cartera contrastados con sus issues. Otras 19 issues se conservan en archivo histórico, sin sumarlas al volumen actual."
       },
       {
@@ -4290,8 +4311,8 @@
         "sourceCount": 16,
         "projectedCount": 16,
         "status": "complete",
-        "checkedAt": "2026-12-02T16:15:15-03:00",
-        "note": "16 referencias de despacho. No se suman como tareas nuevas."
+        "checkedAt": "2026-12-03T09:47:15-03:00",
+        "note": "16 referencias cotejadas por ID en la cola vigente. El detalle publicado conserva la versión indicada. No se suman al total de tareas."
       },
       {
         "id": "celula",
@@ -4326,7 +4347,7 @@
       }
     ],
     "mailCoverage": "Esta conciliación cubre tareas registradas; no demuestra que todo el correo o todo Trello haya sido capturado.",
-    "sourceRef": "d59c7f7bc93674291f3af067ba8d4388245865d8"
+    "sourceRef": "b4467a47a22c18906aa0a9a774ffff039d326f96"
   },
-  "checkedAt": "2026-12-02T16:15:15-03:00"
+  "checkedAt": "2026-12-03T09:47:15-03:00"
 }
