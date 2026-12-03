@@ -56,3 +56,27 @@ if(d.coverage){
  assert.ok(all.find(t=>t.id==='GA-T-2026-0016').deadline.includes('04-12'));
  assert.ok(all.find(t=>t.id==='GA-T-2026-0075').deadline.includes('28-12'));
 }
+// Optional reconciliation mode. The private index and tree stay local to the release operator.
+const [sourceIndexPath, sourceTreePath] = process.argv.slice(3);
+if (sourceIndexPath || sourceTreePath) {
+  assert.ok(sourceIndexPath && sourceTreePath, 'Provide the authoritative DIMAO index and Git tree together');
+  const sourceIndex = fs.readFileSync(sourceIndexPath, 'utf8');
+  const sourceTree = JSON.parse(fs.readFileSync(sourceTreePath, 'utf8'));
+  assert.equal(sourceTree.truncated, false, 'The authoritative tree must be complete');
+  const indexIds = new Set([...sourceIndex.matchAll(/GA-T-\d{4}-\d{4}/g)].map(match => match[0]));
+  const entries = sourceTree.tree.flatMap(entry => {
+    const id = entry.path.match(/^01_TAREAS\/registros\/(GA-T-\d{4}-\d{4})\.md$/)?.[1];
+    return id && entry.type === 'blob' ? [[id, entry.sha]] : [];
+  });
+  const sourceVersions = new Map(entries);
+  assert.ok(indexIds.size && sourceVersions.size === entries.length, 'The index and origin tree must identify unique DIMAO records');
+  const projected = new Map(all.filter(entry => entry.id.startsWith('GA-T-')).map(entry => [entry.id, entry.sourceVersion]));
+  const missing = [...indexIds].filter(id => !projected.has(id));
+  const removed = [...projected.keys()].filter(id => !indexIds.has(id));
+  const changed = [...indexIds].filter(id => projected.has(id) && sourceVersions.has(id) && projected.get(id) !== sourceVersions.get(id));
+  const withoutFile = [...indexIds].filter(id => !sourceVersions.has(id));
+  const outsideIndex = [...sourceVersions.keys()].filter(id => !indexIds.has(id));
+  const ok = ![missing, removed, changed, withoutFile, outsideIndex].some(group => group.length);
+  console.log(JSON.stringify({ ok, indexed: indexIds.size, projected: projected.size, missing, removed, changed, withoutFile, outsideIndex }));
+  if (!ok) process.exitCode = 1;
+}

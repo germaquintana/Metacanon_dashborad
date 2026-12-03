@@ -54,3 +54,7 @@ No hay instalación, compilación, dependencias de producción ni servidor propi
 [Decisiones de diseño e investigación](docs/ARQUITECTURA.md) · [Pruebas y entrega](runs/RUN-20261201-DASHBOARD-REDISENO-003.md)
 
 [Conciliación y pruebas de actualización](runs/RUN-20261202-DASHBOARD-CONCILIACION-007.md). La actualización es explícita y revisada; no se declara sincronización automática.
+
+## Conciliación incremental DIMAO
+
+Con permisos de lectura en el origen, recupera el índice y el árbol Git recursivo del mismo commit. Conserva ambos archivos fuera del directorio de publicación. Ejecuta `node tests/check.mjs snapshot.json /ruta/indice.md /ruta/arbol.json` para identificar altas, bajas, cambios de blob y diferencias entre índice y árbol. Lee los expedientes nuevos o modificados antes de actualizar los campos aprobados del snapshot. Verifica de nuevo la proyección, ejecuta `node tests/guide.mjs` y comprueba Pages después del commit de publicación.
