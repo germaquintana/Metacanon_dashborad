@@ -1,7 +1,7 @@
-import {environmentalArea,findSubline} from './structure.mjs?v=1.3.1';
-import {renderGuide,bindGuide} from './guide.mjs?v=1.3.1';
-import {statuses,modes,addressed,allItems,parseRoute,routeURL,selectItems,counts,inventory} from './model.mjs?v=1.3.1';
-import {mountGraph} from './graph.mjs?v=1.3.1';
+import {environmentalArea,findSubline} from './structure.mjs?v=1.3.2';
+import {renderGuide,bindGuide} from './guide.mjs?v=1.3.2';
+import {statuses,modes,addressed,allItems,parseRoute,routeURL,selectItems,counts,inventory} from './model.mjs?v=1.3.2';
+import {mountGraph} from './graph.mjs?v=1.3.2';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=(n,d)=>d?new Intl.NumberFormat('es-CL',{maximumFractionDigits:1}).format(100*n/d)+' %':'Sin base';

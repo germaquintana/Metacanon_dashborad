@@ -1,4 +1,4 @@
-import {taskPlacement} from './structure.mjs?v=1.3.1';
+import {taskPlacement} from './structure.mjs?v=1.3.2';
 export const statuses = {active:'En curso',review:'En revisión',waiting:'En espera',planned:'Planificada',closed:'Cierre registrado',proposal:'Propuesta',recurring:'Recurrente',unknown:'Sin verificar'};
 export const modes = {auto:'Preparación automatizable',condition:'Condicionada',human:'Humana',unknown:'Por evaluar',na:'Sin acción activa'};
 export const addressed = t => ['active','review','closed'].includes(t.status);
