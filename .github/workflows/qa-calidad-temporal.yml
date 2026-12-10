@@ -1,0 +1,12 @@
+name: QA temporal de calidad
+on:
+  push:
+    branches: [qa-calidad-20261210]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/check.mjs && node tests/guide.mjs && node tests/quality.mjs && node --check app.mjs && node --check guide.mjs && node --check goals.mjs && node --check structure.mjs && node --check graph.mjs && node --check model.mjs && git diff --check HEAD^ HEAD

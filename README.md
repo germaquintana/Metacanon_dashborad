@@ -58,3 +58,7 @@ No hay instalación, compilación, dependencias de producción ni servidor propi
 ## Conciliación incremental DIMAO
 
 Con permisos de lectura en el origen, recupera el índice y el árbol Git recursivo del mismo commit. Conserva ambos archivos fuera del directorio de publicación. Ejecuta `node tests/check.mjs snapshot.json /ruta/indice.md /ruta/arbol.json` para identificar altas, bajas, cambios de blob y diferencias entre índice y árbol. Lee los expedientes nuevos o modificados antes de actualizar los campos aprobados del snapshot. Verifica de nuevo la proyección, ejecuta `node tests/guide.mjs` y comprueba Pages después del commit de publicación.
+
+## Producción autónoma y calidad · 10-12-2026
+
+[Centro de control](https://germaquintana.github.io/Metacanon_dashborad/calidad.html). La pestaña Calidad amplía el mismo dashboard, conserva las rutas anteriores y reutiliza estilos. Presenta únicamente agregados de la auditoría autorizada del 10-12-2026, con corte propio explícito. El HTML es una proyección estática revisada; no se conecta a fuentes privadas ni afirma actualización automática. Los registros de origen y la evaluación individual conservan sus permisos. Actualizar únicamente después de reconciliar fuentes y verificar autorización de los agregados; ejecutar pruebas existentes y `node tests/quality.mjs`. No se suman capturas, preparaciones y expedientes. No modificar estados de origen al actualizar la vista.
