@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const h=read('calidad.html'),i=read('index.html'),m=read('manual.html');
+assert.ok(i.includes('href="calidad.html">Calidad</a>'));
+assert.ok(m.includes('href="calidad.html"'));
+for(const r of ['general','recorrido','mapa','tareas','fuentes'])assert.ok(h.includes('./#/'+r));
+assert.ok(h.includes('aria-current="page"')&&h.includes('2026-12-10T10:09:00-03:00'));
+assert.equal([...h.matchAll(/Ejecutor \d{2}<\/span>.*?<strong>(\d+)<\/strong>/g)].reduce((n,x)=>n+Number(x[1]),0),35);
+assert.ok(h.includes('35 de 37 operaciones')&&h.includes('2 diferidas')&&h.includes('no es telemetría en tiempo real'));
+for(let n=1;n<=5;n++)assert.ok(h.includes('Q'+n+' ·'));
+assert.ok(!/GA-T-\d|@recoleta\.cl|message_id|metacanon_germainquintana|Gestionambientaltrabajo_recoleta/.test(h));
+assert.ok(h.includes('Sin medición consolidada'));
+console.log('QA calidad: PASS');

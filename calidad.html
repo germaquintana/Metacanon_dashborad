@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b43">
+<meta name="referrer" content="no-referrer">
+<title>Memoria de trabajo · Producción autónoma y calidad</title>
+<link rel="stylesheet" href="styles.css?v=1.3.1">
+<style>
+.quality{max-width:1200px;margin:auto}.quality .stats{grid-template-columns:repeat(4,minmax(0,1fr))}.quality .stat strong{font-variant-numeric:tabular-nums}.quality .problem{color:#9b422d}.quality .good{color:#087c73}.quality .qrow{display:grid;grid-template-columns:minmax(110px,1fr) minmax(80px,2fr) 45px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.quality .track{height:15px;background:#e5ecee;border-radius:5px;overflow:hidden}.quality .fill{height:100%;background:#23836f;border-radius:5px}.quality .tablewrap{overflow-x:auto}.quality table{width:100%;border-collapse:collapse;text-align:left;font-size:.94rem}.quality th,.quality td{padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:top}.quality th{color:var(--muted)}.quality summary{cursor:pointer;font-weight:650;margin:14px 0}.quality .qrow:last-child,.quality tr:last-child td{border-bottom:0}.quality .status{font-weight:650}.quality .actions{display:flex;flex-wrap:wrap;gap:10px}.quality .fresh{padding:11px 14px;border:1px solid #d1e1e5;border-radius:8px;background:#f0f6f7;margin:0 0 20px}.quality .two-col{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.quality .metric-note{font-size:.82rem;color:var(--muted);margin-top:8px}.quality .stat strong.problem{color:#9b422d}@media(max-width:850px){.quality .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.quality .two-col{grid-template-columns:1fr}}@media(max-width:450px){.quality .stat{padding:12px}.quality .stat strong{font-size:1.8rem}.quality th,.quality td{padding:9px 5px}.quality .qrow{gap:8px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+<header class="topbar">
+<a class="brand" href="./#/general"><span class="brand-icon" aria-hidden="true">m</span><span>Memoria de trabajo<small>Panorama y acción</small></span></a>
+<nav aria-label="Navegación principal"><a href="./#/general">General</a><a href="./#/recorrido">Pedagógico</a><a href="./#/mapa">Mapa</a><a href="./#/tareas">Tareas</a><a href="calidad.html" aria-current="page">Calidad</a></nav>
+<span class="cut">Corte 10-12-2026</span>
+</header>
+<main class="quality" id="contenido">
+<nav class="breadcrumbs" aria-label="Ubicación"><a href="./#/general">General</a><span>/</span>Calidad</nav>
+<div class="page-head"><div><p class="eyebrow">Centro de control · autonomía operativa</p><h1>Producción autónoma y calidad</h1><p>Comprueba si los ejecutores funcionan, producen y entregan resultados útiles. Los controles de disponibilidad, producción, calidad e integración se evalúan por separado.</p></div></div>
+<p class="fresh"><strong>Corte auditado:</strong> <time datetime="2026-12-10T10:09:00-03:00">10 de diciembre de 2026, 10:09 Chile</time>. Proyección estática revisada; no es telemetría en tiempo real. Requiere una nueva revisión para actualizarse.</p>
+<section class="stats" aria-label="Indicadores principales">
+<div class="stat"><span class="stat-label">Ejecutores habilitados</span><strong class="good">5/5</strong><small>Disponibilidad configurada y observada</small></div>
+<div class="stat"><span class="stat-label">Preparaciones persistidas</span><strong>35</strong><small>35 de 37 operaciones; 2 diferidas</small></div>
+<div class="stat"><span class="stat-label">Cola elegible</span><strong class="problem">0</strong><small>Preparación privada; no todo el trabajo</small></div>
+<div class="stat"><span class="stat-label">Productos última reposición</span><strong class="good">5/5</strong><small>Persistidos; integración no acreditada</small></div>
+</section>
+<section class="section panel" aria-labelledby="prioridad"><h2 id="prioridad">Qué requiere atención</h2><p><strong>Abastecimiento agotado.</strong> Cuatro ejecutores productivos no tenían unidades elegibles en sus últimos resultados terminados. La captura de correo tuvo un ciclo incompleto. La actividad del programador no equivale a una entrega de calidad.</p><p class="small muted">Próximas acciones: reponer unidades maduras sin duplicar productos, conciliar la captura incompleta y revisar las preparaciones para integrar las que resulten útiles.</p></section>
+<div class="two-col section">
+<section class="panel" aria-labelledby="produccion"><h2 id="produccion">Preparaciones por ejecutor</h2><p class="small muted">Acumuladas en ocho lotes privados. El ejecutor 02 tiene función de captura y se mide aparte.</p>
+<div class="qrow"><span>Ejecutor 01</span><div class="track" role="img" aria-label="1 preparaciones"><div class="fill" style="width:7.142857142857142%"></div></div><strong>1</strong></div><div class="qrow"><span>Ejecutor 02</span><div class="track" role="img" aria-label="0 preparaciones"><div class="fill" style="width:0%"></div></div><strong>0</strong></div><div class="qrow"><span>Ejecutor 03</span><div class="track" role="img" aria-label="8 preparaciones"><div class="fill" style="width:57.14285714285714%"></div></div><strong>8</strong></div><div class="qrow"><span>Ejecutor 04</span><div class="track" role="img" aria-label="14 preparaciones"><div class="fill" style="width:100%"></div></div><strong>14</strong></div><div class="qrow"><span>Ejecutor 05</span><div class="track" role="img" aria-label="12 preparaciones"><div class="fill" style="width:85.71428571428571%"></div></div><strong>12</strong></div>
+<p class="metric-note">Total 35. La atribución por ejecutor proviene de los lotes; no implica comprobación independiente de todos los identificadores de disparo.</p></section>
+<section class="panel" aria-labelledby="captura"><h2 id="captura">Captura de correo</h2><p class="small muted">Persistencia y unicidad son diferentes de la verificación integral.</p><div class="qrow"><span>Incorporaciones desde la transición</span><span></span><strong>8</strong></div><div class="qrow"><span>Informativas</span><div class="track" role="img" aria-label="6 de 8 informativas"><div class="fill" style="width:75%"></div></div><strong>6</strong></div><div class="qrow"><span>Revisión humana</span><div class="track" role="img" aria-label="2 de 8 para revisión humana"><div class="fill" style="width:25%;background:#b1792d"></div></div><strong>2</strong></div><p class="metric-note">Registro acumulado: 658 identificadores únicos, 0 duplicados en el corte. Alta automática Trello y verificación integral de los ocho ciclos aún no acreditadas.</p></section>
+</div>
+<section class="section panel" aria-labelledby="control"><h2 id="control">Control de calidad</h2><div class="tablewrap"><table><thead><tr><th>Nivel</th><th>Estado observado</th><th>Qué debe comprobarse</th></tr></thead><tbody>
+<tr><td>Q1 · Disponibilidad</td><td class="status good">Acreditada</td><td>Disparos y habilitación</td></tr>
+<tr><td>Q2 · Producción</td><td class="status good">Acreditada en preparación</td><td>Resultado material y persistencia</td></tr>
+<tr><td>Q3 · Calidad técnica</td><td class="status">Parcial</td><td>Criterios de aceptación, pruebas y revisión independiente</td></tr>
+<tr><td>Q4 · Integración</td><td>Sin medición consolidada</td><td>Producto incorporado al expediente competente</td></tr>
+<tr><td>Q5 · Utilidad efectiva</td><td>Sin medición consolidada</td><td>Necesidad resuelta y tiempo humano ahorrado</td></tr>
+</tbody></table></div><details><summary>Cómo interpretar los indicadores</summary><p>Una preparación completa no es un cierre de tarea ni aprobación institucional. Un dato desconocido no es cero. Los conteos de correo, preparaciones y expedientes tienen universos distintos y no se suman. Las metas de calidad no están aprobadas por esta vista.</p></details></section>
+<section class="section panel"><h2>Supervisión y continuidad</h2><p>Revisa los disparos en ChatGPT y los resultados con tus permisos de origen. La vista no solicita credenciales ni modifica tareas, correos o expedientes.</p><div class="actions"><a class="button primary" href="https://chatgpt.com/tasks" target="_blank" rel="noopener noreferrer">Tareas programadas</a><a class="button" href="./#/general">Volver al panorama</a><a class="button" href="./#/fuentes">Fuentes y criterios</a></div><p class="metric-note">Procedencia: auditoría de los cinco ejecutores, lotes privados de preparación y registro canónico de captura. Se muestran exclusivamente agregados autorizados; los originales conservan sus permisos. Corte de calidad independiente del corte de las carteras.</p></section>
+</main>
+<footer><span>Memoria de trabajo · Calidad 1.0.0</span><a href="manual.html">Manual rápido</a><a href="./#/general">Panorama</a></footer>
+</body></html>
