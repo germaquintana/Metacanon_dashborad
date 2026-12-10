@@ -9,4 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: node tests/check.mjs && node tests/guide.mjs && node tests/quality.mjs && node --check app.mjs && node --check guide.mjs && node --check goals.mjs && node --check structure.mjs && node --check graph.mjs && node --check model.mjs && git diff --check HEAD^ HEAD
+        with:
+          fetch-depth: 0
+      - run: node tests/check.mjs && node tests/guide.mjs && node tests/quality.mjs && node --check app.mjs && node --check guide.mjs && node --check goals.mjs && node --check structure.mjs && node --check graph.mjs && node --check model.mjs && git diff --check 8bdfe55692e1eb8ff1b26f7ce28bc128d4a824fe HEAD
