@@ -1,4 +1,4 @@
-import {taskPlacement} from './structure.mjs?v=1.3.2';
+import {taskPlacement} from './structure.mjs?v=1.4.0';
 export const statuses = {active:'En curso',review:'En revisión',waiting:'En espera',planned:'Planificada',closed:'Cierre registrado',proposal:'Propuesta',recurring:'Recurrente',unknown:'Sin verificar'};
 export const modes = {auto:'Preparación automatizable',condition:'Condicionada',human:'Humana',unknown:'Por evaluar',na:'Sin acción activa'};
 export const addressed = t => ['active','review','closed'].includes(t.status);
@@ -14,7 +14,7 @@ export function parseRoute(hash, data) {
   if(s==='/pedagogico'||s.startsWith('/pedagogico?'))s=s.replace('/pedagogico','/recorrido');
   if(s.startsWith('tarjeta/'))s='/tarjeta/'+s.slice(8);
   const [path,query='']=s.split('?'),p=new URLSearchParams(query),parts=path.split('/').filter(Boolean);
-  const state={view:parts[0]||'general',line:parts[1]||'',task:parts[1]||''};
+  const state={view:parts[0]||'general',line:parts[0]==='tarea'?'':parts[1]||'',task:parts[1]||''};
   for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work','area','subline','group'])if(p.has(k))state[k]=p.get(k);
   if(['tarea','recorrido'].includes(state.view)&&p.has('line'))state.line=p.get('line');
   if(state.view==='recorrido'&&p.has('task'))state.task=p.get('task');
@@ -40,6 +40,8 @@ export function matches(t,r) {
   if(r.mode&&t.mode!==r.mode)return false;
   if(r.activity&&t.activity!==r.activity)return false;
   if(r.q&&!`${t.id} ${t.title} ${t.next} ${t.activity}`.toLocaleLowerCase('es').includes(r.q.toLocaleLowerCase('es')))return false;
+  if(r.metric==='p0'&&(!t.id.startsWith('GA-T-')||t.priority!=='P0'||t.status==='closed'))return false;
+  if(r.metric==='dimao'&&!t.id.startsWith('GA-T-'))return false;
   if(r.metric==='addressed'&&!addressed(t))return false;
   if(r.metric==='active'&&!['active','review'].includes(t.status))return false;
   if(r.metric==='deadline'&&(t.deadlineKind!=='official'||t.status==='closed'))return false;
