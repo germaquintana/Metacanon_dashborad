@@ -1,4 +1,4 @@
-import {allItems,counts,modes,statuses,selectItems,routeURL} from './model.mjs?v=1.4.0';
+import {allItems,counts,modes,statuses,selectItems,routeURL} from './model.mjs?v=1.4.1';
 import {globalGoal,scopeGoals,lineGoals,activityGoals,taskGoal,objectiveChain} from './goals.mjs?v=1.4.0';
 import {environmentalArea,environmentalSublines,findSubline} from './structure.mjs?v=1.4.0';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

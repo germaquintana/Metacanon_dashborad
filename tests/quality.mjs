@@ -11,7 +11,7 @@ assert.ok(h.includes('135 de 137 operaciones')&&h.includes('2 diferidas')&&h.inc
 for(let n=1;n<=5;n++)assert.ok(h.includes('Q'+n+' ·'));
 assert.ok(!/GA-T-\d|@recoleta\.cl|message_id|metacanon_germainquintana|Gestionambientaltrabajo_recoleta/.test(h));
 assert.ok(h.includes('Sin medición consolidada'));
-console.log('QA calidad: PASS');
+
 import {parseRoute,selectItems} from '../model.mjs';
 const data=JSON.parse(read('snapshot.json'));
 for (const [metric,n] of [['p0',12],['dimao',124]]) assert.equal(selectItems(data,parseRoute('#/tareas?metric='+metric,data)).length,n);
@@ -22,3 +22,12 @@ for (const [,id] of h.matchAll(/href="\.\/#\/tareas\?q=(\d+)"/g)) {
  assert.ok(selectItems(data,parseRoute('#/tareas?q='+id,data)).some(t=>t.id===task&&t.url.endsWith('/'+task+'.md')));
 }
 for (const [,anchor] of h.matchAll(/href="#([^"]+)"/g)) assert.ok(h.includes('id="'+anchor+'"'));
+
+for (const segment of ['active','closed','unaddressed','addressed']) {
+ const page=parseRoute('#/linea/ga-control?metric=p0&segment='+segment,data);
+ assert.equal(page.segment,segment);
+ const base=selectItems(data,{line:page.line,metric:'p0'});
+ const subset=base.filter(t=>segment==='active'?['active','review'].includes(t.status):segment==='closed'?t.status==='closed':['active','review','closed'].includes(t.status)===(segment==='addressed'));
+ assert.deepEqual(selectItems(data,page),subset);
+}
+console.log('QA calidad y segmentos: PASS');

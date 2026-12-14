@@ -15,7 +15,7 @@ export function parseRoute(hash, data) {
   if(s.startsWith('tarjeta/'))s='/tarjeta/'+s.slice(8);
   const [path,query='']=s.split('?'),p=new URLSearchParams(query),parts=path.split('/').filter(Boolean);
   const state={view:parts[0]||'general',line:parts[0]==='tarea'?'':parts[1]||'',task:parts[1]||''};
-  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work','area','subline','group'])if(p.has(k))state[k]=p.get(k);
+  for(const k of ['scope','status','mode','metric','segment','activity','q','universe','origin','focus','work','area','subline','group'])if(p.has(k))state[k]=p.get(k);
   if(['tarea','recorrido'].includes(state.view)&&p.has('line'))state.line=p.get('line');
   if(state.view==='recorrido'&&p.has('task'))state.task=p.get('task');
   // Los enlaces antiguos a agrupaciones DIMAO conservan ese conjunto como filtro.
@@ -25,7 +25,7 @@ export function parseRoute(hash, data) {
 export function routeURL(r) {
   const path=r.view==='tarea'?'/tarea/'+encodeURIComponent(r.task):r.view==='linea'?'/linea/'+r.line:r.view==='tarjeta'?'/tarjeta/'+r.task:r.view==='mapa'&&r.line?'/mapa/'+r.line:'/'+(r.view||'general');
   const p=new URLSearchParams();
-  for(const k of ['scope','status','mode','metric','activity','q','universe','origin','focus','work','area','subline','group'])if(r[k])p.set(k,r[k]);
+  for(const k of ['scope','status','mode','metric','segment','activity','q','universe','origin','focus','work','area','subline','group'])if(r[k])p.set(k,r[k]);
   if(['tarea','recorrido'].includes(r.view)&&r.line)p.set('line',r.line);
   if(r.view==='recorrido'&&r.task)p.set('task',r.task);
   return '#'+path+(p.size?'?'+p:'');
@@ -40,6 +40,10 @@ export function matches(t,r) {
   if(r.mode&&t.mode!==r.mode)return false;
   if(r.activity&&t.activity!==r.activity)return false;
   if(r.q&&!`${t.id} ${t.title} ${t.next} ${t.activity}`.toLocaleLowerCase('es').includes(r.q.toLocaleLowerCase('es')))return false;
+  if(r.segment==='closed'&&t.status!=='closed')return false;
+  if(r.segment==='active'&&!['active','review'].includes(t.status))return false;
+  if(r.segment==='addressed'&&!addressed(t))return false;
+  if(r.segment==='unaddressed'&&addressed(t))return false;
   if(r.metric==='p0'&&(!t.id.startsWith('GA-T-')||t.priority!=='P0'||t.status==='closed'))return false;
   if(r.metric==='dimao'&&!t.id.startsWith('GA-T-'))return false;
   if(r.metric==='addressed'&&!addressed(t))return false;

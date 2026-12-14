@@ -6,3 +6,9 @@
 - Las fichas permiten abrir el expediente y acceder con permisos al índice de productos. Calidad distingue la producción acumulada de la atribución y de la aplicación en origen. Los cuatro encargos figuran según el momento de activación.
 - Pruebas locales superadas con check.mjs contra inventario y versiones de origen, guide.mjs y quality.mjs. Concordancia de 124 identificadores y versiones, sin faltantes ni bajas. Pruebas de privacidad, rutas directas, filtros, cuatro tareas de calidad y 197 recorridos consultables.
 - Tras el commit comprobar main, despliegue de Pages, navegación y permisos de origen por separado. Revertir solo este cambio por commit inverso sobre la versión vigente y verificar Pages. Preservar cambios posteriores. La vista no escribe en las fuentes.
+
+## Verificación y ajuste de filtros
+
+La publicación b2526ad5b1aab4c6f46813bc5879f7d76813c38b completó compilación y despliegue en [Pages](https://github.com/germaquintana/Metacanon_dashborad/actions/runs/49299268953). Se comprobaron en la web los 12 registros P0, los 124 expedientes, la planificación, la navegación desde Calidad y los destinos de tres fichas. La lectura de las tres tarjetas se comprobó por separado con los permisos de origen.
+
+La versión 1.4.1 conserva la selección de prioridad al abrir segmentos de avance. Los indicadores ajustan la cifra a su selección de destino y distinguen el total original. Prueba de renderizado local sobre 12 combinaciones, con 296 enlaces coincidentes con sus registros. Verificar el nuevo despliegue por separado. Reversión acotada al ajuste mediante commit inverso sin tocar la proyección.
