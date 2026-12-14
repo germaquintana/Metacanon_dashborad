@@ -12,3 +12,11 @@
 La publicación b2526ad5b1aab4c6f46813bc5879f7d76813c38b completó compilación y despliegue en [Pages](https://github.com/germaquintana/Metacanon_dashborad/actions/runs/49299268953). Se comprobaron en la web los 12 registros P0, los 124 expedientes, la planificación, la navegación desde Calidad y los destinos de tres fichas. La lectura de las tres tarjetas se comprobó por separado con los permisos de origen.
 
 La versión 1.4.1 conserva la selección de prioridad al abrir segmentos de avance. Los indicadores ajustan la cifra a su selección de destino y distinguen el total original. Prueba de renderizado local sobre 12 combinaciones, con 296 enlaces coincidentes con sus registros. Verificar el nuevo despliegue por separado. Reversión acotada al ajuste mediante commit inverso sin tocar la proyección.
+
+## Revisión de tarde del 14 de diciembre
+
+Versión 1.4.2, datos 1.1.3, base f16a2bc38ab2fc77ab837ea8040c5178b1490b25. Contraste de las 15:16 en la fuente 3b2eb4e1dced280e4cc74d75fc1093afec299e32. Relectura de las 24 fichas modificadas desde la mañana. De 124 expedientes hay 34 con cierre registrado, 90 abiertos y 8 P0 abiertas. El cierre de coordinación inicial del PAC deja vigente la consolidación. Los cierres provienen del origen y no se atribuyen a los productores.
+
+Calidad a las 15:18. Las cuatro aplicaciones privadas tienen salida. Para una se verificó un vínculo directo con el disparo. El registro de captura creció en cuatro identificadores únicos tras la intervención. La verificación posterior independiente se distingue del resultado que informó el ejecutor.
+
+QA previa superada con check, guide, quality y 300 enlaces de indicadores en 12 combinaciones. Confirmar el despliegue y las selecciones de la nueva versión. Revertir mediante cambio inverso de esta revisión si fuese necesario, sin restaurar estados anteriores en las fuentes.

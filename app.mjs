@@ -6,9 +6,9 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=(n,d)=>d?new Intl.NumberFormat('es-CL',{maximumFractionDigits:1}).format(100*n/d)+' %':'Sin base';
 const metricNames={closed:'Cierres registrados',p0:'P0 abiertas de DIMAO',dimao:'Expedientes DIMAO',addressed:'Trabajo abordado',active:'En curso o revisión',deadline:'Plazo oficial documentado',uncertain:'Plazo por verificar',unaddressed:'Otros estados'};
-const UI_VERSION='1.4.1';
+const UI_VERSION='1.4.2';
 let data,r,items;const saved=new Map();
-try{const res=await fetch('./snapshot.json?v=1.1.2',{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);data=await res.json();items=allItems(data,true);start();}
+try{const res=await fetch('./snapshot.json?v=1.1.3',{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);data=await res.json();items=allItems(data,true);start();}
 catch(e){$('#contenido').innerHTML='<h1>No se pudo leer el panorama</h1><p>La fuente de esta versión no está disponible. Recarga esta misma dirección para reintentar.</p><button onclick="location.reload()">Reintentar</button>';console.error(e);}
 function link(label,next,cls=''){return `<a class="${cls}" href="${routeURL(next)}">${label}</a>`;}
 function clean(changes={}){return {...r,...changes,task:changes.task||''};}
@@ -118,7 +118,7 @@ function mapPage(){
 function coverageBox(detailed=false){
  if(!data.coverage)return '';
  const ga=data.coverage.sources.find(x=>x.id==='dimao'),inv=inventory(data),date=new Date(data.coverage.checkedAt).toLocaleString('es-CL',{timeZone:'America/Santiago',dateStyle:'short',timeStyle:'short'});
- const intro=`<p><strong>DIMAO revisado el ${esc(date)}.</strong> Coordinación revisada en la misma fecha. Los demás ámbitos conservan sus cortes. DIMAO: ${ga.projectedCount}/${ga.sourceCount} expedientes registrados. ${inv.archive.length} issues históricas se consultan en archivo. ${link('Ver cobertura y límites',{view:'fuentes'})}.</p>`;
+ const intro=`<p><strong>DIMAO revisado el ${esc(date)}.</strong> Coordinación revisada durante la mañana. Los demás ámbitos conservan sus cortes. DIMAO: ${ga.projectedCount}/${ga.sourceCount} expedientes registrados. ${inv.archive.length} issues históricas se consultan en archivo. ${link('Ver cobertura y límites',{view:'fuentes'})}.</p>`;
  if(!detailed)return `<div class="coverage-note">${intro}<p class="small">Personal y comercial sigue sin una fuente de seguimiento verificada. La cobertura se refiere a tareas registradas, no a todo el buzón o todo Trello.</p></div>`;
  const states={complete:'Conciliado',archive:'Archivo separado',retained:'Corte conservado',no_base:'Sin base de cobertura'};
  return `<section class="panel coverage-detail"><h2>Cobertura de las fuentes</h2>${intro}<table class="method-table"><thead><tr><th>Origen</th><th>Cobertura</th><th>Alcance</th></tr></thead><tbody>${data.coverage.sources.map(c=>`<tr><td>${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.label)}</a>`:esc(c.label)}<br><span class="small muted">${states[c.status]}</span></td><td>${c.sourceCount==null?'Total sin base':c.projectedCount+' / '+c.sourceCount}<br><span class="small muted">${esc(c.dataCut||data.snapshot)}</span></td><td>${esc(c.note)}</td></tr>`).join('')}</tbody></table><p class="small muted">${esc(data.coverage.mailCoverage)}</p></section>`;

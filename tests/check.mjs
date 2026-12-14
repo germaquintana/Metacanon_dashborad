@@ -80,11 +80,11 @@ if (sourceIndexPath || sourceTreePath) {
   console.log(JSON.stringify({ ok, indexed: indexIds.size, projected: projected.size, missing, removed, changed, withoutFile, outsideIndex }));
   if (!ok) process.exitCode = 1;
 }
-if(d.release==='1.1.2'){
+if(['1.1.2','1.1.3'].includes(d.release)){
  const ga=selectItems(d,{metric:'dimao'}),p0=selectItems(d,{metric:'p0'});
  assert.equal(ga.length,124);
- assert.equal(ga.filter(t=>t.status==='closed').length,16);
- assert.equal(p0.length,12);
+ assert.equal(ga.filter(t=>t.status==='closed').length,d.release==='1.1.3'?34:16);
+ assert.equal(p0.length,d.release==='1.1.3'?8:12);
  assert.ok(p0.every(x=>x.priority==='P0'&&x.status!=='closed'&&ga.some(t=>t.id===x.id)));
  assert.equal(refs.length,17);
  assert.equal(work.length,161);

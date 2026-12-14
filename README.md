@@ -2,7 +2,7 @@
 
 [Abrir el dashboard](https://germaquintana.github.io/Metacanon_dashborad/) · [Modo pedagógico](https://germaquintana.github.io/Metacanon_dashborad/#/recorrido) · [Manual rápido de usuario](https://germaquintana.github.io/Metacanon_dashborad/manual.html)
 
-Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Interfaz 1.4.1 con datos 1.1.2 y revisión incremental DIMAO del 14-12-2026, America/Santiago.
+Interfaz estática en el repositorio público existente, publicada por GitHub Pages desde `main` y `/`. Interfaz 1.4.2 con datos 1.1.3 y revisión incremental DIMAO del 14-12-2026, America/Santiago.
 
 El recorrido es **General → selección combinada → línea → ficha → lector Trello**, con un mapa SVG alternativo de **ámbito → línea → actividad → tarea**. Cada línea y ficha tiene una URL; filtros, búsqueda y actividad viajan en el fragmento. El historial conserva desplazamiento y posición del mapa. Los enlaces históricos `#linea-1` a `#linea-13`, `#mapa`, `#cartera`, `#estrategia`, `#ambitos`, `#aprendizaje` y `#tarjeta/SHORTLINK` se resuelven a las vistas equivalentes.
 
@@ -20,18 +20,18 @@ La organización de Gestión Ambiental respeta el índice de `gestionambiental_r
 
 El titular autorizó expresamente el 01-12-2026 una **proyección mínima depurada**: códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas, con vínculos Trello acreditados. No se incorporan nombres individuales, domicilios, contactos, comunicaciones, documentos ni datos individuales de participación política. Se conserva el histórico del repositorio. Las fuentes completas mantienen sus permisos.
 
-La proyección de `snapshot.json` usa el índice y las fichas DIMAO de `817a6a65cecc8c373919b65a6b582d676eb074e8` y las referencias de coordinación de la revisión 228. Cualquier diferencia de estado se resuelve en favor del expediente. Las otras líneas conservan la fecha de consulta de cada inventario.
+La proyección de `snapshot.json` usa el índice y las fichas DIMAO de `3b2eb4e1dced280e4cc74d75fc1093afec299e32` y las referencias de coordinación de la revisión 228. Cualquier diferencia de estado se resuelve en favor del expediente. Las otras líneas conservan la fecha de consulta de cada inventario.
 
 `coverage` conserva la procedencia y el alcance de cada inventario. La referencia personal y comercial carece de inventario verificable. Consultar un registro no acredita trabajo ejecutado. [Ver P0 abiertas de DIMAO](https://germaquintana.github.io/Metacanon_dashborad/#/tareas?metric=p0) · [Ver expedientes](https://germaquintana.github.io/Metacanon_dashborad/#/tareas?metric=dimao).
 
 | Indicador | Revisión verificada | Interpretación |
 |---|---:|---|
 | Inventario de carteras proyectadas | 161 registros | Unidades distintas por línea; no horas ni esfuerzo |
-| Abordados registrados | 107/161 | En curso, revisión o cierre; no ejecución física |
-| Cierres registrados | 19/152 con base | 9 registros sin base de avance |
-| En espera | 29/161 | Puede coincidir con modalidad humana o condicionada |
+| Abordados registrados | 109/161 | En curso, revisión o cierre; no ejecución física |
+| Cierres registrados | 37/152 con base | 9 registros sin base de avance |
+| En espera | 27/161 | Puede coincidir con modalidad humana o condicionada |
 | Coordinación aparte | 17 punteros | 9 abordados, 7 cierres, 1 espera; no trabajo nuevo |
-| DIMAO | 124/124 expedientes del índice, 16 cierres | Coincidencia exacta de IDs con el origen consultado |
+| DIMAO | 124/124 expedientes del índice, 34 cierres | Coincidencia exacta de IDs con el origen consultado |
 | Archivo histórico | 19 issues formativas | Fuera de la cartera actual; abiertas en GitHub, vigencia por revisar |
 | Consulta global | 197 registros | 161 + 17 + 19, presentados con su categoría; no es total de tareas activas |
 | Subtareas | 23 | Dentro de sus tareas, sin sumar volumen |
