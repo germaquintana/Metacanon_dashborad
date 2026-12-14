@@ -2,7 +2,7 @@
 
 [Abrir el tablero](https://germaquintana.github.io/Metacanon_dashborad/) · [Guía rápida](https://germaquintana.github.io/Metacanon_dashborad/manual.html) · [Fuentes y cortes](https://germaquintana.github.io/Metacanon_dashborad/#/fuentes)
 
-Interfaz 2.0.0 y proyección 1.2.0, servidas por GitHub Pages desde main, en la raíz del mismo repositorio. El sitio es estático. Cada origen conserva autoridad y permisos.
+Interfaz 2.0.1 y proyección 1.2.0, servidas por GitHub Pages desde main, en la raíz del mismo repositorio. El sitio es estático. Cada origen conserva autoridad y permisos.
 
 ## Recorrido
 

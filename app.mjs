@@ -1,7 +1,7 @@
 import {relevance,statuses,modes,allItems,selectItems,parseRoute,routeURL,inventory} from './model.mjs?v=2';
 import {environmentalArea as GA,environmentalSublines as subs,findSubline} from './structure.mjs?v=1.4.0';
 import {scopeGoals,lineGoals,activityGoals,taskGoal} from './goals.mjs?v=1.4.0';
-import {makeWorkBrief,guideContext} from './guide.mjs?v=2';
+import {makeWorkBrief,guideContext} from './guide.mjs?v=2.0.1';
 import {mountGraph} from './graph.mjs?v=2';
 
 const el=id=>document.getElementById(id);
@@ -227,6 +227,10 @@ function render(){
 function start(d){
  init(d);
  history.scrollRestoration='manual';
+ document.querySelector('.skip').addEventListener('click',event=>{
+  event.preventDefault();
+  el('contenido').focus();
+ });
  document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash&&a.origin===location.origin)saved.set(location.hash,scrollY)});
  window.addEventListener('hashchange',render);
  el('search').onsubmit=e=>{e.preventDefault();const q=el('query').value.trim();go(q?{...tasks,q,universe:'all'}:tasks)};

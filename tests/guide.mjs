@@ -30,7 +30,7 @@ assert.ok(guideContext(d,{view:'recorrido',line:'ga-control',task:'GA-T-2026-003
 assert.ok(guideContext(d,{view:'recorrido',task:'NO-EXISTE'}).error);
 const taskR={view:'recorrido',scope:'laboral',line:'ga-clima',activity:'Fichas, alineamiento e indicadores',task:'GA-T-2026-0033'};
 const p06=all.find(t=>t.id===taskR.task),html=renderGuide(d,taskR);assert.ok(html.includes('44 fichas técnicas PAJC preparadas'));assert.ok(html.includes(p06.next));assert.equal(p06.mode,'human','Conservar el siguiente paso humano conciliado en el origen');assert.equal(p06.subtasks[0].done,true);assert.ok(html.includes('Completada documentalmente'));assert.ok(html.includes('0/44 validadas'));assert.ok(html.includes('Cómo se conecta tu trabajo'));assert.ok(html.includes('Preparar trabajo en otro chat'));assert.ok(html.includes('origen'));
-assert.ok(renderGuide(d,{view:'recorrido'}).includes('Hola, Germain.'));
+assert.ok(renderGuide(d,{view:'recorrido'}).includes('Memoria de trabajo'));
 assert.ok(renderGuide(d,{view:'recorrido',q:'<script>alert(1)</script>'}).includes('&lt;script&gt;'));
 assert.equal(JSON.stringify(d),before,'La vista no modifica datos ni registra trabajo por navegar');
 console.log(JSON.stringify({ok:true,scopeGoals:d.scopes.length,lineGoals:d.lines.length,activityGoals:new Set(all.map(t=>t.activity)).size,taskPaths:all.length,checks:'cadena de objetivos, cobertura, enlaces profundos, filtros, preparación, cierre, datos inmutables'}));

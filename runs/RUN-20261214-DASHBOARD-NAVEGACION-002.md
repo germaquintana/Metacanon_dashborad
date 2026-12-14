@@ -18,3 +18,14 @@ La ficha prioriza la próxima acción, distingue controles internos de plazos of
 ## Entrega
 
 Verificar el despliegue de Pages y repetir las rutas en el navegador. Una prueba local por sí sola no acredita la entrega web ni el acceso del visitante a documentos privados. Reversión mediante un commit inverso de los cambios de esta entrega, revisando diferencias concurrentes y sin sobrescribir cambios posteriores.
+
+## Comprobación publicada
+
+GitHub Pages completó la compilación y el despliegue de 6b27e78dbc3ec16792a346b7af9bdb4b7178df55. Relectura de los 15 archivos del cambio. En la URL habitual se observó la interfaz 2.0 con datos 1.2.0.
+
+- Ocho registros en las prioridades de DIMAO. Al elegir «En curso» se obtuvieron tres. Se abrió una ficha y al volver se mantuvieron los tres y el filtro.
+- Laboral → Gestión Ambiental → Gestión Hídrica → actividad → ficha 0076 → primera subtarea. Se comprobó la vuelta a la ficha, la ampliación de productos y evidencias, y el regreso a la selección original.
+- La búsqueda por GH-MRV-02 devolvió la ficha 0076. CERI mostró primero la ficha 0116. Se abrieron Mapa, Guía rápida y Calidad.
+- Se verificó la presencia de accesos al expediente, matriz y Trello. El navegador público no acredita el acceso privado de cada lector.
+
+Ajuste 2.0.1 tras la comprobación. El enlace de accesibilidad transfiere el foco al contenido sin reemplazar la ruta y la plantilla heredada conserva un saludo genérico. No cambia la proyección.
