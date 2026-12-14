@@ -20,7 +20,7 @@ for(const t of all){
 const r={view:'recorrido',scope:'laboral',line:'ga-residuos',activity:'Reciclaje municipal, establecimientos y comunidad',task:'GA-T-2026-0087',status:'waiting',mode:'condition',work:'1'};
 const decoded=parseRoute(routeURL(r),d);for(const k of Object.keys(r))assert.equal(decoded[k],r[k]);
 const c=guideContext(d,r);assert.equal(c.level,5);assert.equal(selectItems(d,{...r,task:''}).length,d.release==='1.1.0'?2:3,'El filtro de actividad conserva las tareas condicionadas en espera');
-assert.equal(selectItems(d,{...r,activity:'',task:''}).length,d.release==='1.1.3'?7:d.release==='1.1.2'?6:d.release==='1.1.1'?5:4,'Intersección de espera, línea y modalidad');
+assert.equal(selectItems(d,{...r,activity:'',task:''}).length,['1.1.3','1.2.0'].includes(d.release)?7:d.release==='1.1.2'?6:d.release==='1.1.1'?5:4,'Intersección de espera, línea y modalidad');
 assert.equal(guideContext(d,{view:'recorrido'}).level,0);
 assert.equal(guideContext(d,{view:'recorrido',scope:'laboral'}).level,1);
 assert.equal(guideContext(d,{view:'recorrido',line:'ga-clima'}).level,2);
@@ -41,7 +41,7 @@ assert.deepEqual(environmentalSublines.map(s=>s.id),['01','02','03','04','05','0
 assert.equal(environmentalSublines.reduce((n,s)=>n+ga.filter(t=>t.subline===s.id).length,0),ga.length,'La nueva jerarquía no duplica volumen');
 assert.deepEqual(selectItems(d,{area:'gestion-ambiental',subline:'03'}).map(t=>t.id).sort(),['GA-T-2026-0040','GA-T-2026-0076','GA-T-2026-0077','GA-T-2026-0078']);
 assert.deepEqual(selectItems(d,{area:'gestion-ambiental',subline:'04'}).map(t=>t.id).sort(),['GA-T-2026-0003','GA-T-2026-0008','GA-T-2026-0047']);
-assert.equal(selectItems(d,{area:'gestion-ambiental',subline:'02',status:'waiting',mode:'condition'}).length,d.release==='1.1.3'?6:d.release==='1.1.0'?4:5);
+assert.equal(selectItems(d,{area:'gestion-ambiental',subline:'02',status:'waiting',mode:'condition'}).length,['1.1.3','1.2.0'].includes(d.release)?6:d.release==='1.1.0'?4:5);
  if(d.release!=='1.1.0') assert.ok(selectItems(d,{area:'gestion-ambiental',subline:'02',status:'waiting',mode:'condition'}).some(t=>t.id==='GA-T-2026-0120'));
 assert.equal(graphLayout(d,{view:'mapa',line:'ga-energia-agua',subline:'03'}).nodes.filter(n=>n.kind==='task').length,3,'El mapa conserva el filtro hídrico');
 const legacy=parseRoute('#/recorrido?line=ga-energia-agua&status=waiting',d);assert.equal(legacy.group,'ga-energia-agua');assert.equal(legacy.area,'gestion-ambiental');assert.equal(legacy.status,'waiting');
@@ -60,7 +60,7 @@ console.log(JSON.stringify({ok:true,mode:'pedagogico',environmentalTasks:ga.leng
 if(d.archive){
  assert.equal(d.archive.length,19);assert.equal(selectItems(d,{universe:'archive'}).length,19);
  assert.equal(selectItems(d,{}).filter(t=>t.archived).length,0,'Archivo fuera del volumen actual');
- assert.equal(selectItems(d,{universe:'all'}).length,['1.1.2','1.1.3'].includes(d.release)?197:d.release==='1.1.1'?192:191,'Cartera, punteros y archivo consultables');
+ assert.equal(selectItems(d,{universe:'all'}).length,['1.1.2','1.1.3','1.2.0'].includes(d.release)?197:d.release==='1.1.1'?192:191,'Cartera, punteros y archivo consultables');
  assert.equal(selectItems(d,{universe:'all',q:'CERI'})[0].id,'GA-T-2026-0116');
  assert.equal(selectItems(d,{universe:'all',q:'MT-W-2026-0004'})[0].reference,true);
  assert.equal(selectItems(d,{universe:'archive',q:'ISSUE-1'}).some(t=>t.id==='ISSUE-1'),true);

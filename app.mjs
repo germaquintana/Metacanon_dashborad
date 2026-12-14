@@ -1,139 +1,249 @@
-import {environmentalArea,findSubline} from './structure.mjs?v=1.4.0';
-import {renderGuide,bindGuide} from './guide.mjs?v=1.4.1';
-import {statuses,modes,addressed,allItems,parseRoute,routeURL,selectItems,counts,inventory} from './model.mjs?v=1.4.1';
-import {mountGraph} from './graph.mjs?v=1.4.1';
-const $=s=>document.querySelector(s);
+import {relevance,statuses,modes,allItems,selectItems,parseRoute,routeURL,inventory} from './model.mjs?v=2';
+import {environmentalArea as GA,environmentalSublines as subs,findSubline} from './structure.mjs?v=1.4.0';
+import {scopeGoals,lineGoals,activityGoals,taskGoal} from './goals.mjs?v=1.4.0';
+import {makeWorkBrief,guideContext} from './guide.mjs?v=2';
+import {mountGraph} from './graph.mjs?v=2';
+
+const el=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pct=(n,d)=>d?new Intl.NumberFormat('es-CL',{maximumFractionDigits:1}).format(100*n/d)+' %':'Sin base';
-const metricNames={closed:'Cierres registrados',p0:'P0 abiertas de DIMAO',dimao:'Expedientes DIMAO',addressed:'Trabajo abordado',active:'En curso o revisión',deadline:'Plazo oficial documentado',uncertain:'Plazo por verificar',unaddressed:'Otros estados'};
-const UI_VERSION='1.4.2';
-let data,r,items;const saved=new Map();
-try{const res=await fetch('./snapshot.json?v=1.1.3',{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);data=await res.json();items=allItems(data,true);start();}
-catch(e){$('#contenido').innerHTML='<h1>No se pudo leer el panorama</h1><p>La fuente de esta versión no está disponible. Recarga esta misma dirección para reintentar.</p><button onclick="location.reload()">Reintentar</button>';console.error(e);}
-function link(label,next,cls=''){return `<a class="${cls}" href="${routeURL(next)}">${label}</a>`;}
-function clean(changes={}){return {...r,...changes,task:changes.task||''};}
-function storePosition(){if(!r)return;const current={scroll:window.scrollY,focus:document.activeElement?.id||'',route:location.hash};saved.set(location.hash,current);history.replaceState({...history.state,...current,mt:true},'');}
-function navigate(next,{replace=false,restore=false}={}){
- storePosition();const url=typeof next==='string'?next:routeURL(next),previous=location.hash;
- const state={mt:true,parent:previous,scroll:restore?saved.get(url)?.scroll||0:0};history[replace?'replaceState':'pushState'](state,'',url);render();requestAnimationFrame(()=>window.scrollTo(0,state.scroll));
+const paths={
+ laboral:'M3 21h18M5 21V9m14 12V9M3 9h18L12 3 3 9Zm7 4v5m4-5v5',
+ personal:'M3 10l2-6h14l2 6a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0Zm2 3v7h14v-7m-9 7v-4h4v4',
+ politico:'M3 5h13v10H9l-4 4v-4H3ZM8 10h3m8-1h2v10h-2v3l-4-3h-4',
+ investigacion:'M9 3h6m-5 0v6L4 19q-1 2 2 2h12q3 0 2-2L14 9V3M8 14q2-1 4 0t4 0',
+ formacion:'M2 5q6-2 10 1 4-3 10-1v14q-6-2-10 1-4-3-10-1V5Zm10 1v14',
+ transversal:'M9 3h6v6H9zM3 15h6v6H3zm12 0h6v6h-6zm-3-6v3m-6 3v-3h12v3',
+ right:'M5 12h14m-6-6 6 6-6 6',up:'M12 20V4m-6 6 6-6 6 6',chev:'m9 6 6 6-6 6',external:'M8 5H4v15h15v-4M12 4h8v8m0-8L9 15',
+ copy:'M9 8h11v13H9zM5 16H3V3h12v2',folder:'M2 6V4h7l3 3h10v13H2V6Z',
+ check:'M3 12l6 6 12-12',list:'M8 6h13M8 12h13M8 18h13M3 6h.3M3 12h.3M3 18h.3',
+ link:'m9 15 6-6m-5-2 3-3a5 5 0 0 1 7 7l-3 3m-3 3-3 3a5 5 0 0 1-7-7l3-3',
+ plus:'M4 12h16M12 4v16',minus:'M4 12h16',clock:'M12 7v5l4 2M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0',
+ flag:'M5 21V4q4-2 8 0t7 0v10q-3 2-7 0t-8 0'
+};
+const icon=(id,size=19)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="${paths[id]}"/></svg>`;
+const link=(r,label,cl='')=>`<a class="${cl}" href="${esc(typeof r==='string'?r:routeURL(r))}">${label}</a>`;
+const outside=(url,label,cl='ext')=>/^https:\/\//.test(url||'')?`<a class="${cl}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ${icon('external',16)}</a>`:'';
+const plural=(n,one,many=one+'s')=>n+' '+(n===1?one:many);
+const fmt=v=>v?new Date(v.length===10?v+'T12:00:00-03:00':v).toLocaleDateString('es-CL',{day:'numeric',month:'short',year:'numeric',timeZone:'America/Santiago'}):'Sin corte';
+const metric={p0:'Prioridad máxima · DIMAO',dimao:'Expedientes DIMAO',active:'En curso o revisión',deadline:'Plazo oficial documentado',addressed:'Trabajo abordado',unaddressed:'Otros estados',uncertain:'Fecha por verificar',closed:'Cierre registrado',steps:'Con subtareas'};
+const scText={laboral:'Gestión Ambiental y Congreso Barrial',personal:'Proyectos y actividad comercial',politico:'Acuerdos y seguimiento de iniciativas',investigacion:'Investigación aplicada y tecnológica',formacion:'Aprendizaje y desarrollo de capacidades',transversal:'Coordinación de los ejecutores'};
+const home={view:'general'},nav={view:'recorrido'},tasks={view:'tareas'};
+const splitKey=['status','metric','segment','mode','q','universe','group'];
+const pick=(r,keys)=>Object.fromEntries(keys.filter(k=>r[k]).map(k=>[k,r[k]]));
+const keep=r=>pick(r,splitKey);
+let data,items,inv;
+const scope=id=>data.scopes.find(x=>x.id===id),line=id=>data.lines.find(x=>x.id===id),find=id=>items.find(t=>t.id===id);
+const status=t=>`<span class="tag ${t.archived?'archive':esc(t.status)}">${t.archived?'Archivo':esc(statuses[t.status]||'Sin verificar')}</span>`;
+const nothing=msg=>`<div class="empty"><h2>${esc(msg)}</h2>${link(home,'Volver a los ámbitos','btn')}</div>`;
+function hero(){
+ const ga=selectItems(data,{metric:'dimao'}),pr=ga.filter(t=>t.priority==='P0'&&t.status!=='closed').length;
+ return `<section class="hero"><div><div class="over">Gestión Ambiental · ${fmt(data.coverage.checkedAt)}</div>
+ <h1>${pr} prioridades abiertas</h1><p>${link({...tasks,metric:'dimao'},ga.length+' expedientes en DIMAO')} · ${link({...tasks,metric:'dimao',status:'closed'},ga.filter(t=>t.status==='closed').length+' con cierre registrado')}</p>
+ <div class="actions">${link({...tasks,metric:'p0'},'Revisar prioridades '+icon('right'),'btn primary')}${link({...nav,scope:'laboral',area:GA.id},'Planificar por línea','plain')}</div></div></section>`;
 }
-function start(){
- const normalized=routeURL(parseRoute(location.hash,data));history.replaceState({...history.state,mt:true,scroll:0},'',normalized);
- $('#cut').textContent='Corte '+new Date(data.snapshot+'T12:00:00-03:00').toLocaleDateString('es-CL',{day:'numeric',month:'short',year:'numeric',timeZone:'America/Santiago'});
- $('#version').textContent='Memoria de trabajo · '+UI_VERSION+' · DIMAO '+data.snapshot;
- document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.getAttribute('href')==='#contenido'||e.defaultPrevented)return;e.preventDefault();navigate(a.getAttribute('href'),{restore:!!a.dataset.restore});});
- window.addEventListener('popstate',()=>{render();requestAnimationFrame(()=>{window.scrollTo(0,history.state?.scroll||0);if(history.state?.focus)document.getElementById(history.state.focus)?.focus({preventScroll:true});});});
- window.addEventListener('hashchange',()=>{const next=routeURL(parseRoute(location.hash,data));if(next!==routeURL(r)){history.replaceState({mt:true,scroll:0},'',next);render();window.scrollTo(0,0);}});
- window.addEventListener('pagehide',storePosition);
- render();
+function landing(){
+ return hero()+`<div class="heading"><div><h2>Ámbitos de trabajo</h2><p>Elige un ámbito para acercarte a sus líneas, tareas y resultados.</p></div>${link(tasks,'Ver toda la cartera '+icon('right'),'plain')}</div>
+ <div class="scopes">${['laboral','investigacion','formacion','personal','politico','transversal'].map(id=>{
+ const s=scope(id),ts=selectItems(data,{scope:id}),unit=id==='transversal'?'punteros':'registros';
+ return link({...nav,scope:id},`<span class="emblem">${icon(id,25)}</span><span class="arrow">${icon('right')}</span><h3>${esc(s.title)}</h3><span class="subtitle">${scText[id]}</span><span class="scopefoot">${id==='personal'?'Seguimiento por verificar':ts.length+' '+unit}${id==='formacion'?' · '+inv.archive.length+' en archivo':''}</span>`,'scope '+id)
+ }).join('')}</div>`;
 }
-function badge(status,labels=statuses){return `<span class="badge ${esc(status)}">${esc(labels[status]||status)}</span>`;}
-function sidebar(){
- $('#sidebar').innerHTML='<h2>Los seis ámbitos</h2>'+data.scopes.map(s=>`<div class="scope-block"><span class="scope-name">${esc(s.title)}</span>${data.lines.filter(l=>l.scope===s.id).map(l=>`<a class="line-link ${r.line===l.id?'current':''}" href="${routeURL(clean({view:'linea',line:l.id,scope:s.id,activity:'',origin:''}))}"><span>${esc(l.shortTitle||l.title)}</span><span>${l.items?.length??l.volume??'—'}</span></a>`).join('')}</div>`).join('')+'<div class="section">'+link('Fuentes y criterios',{view:'fuentes'},'line-link')+'</div>';
-}
-function breadcrumbs(line,task){
- const a=[link('General',clean({view:'general',line:'',origin:'',activity:'',focus:''}))];
- if(line){a.push(link(esc(data.scopes.find(s=>s.id===line.scope).title),clean({view:'mapa',line:'',scope:line.scope,activity:''})));a.push(task?link(esc(line.title),clean({view:'linea',line:line.id,origin:''})):esc(line.title));}
- else if(r.view!=='general')a.push(esc(({mapa:'Mapa',tareas:'Tareas',fuentes:'Fuentes y criterios'})[r.view]||'Tarjeta'));
- if(task)a.push(esc(task.id));return `<nav class="breadcrumbs" aria-label="Ubicación">${a.join('<span aria-hidden="true">/</span>')}</nav>`;
-}
-function render(){
- r=parseRoute(location.hash,data);sidebar();document.body.classList.toggle('guided-view',r.view==='recorrido');
- const guidedTask=r.view==='tarea'?items.find(t=>t.id===r.task):r.view==='recorrido'?items.find(t=>t.id===r.task):undefined;
- const guidedLine=data.lines.find(l=>l.id===r.line);
- document.querySelector('[data-nav=recorrido]').href=routeURL({...r,view:'recorrido',line:guidedTask?.line||guidedLine?.id||'',scope:guidedTask?.scope||guidedLine?.scope||r.scope||'',area:guidedTask?guidedTask.area:r.area||'',subline:guidedTask?guidedTask.subline:r.subline||'',activity:guidedTask?.activity||r.activity||'',task:guidedTask?.id||'',origin:'',focus:''});
- document.querySelector('[data-nav=general]').href=routeURL(clean({view:'general',line:'',activity:'',origin:'',focus:''}));
- document.querySelector('[data-nav=mapa]').href=routeURL(clean({view:'mapa',origin:'',focus:''}));
- document.querySelector('[data-nav=tareas]').href=routeURL(clean({view:r.line?'linea':'tareas',origin:'',focus:''}));document.querySelectorAll('[data-nav]').forEach(a=>a.toggleAttribute('aria-current',false));
- const nav=document.querySelector(`[data-nav="${['linea','tarea'].includes(r.view)?'tareas':r.view}"]`);if(nav)nav.setAttribute('aria-current','page');
- const view={recorrido:()=>renderGuide(data,r),general:general,tareas:taskPage,linea:linePage,tarea:taskDetail,mapa:mapPage,fuentes:sourcesPage,tarjeta:legacyCard};
- $('#contenido').innerHTML=(view[r.view]||notFound)();
- $('#announcement').textContent='Vista '+(r.view==='linea'?'línea '+r.line:r.view)+' · '+selectItems(data,r).length+' registros seleccionados';
- bindFilters();bindBack();if(r.view==='recorrido')bindGuide(data,r,navigate);if(r.view==='mapa')mountGraph($('#graph'),data,r,navigate,saved);
- if(['tarea','tarjeta'].includes(r.view))loadTrello();
- const heading=$('#contenido h1');if(heading)document.title='Memoria de trabajo · '+heading.textContent;
-}
-function stat(label,n,denom,next,note='',selected=false){
- if(typeof n==='number'){
-  if(next.view==='general'&&(next.universe||next.scope==='transversal')){
-   next={...next,universe:'',scope:next.scope==='transversal'?'':next.scope};
-  }
-  const visible=selectItems(data,next).length;
-  if(visible!==n){note='Con los filtros del enlace · '+n+' en el conjunto original';n=visible;denom='';}
+function pathFor(r,t){
+ const l=line(t?.line||r.line),s=scope(t?.scope||r.scope||l?.scope||(r.area||r.subline?'laboral':'')),sub=findSubline(t?.subline||r.subline);
+ const ga=t?.area||r.area||sub;
+ const path=[['Ámbitos',home]];
+ let loc={...nav,...keep(r)};
+ if(t?.archived)loc.universe='archive';
+ if(s){
+   loc.scope=s.id;
+   path.push([s.id==='laboral'?'Laboral':s.title,{...loc,group:''}]);
  }
- return link(`<span class="stat-label">${label}</span><strong>${n}<span class="denom">${denom?' / '+denom:''}</span></strong><small>${note}</small>`,next,'stat'+(selected?' selected':''));}
-function mobileLines(){return `<div class="mobile-lines"><label class="sr" for="jump-line">Ir a una línea</label><select id="jump-line"><option value="">Explorar una línea…</option>${data.lines.map(l=>`<option value="${l.id}" ${r.line===l.id?'selected':''}>${esc(data.scopes.find(s=>s.id===l.scope).title+' · '+l.title)}</option>`).join('')}</select></div>`;}
-function general(){
- const work=items.filter(t=>!t.reference&&!t.archived),refs=items.filter(t=>t.reference),c=counts(work),dimao=items.filter(t=>t.id.startsWith('GA-T-'));
- const selectedBase=r.universe==='all'?items:r.universe==='archive'?items.filter(t=>t.archived):(r.universe==='references'||r.scope==='transversal')?refs:work;
- const closureBase=work.filter(t=>data.lines.find(l=>l.id===t.line).progress);
- const deadline=work.filter(t=>t.deadlineKind==='official'&&t.status!=='closed').length;
- const uncertain=work.filter(t=>['unknown','unverified'].includes(t.deadlineKind)).length;
- return `${breadcrumbs()}${mobileLines()}<div class="page-head"><div><p class="eyebrow">Tu panorama de trabajo</p><h1>¿Dónde ponemos la atención?</h1><p>Del panorama a la próxima acción. Elige una cifra, compara sus líneas y abre la tarea sin perder tu selección.</p></div><div class="row">${link('Buscar en todo el tablero',{view:'tareas',universe:'all'},'button')}${link('Modo pedagógico',{...r,view:'recorrido',line:'',task:'',activity:''},'button primary')}${link('Explorar el mapa',clean({view:'mapa'}),'button')}</div></div>
- ${coverageBox()}<div class="stats">${stat('Volumen registrado',c.total,'',{view:'tareas'},'Registros de origen · unidades distintas por línea')}${stat('Trabajo abordado',c.addressed,c.total,clean({metric:'addressed',status:'',line:''}),'En curso, revisión o cierre · '+pct(c.addressed,c.total),r.metric==='addressed')}${stat('Cierres registrados',c.closed,closureBase.length,clean({status:'closed',metric:'',line:''}),'Con base de cierre · '+(work.length-closureBase.length)+' sin base',r.status==='closed')}</div>
- <section class="section" aria-labelledby="attention-title"><div class="section-head"><div><h2 id="attention-title">Inicio de jornada</h2><p class="small muted">Corte DIMAO ${esc(data.snapshot)} · revisa primero los plazos documentados y luego las acciones humanas.</p></div></div><div class="attention">${stat('En espera',c.waiting,c.total,clean({status:'waiting',metric:'',line:''}),'Ver qué falta para continuar',r.status==='waiting').replace('class="stat','class="stat amber')}${stat('En curso o revisión',c.active,c.total,clean({metric:'active',status:'',line:''}),'Retomar trabajo ya iniciado',r.metric==='active').replace('class="stat','class="stat blue')}${stat('Preparación automatizable',c.modes.auto,c.total,clean({mode:'auto',status:'',metric:'',line:''}),'Candidatas · requieren validar insumos y permisos',r.mode==='auto')}${stat('Plazo oficial documentado',deadline,work.length,clean({metric:'deadline',status:'',line:''}),'Consultar fecha, fuente y cumplimiento',r.metric==='deadline').replace('class="stat','class="stat gray')}${stat('Acción humana',c.modes.human,c.total,clean({mode:'human',status:'',metric:'',line:''}),'Decisiones, verificaciones y gestiones del responsable',r.mode==='human')}${stat('Por evaluar',c.modes.unknown,c.total,clean({mode:'unknown',status:'',metric:'',line:''}),'Modalidad aún por determinar',r.mode==='unknown')}</div>
- <div class="summary-strip"><span>${link('<strong>'+selectItems(data,{metric:'p0'}).length+'</strong> P0 abiertas de DIMAO',{view:'tareas',metric:'p0'})}</span><span>${link('Planificar por línea',{view:'recorrido',scope:'laboral',area:'gestion-ambiental'})}</span><span><a href="calidad.html">Ver estado de los ejecutores</a></span></div>
- <div class="notice"><p><strong>Urgencia por verificar.</strong> El corte contiene fechas históricas y controles internos. Una fecha pasada no acredita incumplimiento. ${link(uncertain+' registros necesitan confirmar la naturaleza o la fecha del plazo',{view:'tareas',metric:'uncertain'})}.</p></div></section>
- <div class="summary-strip"><span>${link('<strong>'+dimao.length+'</strong> expedientes DIMAO',{view:'tareas',metric:'dimao'})} · ${dimao.filter(t=>t.status==='closed').length}/${dimao.length} cierres</span><span><strong>${refs.length}</strong> ${link('punteros de coordinación',{view:'linea',line:'cola',scope:'transversal'})} fuera del total</span><span><strong>${items.reduce((n,t)=>n+(t.subtasks||[]).length,0)}</strong> subtareas documentadas dentro de sus tareas</span></div>
- ${chips()}<section class="section panel"><div class="section-head"><div><h2>Volumen y avance por línea</h2><p class="small muted">Compara registros con su unidad. Cada segmento abre sus registros y conserva los filtros.</p></div>${link('Ver la selección',clean({view:'tareas'}),'button')}</div>${chart()}<div class="legend"><span><i style="background:#23836f"></i>Cierre registrado</span><span><i style="background:#709cba"></i>En curso o revisión</span><span><i style="background:#dce5e9"></i>Otros estados</span></div><p class="small muted section">Los segmentos son excluyentes. El trabajo abordado incluye los dos primeros. El ancho representa la proporción del universo de cada línea; no mide horas ni permite comparar esfuerzos entre unidades diferentes.</p></section>
- <section class="section"><div class="section-head"><div><h2>Trabajo detrás de la selección</h2><p class="small muted">${selectItems(data,r).length} de ${selectedBase.length} ${r.universe==='all'?'registros consultables: cartera, punteros y archivo separados':r.universe==='archive'?'registros de archivo histórico':selectedBase===refs?'punteros de coordinación':'registros de origen'} · corte ${esc(data.snapshot)}</p></div></div>${filters()}${taskList(selectItems(data,r))}</section>`;
+ if(ga){
+   loc.area=GA.id;path.push(['Gestión Ambiental',{...loc}]);
+   if(sub){loc.subline=sub.id;path.push([sub.title,{...loc}])}
+ }else if(l){loc.line=l.id;path.push([l.title,{...loc}])}
+ if(t?.activity||r.activity){loc.activity=t?.activity||r.activity;path.push([loc.activity,{...loc}])}
+ if(t)path.push([t.id,{...r,view:'tarea',task:t.id,focus:'',work:''}]);
+ return path;
 }
-function chips(){
- const target=changes=>r.view==='tarea'?clean({...changes,view:r.origin==='mapa'?'mapa':'tareas',origin:'',line:r.origin==='tareas'?'':r.line}):clean(changes);
- const pairs=[['area',r.area===environmentalArea.id?environmentalArea.title:''],['subline',findSubline(r.subline)?.title],['group',data.lines.find(l=>l.id===r.group)?.title],['scope',data.scopes.find(s=>s.id===r.scope)?.title],['status',statuses[r.status]],['mode',modes[r.mode]],['metric',metricNames[r.metric]],['segment',metricNames[r.segment]],['activity',r.activity],['q',r.q?'Búsqueda: '+r.q:''],['universe',r.universe==='all'?'Todos los registros':r.universe==='archive'?'Archivo histórico':r.universe==='references'?'Punteros de coordinación':'']];
- const cs=pairs.filter(([k,v])=>r[k]&&v).map(([k,v])=>link(`${esc(v)} <span aria-hidden="true">×</span>`,target({[k]:''}),'chip'));
- return cs.length?`<div class="chips" aria-label="Filtros activos">${cs.join('')}${link('Limpiar filtros',target({scope:'',status:'',mode:'',metric:'',segment:'',activity:'',q:'',universe:'',area:'',subline:'',group:''}),'small')}</div>`:'';
+function trail(path,back=''){
+ const parent=path.at(-2)?.[1]||home;
+ return `<div class="zoom"><nav class="crumbs" aria-label="Ruta">${path.map(([label,url],i)=> (i?icon('chev',15):'')+(i===path.length-1?`<span aria-current="page">${esc(label)}</span>`:link(url,esc(label)))).join('')}</nav>
+ <div class="actions">${back?link(back,'Volver a la selección','back'):''}${link(parent,icon('minus',16)+' Subir un nivel','btn small')}</div></div>`;
 }
-function chart(){return data.scopes.filter(s=>!r.scope||r.scope===s.id).map(s=>{
- const ls=data.lines.filter(l=>l.scope===s.id&&(!r.line||r.line===l.id));
- return `<div class="scope-group"><h3>${esc(s.title)}</h3>${ls.map(l=>{
-  const ref=!!l.referenceSet,rr={...r,line:l.id,universe:ref?'references':''},selected=selectItems(data,rr),c=counts(selected),total=l.items?.length||l.volume||0;
-  const segs=[['closed',c.closed,{status:'closed'}],['addressed',c.active,{segment:'active'}],['pending',c.total-c.addressed,{segment:'unaddressed'}]];
-  return `<div class="chart-row"><a class="chart-label" href="${routeURL({...rr,view:'linea'})}">${esc(l.title)}<small>${c.total} / ${total} ${esc(l.unit)}${ref?' · referencias aparte':''}</small></a><div class="chart-bar" aria-label="Distribución de ${esc(l.title)}">${segs.filter(([,n])=>n).map(([kind,n,patch])=>`<a class="${kind}" style="width:${100*n/total}%" href="${routeURL({...rr,...patch,view:'linea',status:r.status||patch.status})}" aria-label="${n} ${esc(l.unit)}: ${kind==='closed'?'cierre registrado':kind==='addressed'?'en curso o revisión':'otros estados'} · ${esc(l.title)}"><span class="sr">${n}</span></a>`).join('')||'<span class="muted small">Sin coincidencias</span>'}</div><div class="chart-number">${c.addressed?link(c.addressed+'/'+total,{...rr,view:'linea',segment:r.segment||'addressed'}):'0/'+total}<br>abordados</div><div class="chart-number chart-close">${l.progress?c.closed?link(c.closed+'/'+total,{...rr,view:'linea',segment:'closed'}):'0/'+total:'Sin base'}<br>${l.progress?pct(c.closed,total):'de cierre'}</div></div>`;
- }).join('')}</div>`;
- }).join('');}
-function filters(){return `<form class="filters" id="filters"><div class="field search-field"><label for="search">Buscar código, tarea o acción</label><input id="search" name="q" type="search" value="${esc(r.q||'')}" placeholder="Ej. SINADER, GA-T-2026-0087…"></div>${r.view!=='linea'?`<div class="field"><label for="scope">Ámbito</label><select id="scope" name="scope"><option value="">Todos los ámbitos</option>${data.scopes.map(s=>`<option value="${s.id}" ${s.id===r.scope?'selected':''}>${esc(s.title)}</option>`).join('')}</select></div>`:''}<div class="field"><label for="status">Estado</label><select id="status" name="status"><option value="">Todos los estados</option>${Object.entries(statuses).map(([k,v])=>`<option value="${k}" ${r.status===k?'selected':''}>${v}</option>`).join('')}</select></div><div class="field"><label for="mode">Próxima acción</label><select id="mode" name="mode"><option value="">Todas las modalidades</option>${Object.entries(modes).map(([k,v])=>`<option value="${k}" ${r.mode===k?'selected':''}>${v}</option>`).join('')}</select></div><button class="primary" type="submit">Aplicar</button></form>`;}
-function taskList(ts){
- if(!data.detailApproved)return '<div class="empty"><h3>Detalle privado pendiente de autorización</h3><p>El panorama agregado está disponible. Las descripciones y los registros individuales no se han trasladado a esta web pública.</p></div>';
- if(!ts.length)return '<div class="empty"><h3>No hay registros con esta combinación</h3><p>Los filtros se aplican juntos. Retira uno para ampliar la selección.</p></div>';
- return `<div class="task-list">${[...ts].sort((a,b)=>(a.priority||'P9').localeCompare(b.priority||'P9')||a.id.localeCompare(b.id)).map(t=>{
- const l=data.lines.find(l=>l.id===t.line);return `<article class="task-row" id="row-${esc(t.id)}"><div><a class="task-title" id="open-${esc(t.id)}" href="${routeURL(clean({view:'tarea',line:t.line,task:t.id,origin:r.view}))}"><code>${esc(t.id)}</code>${esc(t.title)}</a><p><strong>Próxima acción:</strong> ${esc(t.next||'Por determinar en la fuente competente.')}</p><div class="task-tags">${badge(t.status)}${badge(t.mode,modes)}${t.archived?'<span class="badge">Archivo histórico</span>':t.reference?'<span class="badge">Puntero de coordinación</span>':''}${link(esc(l.shortTitle||l.title),clean({view:'linea',line:l.id}),'line-ref')}${t.trello?'<span class="small muted">Trello vinculado</span>':''}</div></div><a class="task-open button" href="${routeURL(clean({view:'tarea',line:t.line,task:t.id,origin:r.view}))}">Ver ficha</a></article>`;
- }).join('')}</div>`;
+function filterTags(r){
+ const a=[['q',r.q?'“'+r.q+'”':''],['status',statuses[r.status]],['mode',modes[r.mode]],['metric',metric[r.metric]],['segment',metric[r.segment]],['group',line(r.group)?.title],['universe',({archive:'Archivo',references:'Coordinación',all:'Todos los registros'})[r.universe]]];
+ return a.some(([,v])=>v)?`<div class="chips">${a.filter(([,v])=>v).map(([k,v])=>link({...r,[k]:'',page:''},esc(v)+' ×','chip')).join('')}${link({...r,...Object.fromEntries(splitKey.map(k=>[k,''])),page:''},'Limpiar filtros','plain')}</div>`:'';
 }
-function taskPage(){const ts=selectItems(data,r),n=ts.filter(t=>!t.reference&&!t.archived).length,ref=ts.filter(t=>t.reference).length,arc=ts.filter(t=>t.archived).length;return `${breadcrumbs()}${mobileLines()}<div class="page-head"><div><p class="eyebrow">Del indicador a sus registros</p><h1>${r.universe==='archive'?'Archivo histórico':'Trabajo seleccionado'}</h1><p>${n} registros de cartera · ${ref} punteros · ${arc} registros históricos en esta selección. Cada conjunto conserva su alcance y se cuenta aparte.</p></div>${r.universe==='archive'?'':link('Ver en el mapa',clean({view:'mapa'}),'button')}</div>${coverageBox()}${chips()}<p class="find-links">${link('Buscar en todo el tablero',{view:'tareas',q:r.q||'',universe:'all'},'button')}${link('Ver archivo histórico',{view:'tareas',universe:'archive'},'button')}</p>${filters()}<p class="result-count">${ts.length} coincidencias · revisión ${data.snapshot}</p>${taskList(ts)}`;}
-function linePage(){
- const l=data.lines.find(x=>x.id===r.line);if(!l)return notFound();const all=allItems(data).filter(t=>t.line===l.id),c=counts(all),selected=selectItems(data,r),activities=[...new Set(all.map(t=>t.activity))];
- return `${breadcrumbs(l)}${mobileLines()}<div class="page-head"><div><p class="eyebrow">${esc(data.scopes.find(s=>s.id===l.scope).title)}${l.set==='dimao'?' · DIMAO':''}</p><h1>${esc(l.title)}</h1><p>${esc(l.purpose||l.reason)}</p></div>${link('Ver esta línea en el mapa',clean({view:'mapa'}),'button')}</div><div class="stats">${stat('Volumen registrado',c.total,'',clean({status:'',metric:'',mode:'',activity:''}),esc(l.unit)+' · corte '+data.snapshot)}${stat('Trabajo abordado',c.addressed,c.total,clean({metric:'addressed',status:''}),pct(c.addressed,c.total)+' · '+esc(l.unit))}${stat('Cierres registrados',l.progress?c.closed:'—',l.progress?c.total:'',clean({status:'closed',metric:''}),l.progress?pct(c.closed,c.total)+' · '+esc(l.unit):'Sin base de avance')}</div><p class="small muted section">${esc(l.reason)} ${l.set==='dimao'?'Volumen DIMAO: '+pct(c.total,items.filter(t=>t.id.startsWith('GA-T-')).length)+' de '+items.filter(t=>t.id.startsWith('GA-T-')).length+' expedientes.':''} ${l.referenceSet?'Estos punteros no se suman a los registros de origen.':''}</p><section class="section"><h2>Actividades</h2><p class="small muted">Agrupación editorial de las tareas; no implica dependencia entre ellas.</p><div class="activity-list">${link('Todas las actividades',clean({activity:''}),!r.activity?'selected':'')}${activities.map(a=>link(esc(a)+' · '+all.filter(t=>t.activity===a).length,clean({activity:a}),r.activity===a?'selected':'')).join('')}</div></section><section class="section"><div class="section-head"><div><h2>Tareas y próximas acciones</h2><p class="result-count">${selected.length} ${['all','archive'].includes(r.universe)?'registros consultables; archivo separado del volumen actual':'/ '+c.total+' '+esc(l.unit)+' en esta selección'}</p></div></div><div class="sticky-selection">${chips()}</div>${filters()}${taskList(selected)}</section><section class="section panel"><h2>Fuente y corte</h2>${lineSources(l)}</section>`;
+function levelCard(to,name,ts,code='',kind='registros'){
+ const n=ts.length,waiting=ts.filter(t=>t.status==='waiting').length;
+ return link(to,`<span class="number">${esc(code)||icon('folder')}</span><span><b>${esc(name)}</b><small>${n?plural(n,kind.slice(0,-1),kind):'Sin registros en el corte'}${waiting?' · '+waiting+' en espera':''}</small></span>${icon('plus',17)}`,'level');
 }
-function lineSources(l){return `<p class="small muted">Corte ${esc(l.dataCut||data.snapshot)} · ${l.coverageStatus==='retained'?'proyección conservada sin relectura en esta revisión':l.coverageStatus==='no_base'?'cobertura total sin base':'fuente contrastada en la revisión'}. Las fuentes conservan autoridad sobre su estado y permisos.</p><div class="source">${(l.sources||[]).map(s=>`<p><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a><code>SHA / versión: ${esc(s.version||'Sin versión acreditada')}</code></p>`).join('')}</div>`;}
-function backControl(l){return `<div class="backbar"><button id="back-context" class="ghost" type="button">Volver a mi selección</button>${link('Ir a la línea',clean({view:'linea',line:l.id,origin:''}),'button')}</div>`;}
-function taskDetail(){
- const t=items.find(t=>t.id===r.task&&(!r.line||r.line===t.line));if(!t)return notFound();const l=data.lines.find(l=>l.id===t.line);
- return `${breadcrumbs(l,t)}${backControl(l)}${t.archived?'<div class="notice neutral"><p><strong>Archivo histórico de Formación.</strong> La issue permanece abierta en GitHub, pero está fuera de la cartera actual. Su vigencia de ejecución requiere revisión.</p></div>':''}<article class="task-detail"><div class="page-head"><div><span class="code">${esc(t.id)}</span><h1>${esc(t.title)}</h1><div class="task-tags">${badge(t.status)}${badge(t.mode,modes)}<span class="small muted">Corte ${esc(t.checkedAt?.slice(0,10)||data.coverage.sources.find(s=>s.id===t.line)?.checkedAt?.slice(0,10)||'por verificar')}</span></div></div></div><div class="two-col"><div><section class="next-action"><h2>Qué hago ahora</h2><p>${esc(t.next||'Falta determinar una próxima acción en la fuente.')}</p></section>${['GA-T-2026-0088','GA-T-2026-0034'].includes(t.id)?'<div class="notice neutral"><strong>PAC DIMAO 2027</strong><p><a href="https://github.com/germaquintana/metacanon_germainquintana/blob/main/README.md#pac-dimao-2027" target="_blank" rel="noopener noreferrer">Abrir consolidado y evidencias en el índice privado</a> · Requiere acceso a las fuentes.</p></div>':''}${t.id.startsWith('GA-T-')?'<p><a class="button" href="https://github.com/germaquintana/metacanon_germainquintana/blob/main/MEMORIA_DE_TRABAJO/panorama/CARTERA.md#productos-por-expediente" target="_blank" rel="noopener noreferrer">Buscar productos en el índice privado</a></p>':''}<section class="section panel"><h2>Subtareas documentadas</h2><p class="small muted">El avance de una subtarea no implica el cierre de su tarea.</p>${(t.subtasks||[]).length?`<ul class="subtasks">${t.subtasks.map(s=>`<li><span class="check ${s.done?'done':''}" aria-label="${s.done?'Completada':'Pendiente'}">${s.done?'✓':''}</span><div><p>${esc(s.title)}</p>${badge(s.mode,modes)} <span class="small muted">${esc(s.status||'Pendiente')}</span></div></li>`).join('')}</ul>`:'<p class="muted">No hay subtareas documentadas en esta proyección. No se interpreta como ausencia de trabajo.</p>'}</section>${(t.depends||[]).length?`<section class="section panel"><h2>Dependencias documentadas</h2><p class="small muted">Relaciones registradas por el origen; no se infieren del orden visual.</p>${t.depends.map(id=>{const dep=items.find(x=>x.id===id);return dep?`<p>${link(esc(dep.id+' · '+dep.title),clean({view:'tarea',task:id,line:dep.line}))}</p>`:`<p>${esc(id)} · sin ficha en esta proyección</p>`;}).join('')}</section>`:''}<section class="section panel" id="trello-panel"><div class="section-head"><div><h2>Tarjeta de Trello</h2><p class="small muted">Lectura desde el servicio de origen</p></div></div>${t.trello?`<p class="reader-note">Vínculo acreditado para ${esc(t.id)}. El lector intentará usar tu sesión de Trello y solo mostrará lo que puedas consultar allí.</p><div id="trello-reader" class="trello-reader" data-card="${esc(t.trello)}"></div><p id="trello-status" class="reader-note">El contenido privado todavía no se ha solicitado.</p><div class="row"><a class="button" id="native-card" href="https://trello.com/c/${esc(t.trello)}" target="_blank" rel="noopener noreferrer">Abrir en Trello</a><button type="button" id="retry-trello">Reintentar lector</button></div><p class="reader-note section">Si Trello pide iniciar sesión, no tienes permiso o el navegador impide la sesión integrada, abre la tarjeta en Trello. Esta ficha y tu selección permanecen disponibles. Cargar un marco no demuestra que se haya leído la tarjeta.</p>`:`<div class="notice neutral"><p>${t.trelloState==='ambiguous'?'La fuente relaciona varias tarjetas y falta acreditar cuál corresponde a esta ficha.':'No hay una tarjeta acreditada en los vínculos revisados de esta proyección.'} Puedes consultar la fuente de la tarea; tu navegación se conserva.</p></div>`}</section></div><aside><section class="panel"><h2>Contexto de la tarea</h2><dl class="fact-list"><dt>Línea</dt><dd>${link(esc(l.title),clean({view:'linea',line:l.id,origin:''}))}</dd><dt>Actividad</dt><dd>${esc(t.activity||'Sin clasificar')}</dd><dt>Plazo y naturaleza</dt><dd>${esc(t.deadline||'Sin fecha acreditada')}<p class="small muted">${esc(({historical:'Fecha histórica de un expediente cerrado.',official:'Plazo documentado como oficial en la fuente; vigencia y cumplimiento por comprobar.',internal:'Control o meta interna. No se usa como vencimiento oficial.',historical:'Fecha histórica. No acredita un incumplimiento actual.',event:'Evento o hito documentado; no se convierte en vencimiento legal.',unverified:'Falta verificar naturaleza o fecha del plazo.',unknown:'No hay información suficiente para determinar urgencia.'})[t.deadlineKind]||'Naturaleza por verificar.')}</p></dd><dt>Alcance</dt><dd class="small">${esc(t.archived?'Registro histórico fuera de la cartera actual; su vigencia requiere revisión.':t.reference?'Puntero de coordinación; no se suma al volumen de tareas de origen.':t.status==='closed'?'Cierre registrado en el origen, con el alcance indicado en el expediente. No acredita otras actuaciones institucionales.':'Registro de la cartera vigente. El estado y la próxima acción corresponden al corte consultado; verifica los avances posteriores en el origen.')}${t.sourceVersion?`<p class="small muted">Versión de origen consultada: <code>${esc(t.sourceVersion)}</code></p>`:''}</dd><dt>Fuente de la ficha</dt><dd class="source"><a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Consultar origen autorizado</a><p class="muted">La descripción pública está depurada. Originales y comunicaciones conservan sus permisos.</p></dd></dl></section><section class="section panel"><h2>Tu selección se conserva</h2>${chips()||'<p class="small muted">Sin filtros adicionales.</p>'}${link('Ver conexiones en el mapa',clean({view:'mapa',line:l.id,focus:t.id}),'button')}<p class="section">${link('Ver objetivos en modo pedagógico',{...r,view:'recorrido',scope:l.scope,universe:t.archived?'archive':r.universe||'',area:t.area,subline:t.subline,line:l.id,activity:t.activity,task:t.id,origin:''},'button')}</p></section></aside></div></article>`;
+function explore(r){
+ if(r.task)return detail(r);
+ const sc=scope(r.scope||(r.area||r.subline?'laboral':line(r.line)?.scope)),sub=findSubline(r.subline),l=line(r.line);
+ if(!sc&&!r.scope&&!r.area&&!r.line&&!r.subline)return Object.keys(keep(r)).length?listing({...r,view:'tareas'}):landing();
+ if(!sc||r.subline&&!sub||r.line&&!l||r.area&&r.area!==GA.id)return nothing('No encontramos este nivel');
+ r={...r,scope:sc.id};if(sub)r.area=GA.id;
+ const path=pathFor(r),ts=selectItems(data,r);
+ if(r.activity)return listing(r);
+ const top=!r.area&&!l,area=!!r.area&&!sub;
+ const title=sub?.title||l?.title||(area?GA.title:sc.title);
+ const goal=sub?.goal||lineGoals[l?.id]?.outcome||(area?GA.goal:scopeGoals[sc.id]);
+ let body='';
+ if(top){
+  let choices=data.lines.filter(x=>x.scope===sc.id&&x.set!=='dimao').map(x=>[x.title,{line:x.id}]);
+  if(sc.id==='laboral')choices.unshift([GA.title,{area:GA.id}]);
+  body=choices.map(([name,p])=>levelCard({...r,...p},name,selectItems(data,{...r,...p}),'',sc.id==='transversal'?'punteros':'registros')).join('');
+ }else if(area){
+  body=[false,true].map(b=>`<h2 class="group">${b?'Gestiones transversales':'Áreas temáticas'}</h2>`+subs.filter(a=>a.transversal===b).map(a=>levelCard({...r,subline:a.id},a.title,ts.filter(t=>t.subline===a.id),a.id,'expedientes')).join('')).join('');
+ }else{
+  body=[...new Set(ts.map(t=>t.activity))].map(name=>levelCard({...r,activity:name},name,ts.filter(t=>t.activity===name))).join('');
+ }
+ return trail(path)+`<div class="heading"><div><div class="over">${top?'Ámbito':area?'Línea de trabajo':sub?'Sublínea':'Línea'}</div><h1>${esc(title)}</h1><p>${esc(goal)}</p></div>${ts.length?link({...r,view:l?'linea':'tareas',task:''},icon('list')+' Ver '+ts.length+' '+(sc.id==='transversal'?'punteros':'registros'),'btn'):''}</div>
+ ${filterTags(r)}${r.area&&area?`<div class="chips">${[['p0','P0 abiertas'],['active','En curso o revisión'],['deadline','Plazo oficial']].map(([metric,label])=>link({...tasks,area:GA.id,scope:'laboral',metric},label+' · '+selectItems(data,{area:GA.id,metric}).length,'chip')).join('')}</div>`:''}
+ ${sc.id==='personal'?'<p class="notice">Solo hay una referencia de orientación. El inventario personal sigue sin verificar.</p>':''}
+ ${sc.id==='formacion'?link({...tasks,universe:'archive'},'Consultar el archivo histórico de Formación →','plain'):''}
+ ${!top&&!area?'<h2 class="group">Actividades</h2>':''}<div class="levels">${body||'<p>Sin expedientes vinculados en este corte.</p>'}</div>
+ ${sub?outside(sub.url,'Consultar marco documental de la sublínea','plain'):''}`;
 }
-function mapPage(){
- const l=data.lines.find(l=>l.id===r.line),scope=data.scopes.find(s=>s.id===r.scope),ts=selectItems(data,r);
- return `${breadcrumbs(l)}${mobileLines()}<div class="page-head"><div><p class="eyebrow">Relaciones y contexto</p><h1>${esc(l?l.title:'Mapa de conocimiento')}</h1><p>${l?'La línea se abre en actividades y tareas reales. Selecciona una tarea para leer su ficha.':'Acércate desde los ámbitos a sus líneas. Las conexiones sólidas representan pertenencia.'}</p></div>${link(l?'Ver tareas de esta línea':'Ver tareas seleccionadas',clean({view:l?'linea':'tareas'}),'button')}</div>${chips()}<div class="graph-options"><span class="badge">${l?'Actividades y tareas':scope?'Líneas del ámbito':'Seis ámbitos y sus líneas'}</span>${l?'<label><input type="checkbox" id="show-dependencies" checked>Dependencias documentadas</label>':''}<span class="small muted">Línea discontinua: la tarea necesita la anterior.</span></div><div class="graph-layout"><div class="graph-shell" id="graph"></div><aside class="panel graph-inspector"><p class="eyebrow">Estás explorando</p><h2>${esc(l?.title||scope?.title||'Todo el ecosistema')}</h2><p>${l?esc(l.purpose||l.reason):'Cada ámbito conserva sus fuentes y permisos. DIMAO forma parte del trabajo laboral e institucional.'}</p><p><strong>${ts.length}</strong> registros seleccionados${!l?' de origen':''}.</p><div class="notice neutral"><p>Selecciona un nodo para acercarte. Usa «Subir nivel» para volver. El filtro permanece activo al cambiar de vista.</p></div></aside></div><p class="graph-level">El mapa permite desplazar, acercar y alejar con ratón, botones o gesto táctil. Los nodos también son enlaces accesibles con teclado.</p>${l?`<section class="section"><h2>Registros en este nivel</h2><p class="small muted">Alternativa legible al mapa, con la misma selección.</p>${taskList(ts)}</section>`:''}`;
+
+function options(entries,current){return Object.entries(entries).map(([id,s])=>`<option value="${esc(id)}" ${id===current?'selected':''}>${esc(s)}</option>`).join('')}
+function filters(r){
+ const facets={status:['Estado','Todos los estados',statuses],mode:['Acción','Todas las acciones',modes]};
+ if(!r.line&&!r.area&&!r.activity)facets.scope=['Ámbito','Todos los ámbitos',Object.fromEntries(data.scopes.map(s=>[s.id,s.title]))];
+ return `<form id="filters" class="filters">${Object.entries(facets).map(([id,[label,prompt,values]])=>`<label>${label}<select name="${id}"><option value="">${prompt}</option>${options(values,r[id])}</select></label>`).join('')}
+ <button class="btn small">Aplicar</button>${link(tasks,'Ver todo','plain')}</form>`+filterTags(r);
 }
-function coverageBox(detailed=false){
- if(!data.coverage)return '';
- const ga=data.coverage.sources.find(x=>x.id==='dimao'),inv=inventory(data),date=new Date(data.coverage.checkedAt).toLocaleString('es-CL',{timeZone:'America/Santiago',dateStyle:'short',timeStyle:'short'});
- const intro=`<p><strong>DIMAO revisado el ${esc(date)}.</strong> Coordinación revisada durante la mañana. Los demás ámbitos conservan sus cortes. DIMAO: ${ga.projectedCount}/${ga.sourceCount} expedientes registrados. ${inv.archive.length} issues históricas se consultan en archivo. ${link('Ver cobertura y límites',{view:'fuentes'})}.</p>`;
- if(!detailed)return `<div class="coverage-note">${intro}<p class="small">Personal y comercial sigue sin una fuente de seguimiento verificada. La cobertura se refiere a tareas registradas, no a todo el buzón o todo Trello.</p></div>`;
- const states={complete:'Conciliado',archive:'Archivo separado',retained:'Corte conservado',no_base:'Sin base de cobertura'};
- return `<section class="panel coverage-detail"><h2>Cobertura de las fuentes</h2>${intro}<table class="method-table"><thead><tr><th>Origen</th><th>Cobertura</th><th>Alcance</th></tr></thead><tbody>${data.coverage.sources.map(c=>`<tr><td>${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.label)}</a>`:esc(c.label)}<br><span class="small muted">${states[c.status]}</span></td><td>${c.sourceCount==null?'Total sin base':c.projectedCount+' / '+c.sourceCount}<br><span class="small muted">${esc(c.dataCut||data.snapshot)}</span></td><td>${esc(c.note)}</td></tr>`).join('')}</tbody></table><p class="small muted">${esc(data.coverage.mailCoverage)}</p></section>`;
+const rowLink=(t,r)=>({view:'tarea',task:t.id,origin:routeURL(r)});
+function row(t,r){
+ const label=t.archived?'Archivo':t.reference?'Coordinación':scope(t.scope)?.title;
+ return link(rowLink(t,r),`<span class="priority ${t.priority==='P0'&&t.status!=='closed'?'urgent':''}">${esc(t.priority||'·')}</span><span class="cell"><small>${esc(t.id)} · ${esc(label)}</small><b>${esc(t.title)}</b><span class="excerpt">${esc(t.next)}</span></span>${status(t)}${icon('chev')}`,'row')
 }
-function sourcesPage(){
- const inv=inventory(data),c=counts(inv.current),ref=counts(inv.references),ga=inv.current.filter(t=>t.id.startsWith('GA-T-')),m=counts(ga).modes,closureBase=inv.current.filter(t=>data.lines.find(l=>l.id===t.line)?.progress).length;
- return `${breadcrumbs()}<div class="page-head"><div><p class="eyebrow">Criterios y procedencia</p><h1>Qué cuentan estos indicadores</h1><p>Revisión ${data.snapshot} · datos ${data.release}. Es una proyección fechada; cada origen conserva su corte y autoridad.</p></div></div>${coverageBox(true)}<section class="section panel"><table class="method-table"><thead><tr><th>Indicador</th><th>Regla y denominador</th></tr></thead><tbody><tr><td>Volumen registrado</td><td>${c.total} registros en las carteras proyectadas, con unidades distintas. Los ${ref.total} punteros y ${inv.archive.length} registros históricos se cuentan aparte. No son horas.</td></tr><tr><td>Trabajo abordado</td><td>${c.addressed}/${c.total}: en curso, revisión o cierre; no acredita ejecución física.</td></tr><tr><td>Cierre registrado</td><td>${c.closed}/${closureBase} con base de cierre; ${c.total-closureBase} sin base. Se conserva el alcance de cada expediente.</td></tr><tr><td>En espera</td><td>${c.waiting}/${c.total} de cartera y ${ref.waiting}/${ref.total} punteros por separado. Puede coincidir con modalidad humana o condicionada.</td></tr><tr><td>DIMAO</td><td>${ga.length} expedientes; ${counts(ga).closed} cierres registrados. Próximas acciones: ${m.auto} candidatas técnicas, ${m.condition} condicionadas, ${m.human} humanas, ${m.unknown} por evaluar y ${m.na} sin acción activa. La modalidad es orientación y no permiso de ejecución.</td></tr><tr><td>Archivo histórico</td><td>Issues existentes fuera de la cartera formativa actual. Están abiertas en GitHub; no se infiere urgencia, cierre ni ejecución pendiente a partir de esa marca.</td></tr><tr><td>Plazos</td><td>Se separan fechas oficiales documentadas, eventos, controles internos y falta de base. Una fecha pasada no prueba incumplimiento.</td></tr></tbody></table></section><section class="section panel"><h2>Enrutamiento y actualización</h2><p>La cartera intermedia del metacanon conserva el corte 01-12-2026. Esta revisión concilia directamente los registros de los orígenes indicados arriba; los originales y sus estados se actualizan allí.</p><div class="source"><a href="${esc(data.source.url)}" target="_blank" rel="noopener noreferrer">Cartera de enrutamiento, según permisos</a><code>Versión histórica: ${esc(data.source.sha)}</code></div><p class="small muted">Consultar una fuente no acredita que todas las comunicaciones estén capturadas ni una sincronización en tiempo real.</p></section><section class="section source-grid">${data.lines.map(l=>`<article class="panel"><h2>${esc(l.title)}</h2>${lineSources(l)}</article>`).join('')}</section><section class="section panel"><h2>Privacidad y acceso a Trello</h2><p>Los vínculos se acreditan desde el expediente y, cuando corresponde, la tarjeta leída con el conector. Eso no transfiere esa sesión al navegador: el lector depende de los permisos del visitante. Un marco cargado no acredita lectura privada.</p></section>`;
+function listing(r){
+ let ts=selectItems(data,r).sort((a,b)=>relevance(b,r.q)-relevance(a,r.q)||Number(a.status==='closed')-Number(b.status==='closed')||(a.priority||'P9').localeCompare(b.priority||'P9')||a.id.localeCompare(b.id,'es',{numeric:true}));
+ const n=ts.length, pages=Math.ceil(n/12),page=Math.max(1,Math.min(pages,Math.floor(Number(r.page)||1)));
+ const l=line(r.line),title=r.activity||metric[r.metric]||findSubline(r.subline)?.title||(r.area===GA.id?GA.title:'')||(r.q?'Resultados de búsqueda':l?.title||({archive:'Archivo histórico',references:'Coordinación',all:'Búsqueda global'})[r.universe]||'Tareas');
+ const path=pathFor(r);if(!r.activity)path.push([path.at(-1)[0]===title?'Registros':title,r]);
+ let counts=[ts.filter(x=>!x.archived&&!x.reference).length+' de cartera',ts.filter(x=>x.reference).length+' de coordinación',ts.filter(x=>x.archived).length+' de archivo'];
+ const quick=!r.area&&!r.line&&!r.activity&&!r.scope&&!r.q&&!r.status&&!r.mode&&!r.metric&&!r.universe;
+ return trail(path)+`<div class="heading"><div><div class="over">${r.activity?'Actividad':'Selección'}</div><h1>${esc(title)}</h1>${r.activity?`<p>${esc(activityGoals[r.activity])}</p>`:''}
+ <p>${plural(n,'resultado')} · ${counts.filter(x=>!x.startsWith('0 ')).join(' · ')||'Revisa los filtros'}</p></div></div>
+ ${r.metric==='p0'?'<p class="notice">P0 indica prioridad máxima. Revisa la próxima acción y el plazo de cada expediente. Algunas tareas esperan respuesta de terceros.</p>':''}
+ ${quick?`<div class="chips">${[[{metric:'p0'},'P0 de DIMAO'],[{status:'waiting'},'En espera'],[{metric:'steps'},'Con subtareas'],[{universe:'references'},'Coordinación'],[{universe:'archive'},'Archivo']].map(([p,name])=>link({...tasks,...p},name+' · '+selectItems(data,p).length,'chip')).join('')}</div>`:''}
+ ${filters(r)}
+ <section class="rows">${ts.slice((page-1)*12,page*12).map(t=>row(t,r)).join('')||'<p class="empty">No hay coincidencias. Prueba con menos filtros o busca otro código.</p>'}</section>
+ ${pages>1?`<nav class="pager" aria-label="Páginas">${page>1?link({...r,page:page-1},'← Anterior','btn small'):'<span></span>'}<span>${page} de ${pages}</span>${page<pages?link({...r,page:page+1},'Siguiente →','btn small'):''}</nav>`:''}`;
 }
-function legacyCard(){const t=items.find(t=>t.trello===r.task);if(t){r={...r,view:'tarea',task:t.id,line:t.line};return taskDetail();}if(!/^[A-Za-z0-9]{8}$/.test(r.task))return notFound();return `${breadcrumbs()}<h1>Tarjeta de Trello</h1><p class="muted">Enlace heredado. No se ha acreditado una tarea ni una línea para esta tarjeta.</p><div id="trello-reader" class="trello-reader" data-card="${esc(r.task)}"></div><p id="trello-status" class="reader-note">Contenido privado sujeto a tu acceso a Trello.</p><button id="read-trello">Leer tarjeta aquí</button> <a class="button" href="https://trello.com/c/${esc(r.task)}" target="_blank" rel="noopener noreferrer">Abrir en Trello</a>`;}
-function notFound(){return `${breadcrumbs()}<h1>Esta ficha no está en la proyección</h1><p>Puede faltar su vinculación o estar fuera de este corte. No se ha creado una tarea para sustituirla.</p>${link('Volver al panorama',{view:'general'},'button')}`;}
-function bindFilters(){
- const form=$('#filters');if(form)form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form),changes={};for(const [k,v] of f)changes[k]=v;if(changes.q&&!r.line&&!r.scope&&!r.area)changes.universe='all';navigate(clean(changes));});
- $('#jump-line')?.addEventListener('change',e=>{if(e.target.value){const l=data.lines.find(l=>l.id===e.target.value);navigate(clean({view:'linea',line:l.id,scope:l.scope,activity:'',origin:''}));}});
+const privateBase='https://github.com/germaquintana/metacanon_germainquintana/blob/main/';
+const library=privateBase+'MEMORIA_DE_TRABAJO/panorama/CARTERA.md#productos-por-expediente';
+const outputs={'0118':['H','Minuta de custodia de versiones'],'0124':['A','Hoja de revisión de antecedentes'],'0055':['D','Comparación de costos de disposición'],'0054':['F','Recuento de actividades educativas']};
+function filesFor(t){
+ const ga=t.id.startsWith('GA-T-'),id=t.id.slice(-4),result=ga&&outputs[id];
+ const docs=[],proof=[];
+ if(result)docs.push([privateBase+'MEMORIA_DE_TRABAJO/BORRADOR_OPERACIONES_DIMAO_'+result[0]+'.md#salida-int-'+id,result[1]+' · preparación privada']);
+ if(ga&&id==='0076')docs.push([t.url+'#ejecución-gh-mrv-01--conciliación-documental-14-12-2026','Matriz de medidores · cruce documental'],[t.url+'#pmv-mrv-hídrico--áreas-verdes-14-12-2026','Informe de gestión hídrica']);
+ if(ga&&['0034','0088'].includes(id))docs.push([GAurl('0034')+'#borrador-definitivo-para-revisión-y-remisión-a-compras--14-12-2026','Consolidado PAC V4 · documentos del expediente']);
+ if(ga)docs.push([library,'Buscar por código en el índice privado']);
+ if(t.url)proof.push([t.url,ga?'Expediente · antecedentes y evidencias':'Consultar registro de origen']);
+ if(t.trello)proof.push(['https://trello.com/c/'+t.trello,'Seguimiento en Trello']);
+ return {docs,proof};
 }
-function bindBack(){const b=$('#back-context');if(b)b.onclick=()=>{if(history.state?.mt&&history.state?.parent){history.back();}else navigate(clean({view:r.origin==='recorrido'?'recorrido':r.origin==='mapa'?'mapa':'linea',task:r.origin==='recorrido'?r.task:'',origin:''}),{restore:true});};}
+const GAurl=n=>'https://github.com/germaquintana/Gestionambientaltrabajo_recoleta/blob/main/01_TAREAS/registros/GA-T-2026-'+n+'.md';
+function detail(r){
+ const t=r.view==='tarjeta'?items.find(x=>x.trello===r.task):find(r.task);
+ if(!t)return nothing('Esta ficha no está en el corte');
+ const ctx=guideContext(data,{view:'recorrido',line:t.line,scope:t.scope,task:t.id}),brief=makeWorkBrief(data,ctx);
+ const base={view:'tarea',task:t.id,origin:r.origin,...keep(r)},path=pathFor(base,t);
+ const back=r.origin?.startsWith('#/')?r.origin:r.origin==='mapa'?{...r,view:'mapa',line:t.line}:r.origin==='tareas'?{...tasks,...keep(r)}:'';
+ const focus=r.focus||'',sub=/^paso-\d+$/.test(focus)?t.subtasks?.[Number(focus.slice(5))-1]:null;
+ const zoom=(focus,label,cl)=>link({...base,focus},label,cl);
+ const {docs,proof}=filesFor(t),action=t.status==='closed'?'Alcance del cierre':t.archived?'Registro histórico':'Próxima acción';
+ const card=t.trello?`<details id="reader"><summary>Ver tarjeta integrada</summary><p id="trello-status">Trello comprobará los permisos de tu sesión.</p><div id="trello-reader" data-card="${esc(t.trello)}"></div><button id="retry-trello" class="btn small">Reintentar</button></details>`:'';
+ const buttons=links=>links.map(([url,title])=>outside(url,title)).join('');
+ const facts=`<div class="facts"><div><small>Estado</small>${status(t)}</div><div><small>Tipo de acción</small>${esc(modes[t.mode])}</div><div><small>${t.deadlineKind==='official'?'Plazo oficial registrado':t.deadlineKind==='internal'?'Control interno':t.deadlineKind==='historical'?'Fecha histórica':'Fecha por verificar'}</small>${esc(t.deadline&&t.deadline!=='—'?t.deadline:'Sin fecha confirmada')}</div></div>`;
+ const workspace=`<details id="brief" ${r.work==='1'?'open':''}><summary>Retomar en ChatGPT</summary><p>Copia esta instrucción en un chat. El tablero no ejecuta acciones.</p><textarea readonly aria-label="Instrucción para retomar">${esc(brief+(sub?'\nUnidad seleccionada: '+sub.title:''))}</textarea><button id="copy" class="btn primary">${icon('copy')} Copiar instrucción</button> <span role="status" id="feedback"></span></details>`;
+ const subs=t.subtasks||[],steps=subs.map((s,i)=>zoom('paso-'+(i+1),`<span class="number">${s.done?icon('check'):i+1}</span><span><b>${esc(s.title)}</b><small>${esc(s.status)} · ${esc(modes[s.mode])}</small></span>${icon('chev')}`,'level')).join('');
+ const group=t.archived?'Archivo histórico':t.reference?'Coordinación':t.id;
+ const related=(t.depends||[]).map(id=>find(id)).filter(Boolean);
+ if(t.id==='GA-T-2026-0088'&&!related.some(z=>z.id==='GA-T-2026-0034'))related.push(find('GA-T-2026-0034'));
+ const more=related.length?`<h3>Registros relacionados</h3>${related.map(x=>link(rowLink(x,base),esc(x.title)+' →','ext')).join('')}`:'';
+ const attachments=`<h2>Productos</h2>${docs.length?buttons(docs):'<p>Sin producto enlazado en este corte. Consulta el registro de origen.</p>'}<h2>Evidencias</h2>${buttons(proof)}<p class="quiet">Los originales conservan sus permisos. Una preparación privada requiere validación antes de incorporarse.</p>${card}`;
+ const date=t.checkedAt||data.coverage.sources.find(s=>s.id===(t.archived?'archivo':t.area?'dimao':t.line))?.checkedAt;
+ const head=`<div class="heading"><div><div class="over">${esc(group)} · ${esc(t.priority||'Sin prioridad consignada')} · ${fmt(date)}</div><h1>${esc(t.title)}</h1></div></div>`;
+ if(sub||focus==='docs'){
+  path.push([sub?'Subtarea '+focus.slice(5):'Productos y evidencias',r]);
+  return trail(path,back)+`<div class="heading"><div><div class="over">${esc(t.id)} · ${sub?'Subtarea '+focus.slice(5):'Detalle de tarea'}</div><h1>${esc(sub?.title||t.title)}</h1></div></div><section class="split"><div class="panel">${sub?`<h2>${esc(sub.status)}</h2><p>${esc(modes[sub.mode])}</p><h3>Tarea de origen</h3>${link(base,esc(t.title),'plain')}<p>Los enlaces de productos y evidencias corresponden a la tarea completa.</p>`:`<h2>${action}</h2><p>${esc(t.next)}</p>`}${workspace}</div><aside class="panel">${attachments}</aside></section>`;
+ }
+ return trail(path,back)+head+`<section class="split"><div>
+ <section class="panel"><h2>${action}</h2><p class="next">${esc(t.next)}</p>${facts}${workspace}</section>
+ <div class="panel"><h2>Subtareas · ${subs.length||'sin detalle público'}</h2>${steps||'<p>Consulta el expediente y la tarjeta para comprobar si hay más pasos documentados.</p>'}${more}</div></div>
+ <aside><section class="panel">${attachments}${zoom('docs','Ampliar productos y evidencias '+icon('plus',15),'plain')}</section>
+ <details class="panel"><summary>Objetivo y contexto</summary><p>${esc(taskGoal(t).text)}</p><p>${esc(activityGoals[t.activity])}</p><p>${esc(ctx.subline?.goal||lineGoals[t.line]?.outcome)}</p><small>Orientación de lectura · comprobar en origen.</small></details></aside></section>`;
+}
+
+function sources(){
+ return trail([['Ámbitos',home],['Fuentes y cortes']])+`<div class="heading"><div><h1>Fuentes y cortes</h1><p>Este tablero muestra una selección pública revisada. Consulta el expediente para validar cambios posteriores.</p></div></div>
+ <div class="chips">${link(tasks,inv.current.length+' registros de cartera','chip')}${link({...tasks,universe:'references'},inv.references.length+' punteros','chip')}${link({...tasks,universe:'archive'},inv.archive.length+' en archivo','chip')}</div>
+ <section class="panel"><h2>Última revisión por origen</h2>${data.coverage.sources.map(x=>`<div class="source"><b>${esc(x.label)}</b><span>${fmt(x.checkedAt)}</span><span>${x.sourceCount==null?'Sin inventario':x.projectedCount+' / '+x.sourceCount}</span>${outside(x.url,'Consultar','plain')}</div>`).join('')}</section>
+ <details class="panel"><summary>Qué cuentan las cifras</summary><p>Las tarjetas agrupan registros de distinta naturaleza. El cierre describe el alcance de la ficha. Los punteros de coordinación y el archivo se consultan por separado. Una fecha vencida o una prioridad P0 requieren revisar el contexto antes de concluir que existe incumplimiento.</p><p>Los objetivos y las sublíneas sirven para orientarte. Las decisiones se registran en cada origen. El acceso a GitHub, Trello y a los archivos depende de tu sesión en esos servicios.</p></details>`
+}
+function mapView(r){
+ return trail([['Ámbitos',home],['Mapa']])+`<div class="heading"><div><h1>Mapa de relaciones</h1><p>Abre una línea para ver sus actividades y tareas. Arrastra para desplazarte.</p></div>${link({...r,view:r.line?'linea':'tareas'},'Ver selección en lista','btn')}</div>${filterTags(r)}<div class="panel"><label><input type="checkbox" id="show-dependencies" checked> Mostrar dependencias</label><div id="graph"></div></div>`
+}
+function page(r){
+ if(r.view==='general')return Object.keys(keep(r)).length||r.scope||r.area||r.activity||r.subline?listing({...r,view:'tareas'}):landing();
+ if(r.view==='recorrido')return explore(r);
+ if(['tarea','tarjeta'].includes(r.view))return detail(r);
+ if(['linea','tareas'].includes(r.view))return listing(r);
+ if(r.view==='mapa')return mapView(r);
+ if(r.view==='fuentes')return sources();
+ return nothing('Enlace no disponible');
+}
+function init(d){data=d;items=allItems(data,true);inv=inventory(data)}
+function go(r){location.hash=routeURL(r)}
+const saved=new Map();
+function render(){
+ const r=parseRoute(location.hash,data),target=el('contenido');
+ target.innerHTML=page(r);
+ document.title=(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
+ el('version').textContent='Memoria de trabajo · 2.0 · Datos '+data.release;
+ el('query').value=r.q||'';
+ for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
+ el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');
+ const form=el('filters');
+ if(form)form.onsubmit=e=>{e.preventDefault();go({...r,...Object.fromEntries(new FormData(form)),page:''})};
+ if(el('graph'))mountGraph(el('graph'),data,r,go,saved);
+ if(el('reader'))el('reader').addEventListener('toggle',()=>{if(el('reader')?.open&&!el('reader').dataset.loaded){el('reader').dataset.loaded='1';loadTrello()}});
+ if(el('copy'))el('copy').onclick=async()=>{
+  const area=el('brief').querySelector('textarea'),feedback=el('feedback');
+  try{await navigator.clipboard.writeText(area.value);feedback.textContent='Instrucción copiada'}catch{area.select();feedback.textContent='Texto seleccionado. Usa Copiar.'}
+ };
+ target.focus({preventScroll:true});
+ const pos=saved.get(location.hash);
+ window.scrollTo(0,typeof pos==='number'?pos:0);
+ if(r.work==='1')el('brief')?.scrollIntoView();
+}
+function start(d){
+ init(d);
+ history.scrollRestoration='manual';
+ document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash&&a.origin===location.origin)saved.set(location.hash,scrollY)});
+ window.addEventListener('hashchange',render);
+ el('search').onsubmit=e=>{e.preventDefault();const q=el('query').value.trim();go(q?{...tasks,q,universe:'all'}:tasks)};
+ document.addEventListener('keydown',e=>{
+ if(e.target.closest('input,select,textarea,button')||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='/'){e.preventDefault();el('query').focus();el('query').select()}
+ if(e.key==='Escape')document.querySelector('.zoom .btn')?.click()
+ });
+ render()
+}
+if(typeof document!=='undefined')fetch('./snapshot.json?v=1.2.0',{cache:'no-cache'}).then(res=>{
+ if(!res.ok)throw Error('Datos no disponibles');
+ return res.json()
+}).then(start).catch(e=>{console.error(e);el('contenido').innerHTML='<h1>No se pudo cargar la vista</h1><a class="btn" href="./">Volver a intentar</a>'});
+export {page,init};
+const $=s=>document.querySelector(s);
+
 let trelloPromise;
 function trelloScript(){if(window.TrelloCards)return Promise.resolve();if(!trelloPromise)trelloPromise=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://p.trellocdn.com/embed.min.js';s.onload=resolve;s.onerror=()=>{trelloPromise=undefined;s.remove();reject(Error('El lector de Trello no pudo cargarse.'));};document.head.append(s);});return trelloPromise;}
 function loadTrello(){const host=$('#trello-reader');if(!host)return;const show=async()=>{const status=$('#trello-status');host.replaceChildren();status.textContent='Solicitando el lector oficial de Trello…';try{await trelloScript();if(!host.isConnected)return;window.TrelloCards.create('https://trello.com/c/'+host.dataset.card,host,{compact:false,onLoad:()=>{if(status.isConnected)status.textContent='Lector cargado. La lectura efectiva y los permisos se resuelven dentro de Trello.';}});setTimeout(()=>{if(status.isConnected&&status.textContent==='Solicitando el lector oficial de Trello…')status.textContent='No se pudo confirmar la lectura integrada. Puedes abrir la tarjeta en Trello y regresar a esta misma selección.';},8000);}catch(e){if(status.isConnected)status.textContent=e.message+' Conservas el acceso a la ficha y al vínculo original.';}};$('#read-trello')?.addEventListener('click',show);$('#retry-trello')?.addEventListener('click',show);show();}
