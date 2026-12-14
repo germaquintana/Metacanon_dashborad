@@ -1,6 +1,8 @@
-import {routeURL, counts, matches, statuses} from './model.mjs?v=2';
+import {environmentalArea as GA} from './structure.mjs?v=1.4.0';
+import {routeURL, matches, statuses} from './model.mjs?v=2';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const wrap=(s,n=30)=>{const words=s.split(/\s+/),out=[''];for(const w of words){if((out.at(-1)+' '+w).length>n)out.push(w);else out[out.length-1]+=(out.at(-1)?' ':'')+w;}return out;};
+export const scopeOrder=['laboral','personal','investigacion','formacion','politico','transversal'];
 export function graphLayout(data,r,narrow=false) {
  const nodes=[],edges=[];
  const node=(id,label,x,y,kind,href,meta='',w=300)=>{const a={id,label,x,y,kind,href,meta,w,h:kind==='task'?104:86};nodes.push(a);return a;};
@@ -23,27 +25,48 @@ export function graphLayout(data,r,narrow=false) {
    return {nodes,edges,width:narrow?500:950,height:Math.max(500,y),level:'Línea · actividades y tareas',title:line.title};
  }
  const scopes=data.scopes.filter(s=>!r.scope||s.id===r.scope);
- const root=node('root','Memoria de trabajo',narrow?20:400,0,'root',routeURL({view:'mapa'}),'6 ámbitos · 13 líneas',narrow?440:330);
- const columns=narrow||r.scope?1:3;const colY=Array(columns).fill(145);
- for(const [i,s] of scopes.entries()){
-   const ls=data.lines.filter(l=>l.scope===s.id),col=columns===1?0:i===0?0:colY[1]<=colY[2]?1:2,x=20+col*380,y=colY[col];
-   const sn=node(s.id,s.title,x,y,'scope',routeURL({...r,scope:s.id,line:''}),`${ls.length} ${ls.length===1?'línea':'líneas'}`,narrow?440:330);edge(root,sn);
-   for(const [j,l] of ls.entries()){
-     const c=counts(l.items||[]),visible=(l.items||[]).filter(t=>matches({...t,line:l.id,scope:l.scope},{...r,line:'',scope:s.id})).length;
-     const ln=node(l.id,l.shortTitle||l.title,x+20,y+110+j*102,'line',routeURL({...r,scope:s.id,line:l.id}),`${visible} / ${c.total} ${l.unit}`,narrow?420:330);edge(sn,ln);
-   }
-   colY[col]=y+110+ls.length*102+40;
+ const owner='Mi memoria de trabajo';
+ const root=node('root',owner,narrow?20:400,0,'root',routeURL({view:'mapa'}),'Metacanon personal',narrow?440:330);
+ const list=s=>[...(s.id==='laboral'?[GA]:[]),...data.lines.filter(l=>l.scope===s.id&&l.set!=='dimao')];
+ if(!r.scope){
+  if(!narrow)root.y=145;
+  const ordered=scopeOrder;
+  scopes.sort((a,b)=>ordered.indexOf(a.id)-ordered.indexOf(b.id)).forEach((s,i)=>{
+   const n=list(s).length;
+   const sn=node(s.id,s.title,narrow?20:20+(i%2)*760,narrow?122+i*110:15+Math.floor(i/2)*130,'scope',routeURL({...r,scope:s.id,line:''}),n+(n===1?' línea':' líneas'),narrow?440:330);
+   edge(root,sn);
+  });
+  return {nodes,edges,width:narrow?500:1130,height:narrow?800:415,level:'Mis ámbitos',title:owner};
  }
- return {nodes,edges,width:narrow?500:r.scope?950:1130,height:Math.max(...colY),level:r.scope?'Ámbito · líneas':'Global · ámbitos y líneas',title:'Mapa de conocimiento'};
+ if(!scopes.length)return {nodes,edges,width:1130,height:240,level:'Selecciona un ámbito',title:owner};
+ const sc=scopes[0],lines=list(sc);
+ const sn=node(sc.id,sc.title,narrow?20:400,125,'scope',routeURL({view:'recorrido',scope:sc.id}),'Ámbito',narrow?440:330);
+ edge(root,sn);
+ lines.forEach((l,i)=>{
+  const ga=l.id===GA.id;
+  const rows=ga?data.lines.filter(x=>x.set==='dimao').flatMap(x=>x.items.map(t=>({...t,line:x.id,scope:x.scope}))):l.items.map(t=>({...t,line:l.id,scope:l.scope}));
+  const total=rows.length,visible=rows.filter(t=>matches(t,r)).length;
+  const target=ga?{...r,view:'recorrido',area:GA.id}:{...r,line:l.id};
+  const x=narrow?20:lines.length===1?400:200+400*i;
+  const count=sc.id==='personal'?'Inventario por verificar':(visible===total?total:visible+' / '+total)+' '+(ga?'expedientes':l.unit);
+  const ln=node(l.id,l.shortTitle||l.title,x,narrow?245+116*i:265,'line',routeURL(target),count,narrow?440:330);
+  edge(sn,ln);
+ });
+ return {nodes,edges,width:narrow?500:1130,height:narrow?500:395,level:'Ámbito · líneas',title:sc.title};
 }
 export function mountGraph(container,data,r,navigate,save) {
  const hostWidth=container.clientWidth||900;
  const layout=graphLayout(data,r,hostWidth<600),byId=new Map(layout.nodes.map(n=>[n.id,n]));
- container.innerHTML=`<div class="graph-toolbar" aria-label="Controles del mapa"><button type="button" data-map="in" aria-label="Acercar mapa">+</button><button type="button" data-map="out" aria-label="Alejar mapa">−</button><button type="button" data-map="fit">Ver conjunto</button><button type="button" data-map="read">Leer nodos</button>${r.line||r.scope?`<a class="button" href="${routeURL({...r,view:'mapa',line:'',scope:r.line?data.lines.find(l=>l.id===r.line).scope:''})}">Subir nivel</a>`:''}</div><svg class="graph-canvas" role="group" aria-label="${esc(layout.level)}. Nodos navegables y relaciones de pertenencia."><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a47832"/></marker></defs><g class="edges"></g><g class="nodes"></g></svg><div class="graph-message">${esc(layout.level)} · Arrastra para explorar. Selecciona un nodo para profundizar.</div>`;
+ container.innerHTML=`<div class="graph-toolbar" aria-label="Controles del mapa"><button type="button" data-map="in" aria-label="Acercar mapa">+</button><button type="button" data-map="out" aria-label="Alejar mapa">−</button><button type="button" data-map="fit">Ver conjunto</button><button type="button" data-map="read">Leer nodos</button>${r.line||r.scope?`<a class="button" href="${routeURL({...r,view:'mapa',line:'',scope:r.line?data.lines.find(l=>l.id===r.line)?.scope:''})}">Subir nivel</a>`:''}</div><svg class="graph-canvas" role="group" aria-label="${esc(layout.level)}. Nodos navegables y relaciones de pertenencia."><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a47832"/></marker></defs><g class="edges"></g><g class="nodes"></g></svg><div class="graph-message">${esc(layout.level)} · Arrastra para explorar. Selecciona un nodo para profundizar.</div>`;
  const svg=container.querySelector('svg');
  const selected=r.focus||r.line||r.scope;
  const connected=new Set([selected,...layout.edges.filter(e=>e.from===selected||e.to===selected).flatMap(e=>[e.from,e.to])]);
- const edgePath=e=>{const a=byId.get(e.from),b=byId.get(e.to);if(!a||!b)return '';const x1=a.x+a.w/2,y1=a.y+a.h,x2=b.x+b.w/2,y2=b.y;return `M${x1},${y1} C${x1},${y1+35} ${x2},${y2-35} ${x2},${y2}`;};
+ const edgePath=e=>{const a=byId.get(e.from),b=byId.get(e.to);if(!a||!b)return '';if(a.kind==='root'&&b.kind==='scope'&&!r.scope&&hostWidth>=600){
+  const left=b.x<a.x,x=a.x+(left?0:a.w),end=b.x+(left?b.w:0),mid=(x+end)/2;
+  return `M${x},${a.y+43} C${mid},${a.y+43} ${mid},${b.y+43} ${end},${b.y+43}`;
+ }
+ if(a.kind==='root'&&b.kind==='scope'&&hostWidth<600&&!r.scope)return `M${a.x},${a.y+43} H0 V${b.y+43} H${b.x}`;
+ const x1=a.x+a.w/2,y1=a.y+a.h,x2=b.x+b.w/2,y2=b.y;return `M${x1},${y1} C${x1},${y1+35} ${x2},${y2-35} ${x2},${y2}`;};
  svg.querySelector('.edges').innerHTML=layout.edges.map(e=>`<path class="edge ${e.dependency?'dependency':''}" data-dependency="${e.dependency}" d="${edgePath(e)}" ${e.dependency?'marker-end="url(#arrow)"':''} ${selected&&!connected.has(e.from)&&!connected.has(e.to)?'opacity=".3"':''}/>`).join('');
  svg.querySelector('.nodes').innerHTML=layout.nodes.map(n=>{
    const lines=wrap(n.label,n.kind==='task'?(hostWidth<600?30:45):(hostWidth<600?28:32)).slice(0,2),label=lines.join(' ')!==n.label?lines.slice(0,-1).concat([lines.at(-1)+'…']):lines;
@@ -51,6 +74,10 @@ export function mountGraph(container,data,r,navigate,save) {
  }).join('');
  const aspect=hostWidth/(svg.clientHeight||640);
  const key='map:'+routeURL(r),cached=save.get(key);let view=cached||{x:-20,y:-25,w:r.line?980:1180,h:(r.line?980:1180)/aspect};
+ if(!cached&&!r.line&&hostWidth>=600){
+  const width=Math.max(layout.width+40,(layout.height+50)*aspect);
+  view={x:(layout.width-width)/2,y:(layout.height-width/aspect)/2,w:width,h:width/aspect};
+ }
  if(!cached&&hostWidth<600){view={x:-20,y:-30,w:520,h:520/aspect};}
  const set=()=>{svg.setAttribute('viewBox',`${view.x} ${view.y} ${view.w} ${view.h}`);save.set(key,{...view});};set();
  const zoom=(factor,cx=.5,cy=.5)=>{const nw=Math.max(300,Math.min(4000,view.w*factor)),nh=nw/aspect;view.x+=(view.w-nw)*cx;view.y+=(view.h-nh)*cy;view.w=nw;view.h=nh;set();};

@@ -2,11 +2,12 @@
 
 [Abrir el tablero](https://germaquintana.github.io/Metacanon_dashborad/) · [Guía rápida](https://germaquintana.github.io/Metacanon_dashborad/manual.html) · [Fuentes y cortes](https://germaquintana.github.io/Metacanon_dashborad/#/fuentes)
 
-Interfaz 2.0.1 y proyección 1.2.0, servidas por GitHub Pages desde main, en la raíz del mismo repositorio. El sitio es estático. Cada origen conserva autoridad y permisos.
+Interfaz 2.1.0 y proyección 1.2.0, servidas por GitHub Pages desde main, en la raíz del mismo repositorio. El sitio es estático. Cada origen conserva autoridad y permisos.
 
 ## Recorrido
 
-- Para comenzar, [revisar P0](https://germaquintana.github.io/Metacanon_dashborad/#/tareas?metric=p0). Fecha y dependencia se comprueban en la ficha.
+- La portada y el [mapa](https://germaquintana.github.io/Metacanon_dashborad/#/mapa) parten del conjunto personal. El ámbito Laboral e institucional contiene Gestión Ambiental y Congreso Barrial. Personal y comercial es uno de los seis ámbitos.
+- Para comenzar, abrir [Mi jornada](https://germaquintana.github.io/Metacanon_dashborad/#/jornada) y elegir el estado dentro de un ámbito. Las [P0 de DIMAO](https://germaquintana.github.io/Metacanon_dashborad/#/tareas?metric=p0) son una selección de Gestión Ambiental. Pueden coincidir con otros indicadores y no se suman a ellos.
 - Para planificar, abrir un ámbito, una línea y una actividad. Gestión Ambiental incluye una sublínea intermedia. La clasificación es orientativa. «Subir un nivel» recorre la jerarquía y «Volver a la selección» recupera la búsqueda o lista.
 - Para trabajar, buscar un código o una palabra y abrir la tarea. Cada subtarea tiene una ruta. Los enlaces llevan al registro de origen y, cuando existe una referencia revisada, al apartado del producto. Los enlaces privados requieren acceso propio. Preparar una instrucción no ejecuta trabajo.
 - Los enlaces anteriores a General, Mapa, Recorrido, líneas y tarjetas se conservan. El mapa y las fechas por origen están al pie. La búsqueda global incluye el archivo y los punteros, separados de la cartera.

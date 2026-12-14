@@ -2,7 +2,7 @@ import {relevance,statuses,modes,allItems,selectItems,parseRoute,routeURL,invent
 import {environmentalArea as GA,environmentalSublines as subs,findSubline} from './structure.mjs?v=1.4.0';
 import {scopeGoals,lineGoals,activityGoals,taskGoal} from './goals.mjs?v=1.4.0';
 import {makeWorkBrief,guideContext} from './guide.mjs?v=2.0.1';
-import {mountGraph} from './graph.mjs?v=2';
+import {mountGraph,scopeOrder as order} from './graph.mjs?v=2.1';
 
 const el=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -35,18 +35,28 @@ let data,items,inv;
 const scope=id=>data.scopes.find(x=>x.id===id),line=id=>data.lines.find(x=>x.id===id),find=id=>items.find(t=>t.id===id);
 const status=t=>`<span class="tag ${t.archived?'archive':esc(t.status)}">${t.archived?'Archivo':esc(statuses[t.status]||'Sin verificar')}</span>`;
 const nothing=msg=>`<div class="empty"><h2>${esc(msg)}</h2>${link(home,'Volver a los ámbitos','btn')}</div>`;
-function hero(){
- const ga=selectItems(data,{metric:'dimao'}),pr=ga.filter(t=>t.priority==='P0'&&t.status!=='closed').length;
- return `<section class="hero"><div><div class="over">Gestión Ambiental · ${fmt(data.coverage.checkedAt)}</div>
- <h1>${pr} prioridades abiertas</h1><p>${link({...tasks,metric:'dimao'},ga.length+' expedientes en DIMAO')} · ${link({...tasks,metric:'dimao',status:'closed'},ga.filter(t=>t.status==='closed').length+' con cierre registrado')}</p>
- <div class="actions">${link({...tasks,metric:'p0'},'Revisar prioridades '+icon('right'),'btn primary')}${link({...nav,scope:'laboral',area:GA.id},'Planificar por línea','plain')}</div></div></section>`;
-}
 function landing(){
- return hero()+`<div class="heading"><div><h2>Ámbitos de trabajo</h2><p>Elige un ámbito para acercarte a sus líneas, tareas y resultados.</p></div>${link(tasks,'Ver toda la cartera '+icon('right'),'plain')}</div>
- <div class="scopes">${['laboral','investigacion','formacion','personal','politico','transversal'].map(id=>{
+ return `<section class="hero"><div><div class="over">Metacanon personal</div>
+ <h1>Mi memoria de trabajo</h1><p>Seis ámbitos para organizar mis proyectos y compromisos.</p>
+ <div class="actions">${link('#/jornada','Empezar mi jornada '+icon('right'),'btn primary')}${link('#/mapa',icon('transversal',17)+' Ver mapa','plain')}</div></div></section>
+ <div class="heading"><div><h2>Mis ámbitos</h2><p>Elige dónde trabajar o busca una tarea por su nombre o código.</p></div>${link(tasks,'Ver toda la cartera '+icon('right'),'plain')}</div>
+ <div class="scopes">${order.map(id=>{
  const s=scope(id),ts=selectItems(data,{scope:id}),unit=id==='transversal'?'punteros':'registros';
- return link({...nav,scope:id},`<span class="emblem">${icon(id,25)}</span><span class="arrow">${icon('right')}</span><h3>${esc(s.title)}</h3><span class="subtitle">${scText[id]}</span><span class="scopefoot">${id==='personal'?'Seguimiento por verificar':ts.length+' '+unit}${id==='formacion'?' · '+inv.archive.length+' en archivo':''}</span>`,'scope '+id)
+ return link({...nav,scope:id},`<span class="emblem">${icon(id,25)}</span><span class="arrow">${icon('right')}</span><h3>${esc(s.title)}</h3><span class="subtitle">${scText[id]}</span><span class="scopefoot">${id==='personal'?'Inventario por verificar':ts.length+' '+unit}${id==='formacion'?' · '+inv.archive.length+' en archivo':''}</span>`,'scope '+id)
  }).join('')}</div>`;
+}
+function day(){
+ return trail([['Ámbitos',home],['Mi jornada']])+`<div class="heading"><div><h1>Mi jornada</h1><p>Elige un estado para ver sus tareas. Las prioridades P0 también se incluyen en su estado.</p></div>${link('#/fuentes','Ver fechas de revisión','plain')}</div>
+ <section class="day">${order.map(id=>{
+ const sc=scope(id),to={...nav,scope:id},list={...tasks,scope:id,origin:'jornada'};
+ const facets=[['En curso o revisión',{metric:'active'}],['En espera',{status:'waiting'}],['Planificadas',{status:'planned'}],['Propuestas',{status:'proposal'}],['Recurrentes',{status:'recurring'}]];
+ const choices=facets.map(([label,filter])=>{
+  const dest={...list,...filter},n=selectItems(data,dest).length;
+  return n?link(dest,label+' · '+n,'chip'):'';
+ }).join('');
+ const urgent={...list,area:GA.id,metric:'p0'};
+ return `<article class="dayline ${id}">${link(to,`<span class="emblem">${icon(id,23)}</span><span>${esc(sc.title)}${id==='transversal'?'<small>Coordinación de los ejecutores</small>':''}</span>${icon('chev',16)}`,'openScope')}<div class="chips">${id==='personal'?link(to,'Inventario por verificar →','plain'):choices||link(to,'Consultar ámbito','plain')}${id==='laboral'?link(urgent,'Gestión Ambiental · P0 · '+selectItems(data,urgent).length,'chip priorityLink'):''}</div></article>`;
+ }).join('')}</section>`;
 }
 function pathFor(r,t){
  const l=line(t?.line||r.line),s=scope(t?.scope||r.scope||l?.scope||(r.area||r.subline?'laboral':'')),sub=findSubline(t?.subline||r.subline);
@@ -69,7 +79,7 @@ function pathFor(r,t){
 function trail(path,back=''){
  const parent=path.at(-2)?.[1]||home;
  return `<div class="zoom"><nav class="crumbs" aria-label="Ruta">${path.map(([label,url],i)=> (i?icon('chev',15):'')+(i===path.length-1?`<span aria-current="page">${esc(label)}</span>`:link(url,esc(label)))).join('')}</nav>
- <div class="actions">${back?link(back,'Volver a la selección','back'):''}${link(parent,icon('minus',16)+' Subir un nivel','btn small')}</div></div>`;
+ <div class="actions">${back?link(back,back==='#/jornada'?'Volver a mi jornada':'Volver a la selección','back'):''}${link(parent,icon('minus',16)+' Subir un nivel','btn small')}</div></div>`;
 }
 function filterTags(r){
  const a=[['q',r.q?'“'+r.q+'”':''],['status',statuses[r.status]],['mode',modes[r.mode]],['metric',metric[r.metric]],['segment',metric[r.segment]],['group',line(r.group)?.title],['universe',({archive:'Archivo',references:'Coordinación',all:'Todos los registros'})[r.universe]]];
@@ -101,7 +111,7 @@ function explore(r){
   body=[...new Set(ts.map(t=>t.activity))].map(name=>levelCard({...r,activity:name},name,ts.filter(t=>t.activity===name))).join('');
  }
  return trail(path)+`<div class="heading"><div><div class="over">${top?'Ámbito':area?'Línea de trabajo':sub?'Sublínea':'Línea'}</div><h1>${esc(title)}</h1><p>${esc(goal)}</p></div>${ts.length?link({...r,view:l?'linea':'tareas',task:''},icon('list')+' Ver '+ts.length+' '+(sc.id==='transversal'?'punteros':'registros'),'btn'):''}</div>
- ${filterTags(r)}${r.area&&area?`<div class="chips">${[['p0','P0 abiertas'],['active','En curso o revisión'],['deadline','Plazo oficial']].map(([metric,label])=>link({...tasks,area:GA.id,scope:'laboral',metric},label+' · '+selectItems(data,{area:GA.id,metric}).length,'chip')).join('')}</div>`:''}
+ ${filterTags(r)}${area&&!Object.keys(keep(r)).length?`<div class="chips">${link({...tasks,scope:'laboral',area:GA.id,metric:'p0'},'Revisar '+selectItems(data,{metric:'p0'}).length+' prioridades P0 '+icon('right',16),'btn primary')}${link({...tasks,scope:'laboral',area:GA.id,status:'closed'},ts.filter(t=>t.status==='closed').length+' con cierre registrado','chip')}${link({...tasks,area:GA.id,scope:'laboral',metric:'active'},'En curso o revisión · '+selectItems(data,{area:GA.id,metric:'active'}).length,'chip')}${link({...tasks,area:GA.id,scope:'laboral',metric:'deadline'},'Plazo oficial · '+selectItems(data,{area:GA.id,metric:'deadline'}).length,'chip')}<small>Corte DIMAO · ${fmt(data.coverage.sources.find(x=>x.id==='dimao')?.checkedAt)}</small></div>`:''}
  ${sc.id==='personal'?'<p class="notice">Solo hay una referencia de orientación. El inventario personal sigue sin verificar.</p>':''}
  ${sc.id==='formacion'?link({...tasks,universe:'archive'},'Consultar el archivo histórico de Formación →','plain'):''}
  ${!top&&!area?'<h2 class="group">Actividades</h2>':''}<div class="levels">${body||'<p>Sin expedientes vinculados en este corte.</p>'}</div>
@@ -111,7 +121,7 @@ function explore(r){
 function options(entries,current){return Object.entries(entries).map(([id,s])=>`<option value="${esc(id)}" ${id===current?'selected':''}>${esc(s)}</option>`).join('')}
 function filters(r){
  const facets={status:['Estado','Todos los estados',statuses],mode:['Acción','Todas las acciones',modes]};
- if(!r.line&&!r.area&&!r.activity)facets.scope=['Ámbito','Todos los ámbitos',Object.fromEntries(data.scopes.map(s=>[s.id,s.title]))];
+ if(!r.line&&!r.area&&!r.activity&&!['p0','dimao'].includes(r.metric)&&r.origin!=='jornada')facets.scope=['Ámbito','Todos los ámbitos',Object.fromEntries(data.scopes.map(s=>[s.id,s.title]))];
  return `<form id="filters" class="filters">${Object.entries(facets).map(([id,[label,prompt,values]])=>`<label>${label}<select name="${id}"><option value="">${prompt}</option>${options(values,r[id])}</select></label>`).join('')}
  <button class="btn small">Aplicar</button>${link(tasks,'Ver todo','plain')}</form>`+filterTags(r);
 }
@@ -123,14 +133,14 @@ function row(t,r){
 function listing(r){
  let ts=selectItems(data,r).sort((a,b)=>relevance(b,r.q)-relevance(a,r.q)||Number(a.status==='closed')-Number(b.status==='closed')||(a.priority||'P9').localeCompare(b.priority||'P9')||a.id.localeCompare(b.id,'es',{numeric:true}));
  const n=ts.length, pages=Math.ceil(n/12),page=Math.max(1,Math.min(pages,Math.floor(Number(r.page)||1)));
- const l=line(r.line),title=r.activity||metric[r.metric]||findSubline(r.subline)?.title||(r.area===GA.id?GA.title:'')||(r.q?'Resultados de búsqueda':l?.title||({archive:'Archivo histórico',references:'Coordinación',all:'Búsqueda global'})[r.universe]||'Tareas');
- const path=pathFor(r);if(!r.activity)path.push([path.at(-1)[0]===title?'Registros':title,r]);
+ const l=line(r.line),title=r.activity||metric[r.metric]||findSubline(r.subline)?.title||(r.area===GA.id?GA.title:'')||(r.q?'Resultados de búsqueda':l?.title||statuses[r.status]||scope(r.scope)?.title||({archive:'Archivo histórico',references:'Coordinación',all:'Búsqueda global'})[r.universe]||'Tareas');
+ const path=pathFor(['p0','dimao'].includes(r.metric)&&!r.line?{...r,metric:'',scope:'laboral',area:GA.id}:r);if(!r.activity)path.push([path.at(-1)[0]===title?'Registros':title,r]);
  let counts=[ts.filter(x=>!x.archived&&!x.reference).length+' de cartera',ts.filter(x=>x.reference).length+' de coordinación',ts.filter(x=>x.archived).length+' de archivo'];
  const quick=!r.area&&!r.line&&!r.activity&&!r.scope&&!r.q&&!r.status&&!r.mode&&!r.metric&&!r.universe;
- return trail(path)+`<div class="heading"><div><div class="over">${r.activity?'Actividad':'Selección'}</div><h1>${esc(title)}</h1>${r.activity?`<p>${esc(activityGoals[r.activity])}</p>`:''}
+ return trail(path,r.origin==='jornada'?'#/jornada':'')+`<div class="heading"><div><div class="over">${r.activity?'Actividad':scope(r.scope)?.title||'Selección'}</div><h1>${esc(title)}</h1>${r.activity?`<p>${esc(activityGoals[r.activity])}</p>`:''}
  <p>${plural(n,'resultado')} · ${counts.filter(x=>!x.startsWith('0 ')).join(' · ')||'Revisa los filtros'}</p></div></div>
  ${r.metric==='p0'?'<p class="notice">P0 indica prioridad máxima. Revisa la próxima acción y el plazo de cada expediente. Algunas tareas esperan respuesta de terceros.</p>':''}
- ${quick?`<div class="chips">${[[{metric:'p0'},'P0 de DIMAO'],[{status:'waiting'},'En espera'],[{metric:'steps'},'Con subtareas'],[{universe:'references'},'Coordinación'],[{universe:'archive'},'Archivo']].map(([p,name])=>link({...tasks,...p},name+' · '+selectItems(data,p).length,'chip')).join('')}</div>`:''}
+ ${quick?`<div class="chips">${[[{metric:'active'},'En curso o revisión'],[{status:'waiting'},'En espera'],[{metric:'steps'},'Con subtareas'],[{universe:'references'},'Coordinación'],[{universe:'archive'},'Archivo']].map(([p,name])=>link({...tasks,...p},name+' · '+selectItems(data,p).length,'chip')).join('')}</div>`:''}
  ${filters(r)}
  <section class="rows">${ts.slice((page-1)*12,page*12).map(t=>row(t,r)).join('')||'<p class="empty">No hay coincidencias. Prueba con menos filtros o busca otro código.</p>'}</section>
  ${pages>1?`<nav class="pager" aria-label="Páginas">${page>1?link({...r,page:page-1},'← Anterior','btn small'):'<span></span>'}<span>${page} de ${pages}</span>${page<pages?link({...r,page:page+1},'Siguiente →','btn small'):''}</nav>`:''}`;
@@ -189,10 +199,11 @@ function sources(){
  <details class="panel"><summary>Qué cuentan las cifras</summary><p>Las tarjetas agrupan registros de distinta naturaleza. El cierre describe el alcance de la ficha. Los punteros de coordinación y el archivo se consultan por separado. Una fecha vencida o una prioridad P0 requieren revisar el contexto antes de concluir que existe incumplimiento.</p><p>Los objetivos y las sublíneas sirven para orientarte. Las decisiones se registran en cada origen. El acceso a GitHub, Trello y a los archivos depende de tu sesión en esos servicios.</p></details>`
 }
 function mapView(r){
- return trail([['Ámbitos',home],['Mapa']])+`<div class="heading"><div><h1>Mapa de relaciones</h1><p>Abre una línea para ver sus actividades y tareas. Arrastra para desplazarte.</p></div>${link({...r,view:r.line?'linea':'tareas'},'Ver selección en lista','btn')}</div>${filterTags(r)}<div class="panel"><label><input type="checkbox" id="show-dependencies" checked> Mostrar dependencias</label><div id="graph"></div></div>`
+ return trail([['Ámbitos',home],['Mapa']])+`<div class="heading"><div><h1>Mapa de mis ámbitos</h1><p>Abre un ámbito y después una línea. Usa + y − para ajustar la vista.</p></div>${link({...r,view:r.line?'linea':'tareas'},'Ver selección en lista','btn')}</div>${filterTags(r)}<div class="panel">${r.line?'<label><input type="checkbox" id="show-dependencies" checked> Mostrar dependencias</label>':''}<div id="graph"></div></div>`
 }
 function page(r){
  if(r.view==='general')return Object.keys(keep(r)).length||r.scope||r.area||r.activity||r.subline?listing({...r,view:'tareas'}):landing();
+ if(r.view==='jornada')return day();
  if(r.view==='recorrido')return explore(r);
  if(['tarea','tarjeta'].includes(r.view))return detail(r);
  if(['linea','tareas'].includes(r.view))return listing(r);
@@ -206,8 +217,8 @@ const saved=new Map();
 function render(){
  const r=parseRoute(location.hash,data),target=el('contenido');
  target.innerHTML=page(r);
- document.title=(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.0 · Datos '+data.release;
+ document.title=target.querySelector('.hero')?'Mi memoria de trabajo':(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
+ el('version').textContent='Memoria de trabajo · 2.1 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');

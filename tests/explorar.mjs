@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {graphLayout} from '../graph.mjs';
 import {init,page} from '../app.mjs';
 import {parseRoute,allItems,routeURL,selectItems} from '../model.mjs';
 const d=JSON.parse(fs.readFileSync(new URL('../snapshot.json',import.meta.url),'utf8'));
@@ -13,10 +14,28 @@ const render=url=>{
 const links=(html,cl='')=>[...html.matchAll(/<a class="([^"]*)" href="([^"]+)"/g)].filter(m=>!cl||m[1]===cl).map(m=>m[2].replaceAll('&amp;','&'));
 const follow=(url,re)=>{const next=links(render(url)).find(u=>re.test(u));assert.ok(next,url+' → '+re);return next};
 const home='#/general',top=render(home);
-assert.equal(links(top).length,11);
+assert.equal(links(top).length,9);
+assert.doesNotMatch(top,/DIMAO|prioridades abiertas|metric=p0|area=gestion-ambiental/);
+const daily=render(follow(home,/jornada/));
+assert.equal(links(daily,'openScope').length,6);
+for(const dest of links(daily).filter(x=>x.includes('origin=jornada'))){
+ const r=parseRoute(dest,d),ts=selectItems(d,r);
+ assert.ok(r.scope&&ts.length&&ts.every(t=>t.scope===r.scope));
+ assert.equal(links(render(dest),'back')[0],'#/jornada');
+ assert.equal(links(render(dest),'row').length,Math.min(ts.length,12));
+}
+const globalMap=graphLayout(d,{view:'mapa'});
+assert.equal(globalMap.nodes.length,7);
+assert.ok(globalMap.nodes.every(n=>['root','scope'].includes(n.kind)));
+const workMap=graphLayout(d,{view:'mapa',scope:'laboral'});
+assert.deepEqual(workMap.nodes.filter(n=>n.kind==='line').map(n=>n.id),['gestion-ambiental','congreso']);
+assert.match(render(workMap.nodes.find(n=>n.id==='gestion-ambiental').href),/Gestión Hídrica/);
 assert.equal(links(top).filter(x=>/scope=\w+$/.test(x)).length,6);
 const rows=url=>links(render(url),'row').map(x=>parseRoute(x,d).task);
-assert.equal(rows(follow(home,/metric=p0/)).length,8);
+const job=follow(home,/scope=laboral$/),ga=follow(job,/area=gestion-ambiental$/);
+assert.equal(rows(follow(ga,/metric=p0/)).length,8);
+assert.equal(rows(follow('#/jornada',/metric=p0/)).length,8);
+assert.match(render('#/tareas?metric=p0'),/Gestión Ambiental/);
 assert.equal(rows('#/tareas?q=GH-MRV-02&universe=all')[0],'GA-T-2026-0076');
 assert.equal(rows('#/tareas?q=CERI&universe=all')[0],'GA-T-2026-0116');
 assert.ok(!render('#/tareas?q=%3Cscript%3E').includes('<script>'));
