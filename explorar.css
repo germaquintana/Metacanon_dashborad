@@ -28,6 +28,7 @@ svg{flex:none;vertical-align:middle}
 main{padding:28px 0 38px;min-height:calc(100vh - 162px)}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#e4f1eb;border-radius:22px;padding:clamp(26px,2.6vw,36px) clamp(24px,3.2vw,48px);border:1px solid #d6e7df}
 .hero:after{content:"";inset:0 0 0 auto;width:67%;position:absolute;z-index:-1;background:linear-gradient(90deg,#e4f1eb,transparent 32%),url(valle.svg) right bottom/cover no-repeat}
+.hero .byline{display:block;margin-bottom:5px;font-size:clamp(17px,1.7vw,21px);font-weight:560;color:#2d685c;letter-spacing:-.015em}
 .hero h1{font-size:clamp(32px,3.55vw,46px);line-height:1.15;font-weight:680;color:#123e37}
 .over{font-size:12px;line-height:1.4;color:#2d685c;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin:0 0 10px}
 .hero p{font-size:16px;color:#355a51;margin-top:6px}

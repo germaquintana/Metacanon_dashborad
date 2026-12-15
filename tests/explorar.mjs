@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {graphLayout} from '../graph.mjs';
+import {graphLayout,owner} from '../graph.mjs';
 import {init,page} from '../app.mjs';
 import {parseRoute,allItems,routeURL,selectItems} from '../model.mjs';
 const d=JSON.parse(fs.readFileSync(new URL('../snapshot.json',import.meta.url),'utf8'));
@@ -26,6 +26,10 @@ for(const dest of links(daily).filter(x=>x.includes('origin=jornada'))){
 }
 const globalMap=graphLayout(d,{view:'mapa'});
 assert.equal(globalMap.nodes.length,7);
+assert.ok(top.replace(/<[^>]+>/g,'').includes('Memoria de trabajo de '+owner));
+assert.equal(globalMap.nodes.find(n=>n.kind==='root').label,owner);
+assert.equal(globalMap.nodes.filter(n=>n.label===owner).length,1);
+assert.ok(!original.includes(owner));
 assert.ok(globalMap.nodes.every(n=>['root','scope'].includes(n.kind)));
 const workMap=graphLayout(d,{view:'mapa',scope:'laboral'});
 assert.deepEqual(workMap.nodes.filter(n=>n.kind==='line').map(n=>n.id),['gestion-ambiental','congreso']);

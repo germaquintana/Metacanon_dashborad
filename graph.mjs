@@ -2,6 +2,7 @@ import {environmentalArea as GA} from './structure.mjs?v=1.4.0';
 import {routeURL, matches, statuses} from './model.mjs?v=2';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const wrap=(s,n=30)=>{const words=s.split(/\s+/),out=[''];for(const w of words){if((out.at(-1)+' '+w).length>n)out.push(w);else out[out.length-1]+=(out.at(-1)?' ':'')+w;}return out;};
+export const owner='Germain Quintana';
 export const scopeOrder=['laboral','personal','investigacion','formacion','politico','transversal'];
 export function graphLayout(data,r,narrow=false) {
  const nodes=[],edges=[];
@@ -25,7 +26,6 @@ export function graphLayout(data,r,narrow=false) {
    return {nodes,edges,width:narrow?500:950,height:Math.max(500,y),level:'Línea · actividades y tareas',title:line.title};
  }
  const scopes=data.scopes.filter(s=>!r.scope||s.id===r.scope);
- const owner='Mi memoria de trabajo';
  const root=node('root',owner,narrow?20:400,0,'root',routeURL({view:'mapa'}),'Metacanon personal',narrow?440:330);
  const list=s=>[...(s.id==='laboral'?[GA]:[]),...data.lines.filter(l=>l.scope===s.id&&l.set!=='dimao')];
  if(!r.scope){

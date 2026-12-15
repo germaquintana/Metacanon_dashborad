@@ -2,7 +2,7 @@ import {relevance,statuses,modes,allItems,selectItems,parseRoute,routeURL,invent
 import {environmentalArea as GA,environmentalSublines as subs,findSubline} from './structure.mjs?v=1.4.0';
 import {scopeGoals,lineGoals,activityGoals,taskGoal} from './goals.mjs?v=1.4.0';
 import {makeWorkBrief,guideContext} from './guide.mjs?v=2.0.1';
-import {mountGraph,scopeOrder as order} from './graph.mjs?v=2.1';
+import {mountGraph,owner,scopeOrder as order} from './graph.mjs?v=2.1.1';
 
 const el=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -36,8 +36,7 @@ const scope=id=>data.scopes.find(x=>x.id===id),line=id=>data.lines.find(x=>x.id=
 const status=t=>`<span class="tag ${t.archived?'archive':esc(t.status)}">${t.archived?'Archivo':esc(statuses[t.status]||'Sin verificar')}</span>`;
 const nothing=msg=>`<div class="empty"><h2>${esc(msg)}</h2>${link(home,'Volver a los ámbitos','btn')}</div>`;
 function landing(){
- return `<section class="hero"><div><div class="over">Metacanon personal</div>
- <h1>Mi memoria de trabajo</h1><p>Seis ámbitos para organizar mis proyectos y compromisos.</p>
+ return `<section class="hero"><div><h1><span class="byline">Memoria de trabajo de </span>${esc(owner)}</h1><p>Seis ámbitos para organizar mis proyectos y compromisos.</p>
  <div class="actions">${link('#/jornada','Empezar mi jornada '+icon('right'),'btn primary')}${link('#/mapa',icon('transversal',17)+' Ver mapa','plain')}</div></div></section>
  <div class="heading"><div><h2>Mis ámbitos</h2><p>Elige dónde trabajar o busca una tarea por su nombre o código.</p></div>${link(tasks,'Ver toda la cartera '+icon('right'),'plain')}</div>
  <div class="scopes">${order.map(id=>{
@@ -217,8 +216,8 @@ const saved=new Map();
 function render(){
  const r=parseRoute(location.hash,data),target=el('contenido');
  target.innerHTML=page(r);
- document.title=target.querySelector('.hero')?'Mi memoria de trabajo':(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.1 · Datos '+data.release;
+ document.title=target.querySelector('.hero')?'Memoria de trabajo de '+owner:(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
+ el('version').textContent='Memoria de trabajo · 2.1.1 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');

@@ -2,7 +2,7 @@
 
 [Abrir el tablero](https://germaquintana.github.io/Metacanon_dashborad/) · [Guía rápida](https://germaquintana.github.io/Metacanon_dashborad/manual.html) · [Fuentes y cortes](https://germaquintana.github.io/Metacanon_dashborad/#/fuentes)
 
-Interfaz 2.1.0 y proyección 1.2.0, servidas por GitHub Pages desde main, en la raíz del mismo repositorio. El sitio es estático. Cada origen conserva autoridad y permisos.
+Interfaz 2.1.1 y proyección 1.2.0, servidas por GitHub Pages desde main, en la raíz del mismo repositorio. El sitio es estático. Cada origen conserva autoridad y permisos.
 
 ## Recorrido
 
@@ -13,6 +13,8 @@ Interfaz 2.1.0 y proyección 1.2.0, servidas por GitHub Pages desde main, en la 
 - Los enlaces anteriores a General, Mapa, Recorrido, líneas y tarjetas se conservan. El mapa y las fechas por origen están al pie. La búsqueda global incluye el archivo y los punteros, separados de la cartera.
 
 ## Datos y acceso
+
+El 15-12-2026 se autorizó identificar únicamente al titular en la portada y la raíz del mapa, sin ampliar los datos de las tareas. [Registro de la actualización](runs/RUN-20261215-DASHBOARD-TITULAR-001.md).
 
 La autorización del 01-12-2026 cubre códigos, títulos, agrupaciones, estados, modalidades, próximas acciones y subtareas resumidas con vínculos Trello acreditados. No publicar originales, nombres, contactos, direcciones, datos individuales de participación ni credenciales. La vista integrada solo solicita la tarjeta a Trello al abrir el lector.
 
