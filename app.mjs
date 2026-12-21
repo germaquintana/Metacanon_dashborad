@@ -104,6 +104,7 @@ function explore(r){
   let choices=data.lines.filter(x=>x.scope===sc.id&&x.set!=='dimao').map(x=>[x.title,{line:x.id}]);
   if(sc.id==='laboral')choices.unshift([GA.title,{area:GA.id}]);
   body=choices.map(([name,p])=>levelCard({...r,...p},name,selectItems(data,{...r,...p}),'',sc.id==='transversal'?'punteros':'registros')).join('');
+  if(sc.id==='laboral')body+=link('#/equipos',`<span class="number">${icon('folder')}</span><span><b>Equipos y mapa de actores</b><small>Personas, instituciones y áreas de relación</small></span>${icon('plus',17)}`,'level');
  }else if(area){
   body=[false,true].map(b=>`<h2 class="group">${b?'Gestiones transversales':'Áreas temáticas'}</h2>`+subs.filter(a=>a.transversal===b).map(a=>levelCard({...r,subline:a.id},a.title,ts.filter(t=>t.subline===a.id),a.id,'expedientes')).join('')).join('');
  }else{
@@ -200,9 +201,20 @@ function sources(){
 function mapView(r){
  return trail([['Ámbitos',home],['Mapa']])+`<div class="heading"><div><h1>Mapa de mis ámbitos</h1><p>Abre un ámbito y después una línea. Usa + y − para ajustar la vista.</p></div>${link({...r,view:r.line?'linea':'tareas'},'Ver selección en lista','btn')}</div>${filterTags(r)}<div class="panel">${r.line?'<label><input type="checkbox" id="show-dependencies" checked> Mostrar dependencias</label>':''}<div id="graph"></div></div>`
 }
+function equipos(){
+ const u='https://drive.google.com/file/d/1tkO4gQkZwEcJoL_Wz30V5VzJKGc0MJzw/preview';
+ const sheet='https://docs.google.com/spreadsheets/d/1tkO4gQkZwEcJoL_Wz30V5VzJKGc0MJzw/edit';
+ return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Equipos']])+ `<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Equipos y mapa de actores</h1><p>Explora personas, funciones e instituciones con las que trabajamos.</p></div></div>
+ <section class="panel"><h2>Cómo explorar</h2><p>En el directorio puedes identificar la dirección o institución, la unidad, la función y el área de relación. Los datos señalados como pendientes requieren revisión.</p>
+ <p>La vista corresponde a una copia de la base del 21 de diciembre de 2026. Las actualizaciones de la base original no se reflejan automáticamente.</p>
+ <p><a class="btn primary" href="${sheet}" target="_blank" rel="noopener noreferrer">Abrir y filtrar el directorio privado</a></p>
+ <iframe title="Directorio privado de equipos" src="${u}" loading="lazy" style="width:100%;height:720px;border:1px solid #d5e4df;border-radius:12px"></iframe>
+ <p>Si la vista no carga, abre el directorio con el botón e inicia sesión en la cuenta con acceso.</p></section>`;
+}
 function page(r){
  if(r.view==='general')return Object.keys(keep(r)).length||r.scope||r.area||r.activity||r.subline?listing({...r,view:'tareas'}):landing();
  if(r.view==='jornada')return day();
+ if(r.view==='equipos')return equipos();
  if(r.view==='recorrido')return explore(r);
  if(['tarea','tarjeta'].includes(r.view))return detail(r);
  if(['linea','tareas'].includes(r.view))return listing(r);
@@ -217,7 +229,7 @@ function render(){
  const r=parseRoute(location.hash,data),target=el('contenido');
  target.innerHTML=page(r);
  document.title=target.querySelector('.hero')?'Memoria de trabajo de '+owner:(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.1.1 · Datos '+data.release;
+ el('version').textContent='Memoria de trabajo · 2.1.2 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');
