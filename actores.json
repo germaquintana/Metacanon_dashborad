@@ -1,0 +1,1486 @@
+{
+  "fecha": "2026-12-21",
+  "nota": "Las conexiones representan agrupaciones registradas, no intensidad de relación.",
+  "personas": [
+    {
+      "id": "PER-001",
+      "nombre": "Germain Quintana Caldera",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Gestión Ambiental",
+      "funcion": "Encargado de Gestión Ambiental",
+      "area_relacion": "Gestión ambiental municipal",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-002",
+      "nombre": "Francisco Moscoso",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Dirección",
+      "funcion": "Director DIMAO",
+      "area_relacion": "Dirección y decisiones",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-003",
+      "nombre": "Mauricio Riadi",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Espacios Públicos",
+      "funcion": "Encargado de Espacios Públicos",
+      "area_relacion": "Aseo, ornato y operaciones",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-004",
+      "nombre": "Dominique Vergara",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Secretaría",
+      "funcion": "Secretaría DIMAO",
+      "area_relacion": "Documentación y coordinación",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-005",
+      "nombre": "José Manuel Epulef",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Administración",
+      "funcion": "Administrativo",
+      "area_relacion": "Gestión administrativa",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-006",
+      "nombre": "Alejandro Martínez",
+      "tipo": "Municipal",
+      "institucion": "DIMAO / OOGRD",
+      "unidad": "OOGRD",
+      "funcion": "Jefe OOGRD y director subrogante DIMAO",
+      "area_relacion": "Dirección, riesgos y coordinación",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-007",
+      "nombre": "Benjamín Rodríguez",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Gestión Ambiental",
+      "funcion": "Apoyo y coordinación ambiental",
+      "area_relacion": "Informes y proyectos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-008",
+      "nombre": "Cristian Massu",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Aseo",
+      "funcion": "Encargado de Aseo",
+      "area_relacion": "Residuos y operativos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-009",
+      "nombre": "Rodolfo Godoy",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Aseo",
+      "funcion": "Gestión de Aseo",
+      "area_relacion": "Derechos de aseo y transparencias",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-010",
+      "nombre": "Héctor Jiménez",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Transparencia / Aseo",
+      "funcion": "Control documental y transparencias",
+      "area_relacion": "Solicitudes de información",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-011",
+      "nombre": "Patricia Castañeda",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Ornato",
+      "funcion": "Jefatura de Ornato",
+      "area_relacion": "Planificación y ornato",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-012",
+      "nombre": "Juan Soto",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Áreas Verdes",
+      "funcion": "Coordinación territorial",
+      "area_relacion": "Riego y operación territorial",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-013",
+      "nombre": "Francisca Sepúlveda",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Arbolado",
+      "funcion": "Gestión de arbolado",
+      "area_relacion": "Arbolado",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-014",
+      "nombre": "Yamil Lama",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "RSD",
+      "funcion": "Gestión de residuos sólidos domiciliarios",
+      "area_relacion": "RSD",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-015",
+      "nombre": "Luis Rodríguez",
+      "tipo": "Municipal",
+      "institucion": "Operaciones y GRD",
+      "unidad": "Operaciones",
+      "funcion": "Coordinación operativa",
+      "area_relacion": "Retiros y transporte",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-016",
+      "nombre": "Alejandra de la Barra",
+      "tipo": "Municipal",
+      "institucion": "SECPLA",
+      "unidad": "Dirección",
+      "funcion": "Directora SECPLA",
+      "area_relacion": "Planificación y proyectos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-017",
+      "nombre": "Carolina Velásquez",
+      "tipo": "Municipal",
+      "institucion": "Administración Municipal",
+      "unidad": "Administración",
+      "funcion": "Administradora municipal",
+      "area_relacion": "Coordinación interdirecciones",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-018",
+      "nombre": "María René Noguera",
+      "tipo": "Municipal",
+      "institucion": "SECPLA",
+      "unidad": "",
+      "funcion": "Coordinación institucional",
+      "area_relacion": "Seguimiento de solicitudes",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-019",
+      "nombre": "Felipe Carvajal",
+      "tipo": "Municipal",
+      "institucion": "Comunicaciones",
+      "unidad": "Dirección",
+      "funcion": "Director de Comunicaciones",
+      "area_relacion": "Difusión institucional",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-020",
+      "nombre": "Cristóbal Reyes Mancilla",
+      "tipo": "Municipal",
+      "institucion": "Comunicaciones",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de difusión",
+      "area_relacion": "Ruta del Aceite",
+      "estado": "Identidad según correo"
+    },
+    {
+      "id": "PER-021",
+      "nombre": "Javier Insunza",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "Dirección",
+      "funcion": "Director DAEM",
+      "area_relacion": "Educación ambiental",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-022",
+      "nombre": "Verónica Morán",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Ferias, reciclaje y compostaje",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-023",
+      "nombre": "Thania Medina",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Actividades ambientales",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-024",
+      "nombre": "Daniela Gómez Álvarez",
+      "tipo": "Municipal",
+      "institucion": "Administración Municipal",
+      "unidad": "OIRS",
+      "funcion": "Contraparte OIRS",
+      "area_relacion": "Derivación de solicitudes",
+      "estado": "Identidad según correo"
+    },
+    {
+      "id": "PER-025",
+      "nombre": "Claudia Vallejos",
+      "tipo": "Municipal",
+      "institucion": "Comunicaciones",
+      "unidad": "",
+      "funcion": "Coordinación de difusión",
+      "area_relacion": "Ruta del Aceite",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-026",
+      "nombre": "Fiona Chávez",
+      "tipo": "Municipal",
+      "institucion": "SECPLA",
+      "unidad": "",
+      "funcion": "Coordinación técnica",
+      "area_relacion": "Diagnóstico territorial y calor",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-027",
+      "nombre": "Luis Esteban Guiñez",
+      "tipo": "Municipal",
+      "institucion": "Administración Municipal",
+      "unidad": "",
+      "funcion": "Coordinación técnica",
+      "area_relacion": "Exposición laboral al calor",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-028",
+      "nombre": "Roberto Cortez Silva",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "Escuela Marcela Paz",
+      "funcion": "Director Escuela Marcela Paz",
+      "area_relacion": "Coordinación ambiental escolar",
+      "estado": "Función según firma"
+    },
+    {
+      "id": "PER-029",
+      "nombre": "Valeria Muñoz",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "",
+      "funcion": "Coordinación de retiros",
+      "area_relacion": "Bienes y residuos",
+      "estado": "Por confirmar"
+    },
+    {
+      "id": "PER-030",
+      "nombre": "Claudio Fuentealba",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "",
+      "funcion": "Contraparte operativa",
+      "area_relacion": "Campanas y retiros",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-031",
+      "nombre": "Marcelo Mínguez",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "",
+      "funcion": "Coordinación operativa",
+      "area_relacion": "Kits y reciclaje",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-032",
+      "nombre": "Catalina Aedo",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Declaraciones de residuos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-033",
+      "nombre": "Francia Soto",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Entregas de kits",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-034",
+      "nombre": "Gaby",
+      "tipo": "Externa",
+      "institucion": "Australoils",
+      "unidad": "",
+      "funcion": "Coordinación operativa",
+      "area_relacion": "Ruta del Aceite",
+      "estado": "Por confirmar"
+    },
+    {
+      "id": "PER-035",
+      "nombre": "Cristian Halyburton",
+      "tipo": "Externa",
+      "institucion": "Paniwe",
+      "unidad": "",
+      "funcion": "Contraparte operativa",
+      "area_relacion": "Residuos electrónicos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-036",
+      "nombre": "César Castro",
+      "tipo": "Externa",
+      "institucion": "Paniwe",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Retiro de electrónicos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-037",
+      "nombre": "Stefania Budini",
+      "tipo": "Externa",
+      "institucion": "Paniwe",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Retiro de electrónicos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-038",
+      "nombre": "Adela Guerrero",
+      "tipo": "Externa",
+      "institucion": "Paniwe",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Retiro de electrónicos",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-039",
+      "nombre": "Ángel Rosales",
+      "tipo": "Externa",
+      "institucion": "Asociación MSUR",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "NFU",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-040",
+      "nombre": "Eliana Tapia",
+      "tipo": "Externa",
+      "institucion": "Med Recicla",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Campanas y retiros",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-041",
+      "nombre": "Antonio Flores",
+      "tipo": "Externa",
+      "institucion": "Neuvol",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "NFU",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-042",
+      "nombre": "Hernán Sepúlveda",
+      "tipo": "Externa",
+      "institucion": "Ministerio de Energía",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Gestión energética municipal",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-043",
+      "nombre": "Monserrat García",
+      "tipo": "Externa",
+      "institucion": "Ministerio de Energía",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Coordinación energética",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-044",
+      "nombre": "Valentina Espinoza",
+      "tipo": "Externa",
+      "institucion": "Ministerio del Medio Ambiente",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Acción climática y agua",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-045",
+      "nombre": "Paola Cofré",
+      "tipo": "Externa",
+      "institucion": "Ministerio del Medio Ambiente",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Destino de NFU",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-046",
+      "nombre": "Patricio Reyes",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Innovación",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-047",
+      "nombre": "Bruno Castelli",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Proyectos de innovación",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-048",
+      "nombre": "Alberto Pizarro",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Calor extremo",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-049",
+      "nombre": "Carlos Urra",
+      "tipo": "Externa",
+      "institucion": "Aguas Andinas",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Coordinación técnica",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-050",
+      "nombre": "Benjamín Astete",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Gestión Ambiental",
+      "funcion": "Apoyo Gestión Ambiental",
+      "area_relacion": "Ruta del Aceite y terreno",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-051",
+      "nombre": "Lorena Estivales Arratia",
+      "tipo": "Municipal",
+      "institucion": "DIDECO",
+      "unidad": "Dirección",
+      "funcion": "Directora de Desarrollo Comunitario",
+      "area_relacion": "Desarrollo comunitario",
+      "estado": "Fuente pública"
+    },
+    {
+      "id": "PER-052",
+      "nombre": "Marcela González",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "",
+      "funcion": "Contraparte",
+      "area_relacion": "Innovación y reciclaje",
+      "estado": "Registrado"
+    },
+    {
+      "id": "PER-053",
+      "nombre": "Fares Manuel Jadue Leiva",
+      "tipo": "Municipal",
+      "institucion": "Alcaldía",
+      "unidad": "Alcaldía",
+      "funcion": "Alcalde",
+      "area_relacion": "Dirección municipal",
+      "estado": "Fuente pública"
+    },
+    {
+      "id": "PER-054",
+      "nombre": "Gonzalo Lizana Cofré",
+      "tipo": "Municipal",
+      "institucion": "DAF",
+      "unidad": "Dirección",
+      "funcion": "Director de Administración y Finanzas",
+      "area_relacion": "Presupuesto y finanzas",
+      "estado": "Fuente pública"
+    },
+    {
+      "id": "PER-055",
+      "nombre": "Alfredo Parra Silva",
+      "tipo": "Municipal",
+      "institucion": "DOM",
+      "unidad": "Dirección",
+      "funcion": "Director de Obras Municipales",
+      "area_relacion": "Obras y urbanismo",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-056",
+      "nombre": "Catherine Soto Gajardo",
+      "tipo": "Municipal",
+      "institucion": "Asesoría Jurídica",
+      "unidad": "Dirección",
+      "funcion": "Directora de Asesoría Jurídica",
+      "area_relacion": "Asesoría jurídica",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-057",
+      "nombre": "Hernán Gacitúa",
+      "tipo": "Municipal",
+      "institucion": "Tránsito y Transporte Público",
+      "unidad": "Dirección",
+      "funcion": "Director de Tránsito y Transporte Público",
+      "area_relacion": "Movilidad y tránsito",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-058",
+      "nombre": "Jean Pierre Chiffelle",
+      "tipo": "Municipal",
+      "institucion": "Control",
+      "unidad": "Dirección",
+      "funcion": "Director de Control",
+      "area_relacion": "Control municipal",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-059",
+      "nombre": "Elda Fazzi González",
+      "tipo": "Municipal",
+      "institucion": "Seguridad Humana",
+      "unidad": "Dirección",
+      "funcion": "Directora de Seguridad Pública",
+      "area_relacion": "Seguridad municipal",
+      "estado": "Fuente pública"
+    },
+    {
+      "id": "PER-060",
+      "nombre": "Norma Elizabeth Foster Moya",
+      "tipo": "Municipal",
+      "institucion": "Secretaría Municipal",
+      "unidad": "Secretaría",
+      "funcion": "Secretaria Municipal",
+      "area_relacion": "Fe pública y documentación",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-061",
+      "nombre": "Jaime Zúñiga",
+      "tipo": "Municipal",
+      "institucion": "Abastecimiento y Gestión de Compras Públicas",
+      "unidad": "Dirección",
+      "funcion": "Director de Abastecimiento",
+      "area_relacion": "Compras públicas",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-062",
+      "nombre": "Patricio Troncoso",
+      "tipo": "Municipal",
+      "institucion": "Salud",
+      "unidad": "Departamento",
+      "funcion": "Jefe Departamento de Salud",
+      "area_relacion": "Salud municipal",
+      "estado": "Confirmar vigencia"
+    },
+    {
+      "id": "PER-063",
+      "nombre": "Elizabeth Núñez Agüero",
+      "tipo": "Municipal",
+      "institucion": "Centro de Gobierno",
+      "unidad": "Gabinete",
+      "funcion": "Coordinación institucional",
+      "area_relacion": "Alcaldía y coordinación",
+      "estado": "Fuente pública"
+    },
+    {
+      "id": "PER-064",
+      "nombre": "Rolando Zúñiga Illanes",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Control Ambiental",
+      "funcion": "Jefe Departamento de Control Ambiental",
+      "area_relacion": "Fiscalización ambiental",
+      "estado": "Función según firma"
+    },
+    {
+      "id": "PER-065",
+      "nombre": "Claudio Roco Mamani",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Control Ambiental",
+      "funcion": "Apoyo de Control Ambiental",
+      "area_relacion": "PAC y control ambiental",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-066",
+      "nombre": "Esteban Farías",
+      "tipo": "Municipal",
+      "institucion": "Comunicaciones",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de difusión",
+      "area_relacion": "Ruta del Aceite",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-067",
+      "nombre": "Víctor Martín Ulloa",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Ferias escolares",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-068",
+      "nombre": "Johana Rodríguez",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "Por confirmar",
+      "funcion": "Gestión de información educativa",
+      "area_relacion": "Listado de establecimientos",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-069",
+      "nombre": "Nicole Fernández",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Tramitación de comisión de servicio",
+      "area_relacion": "Capacitación y permisos",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-070",
+      "nombre": "Constanza Cofré Paz",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación presupuestaria",
+      "area_relacion": "Presupuesto 2027",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-071",
+      "nombre": "Grace Arcos Maturana",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación logística",
+      "area_relacion": "Operativos municipales",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-072",
+      "nombre": "Víctor Elgueda Farías",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Seguimiento de información",
+      "area_relacion": "Censo arbóreo",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-073",
+      "nombre": "Javiera Robles Recabarren",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación temática",
+      "area_relacion": "Campañas de calor y género",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-074",
+      "nombre": "Bryan Javier Albornoz Salgado",
+      "tipo": "Municipal",
+      "institucion": "Salud",
+      "unidad": "Por confirmar",
+      "funcion": "Entrega de antecedentes",
+      "area_relacion": "Consumos energéticos DESAL",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-075",
+      "nombre": "Fernanda Bozanovic Cornejo",
+      "tipo": "Municipal",
+      "institucion": "DIMAO",
+      "unidad": "Áreas Verdes",
+      "funcion": "Coordinación de áreas verdes",
+      "area_relacion": "Plantaciones y memoriales",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-076",
+      "nombre": "Gabriel Núñez Parada",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación con establecimiento",
+      "area_relacion": "Instalación de reciclaje",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-077",
+      "nombre": "Francisca Galdámez Caris",
+      "tipo": "Municipal",
+      "institucion": "Abastecimiento y Gestión de Compras Públicas",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación PAC",
+      "area_relacion": "Plan de compras",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-078",
+      "nombre": "Hugo Fernández Laurel",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de inventario",
+      "area_relacion": "Retiro de mobiliario",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-079",
+      "nombre": "Fernando Ayala Zapata",
+      "tipo": "Municipal",
+      "institucion": "DAEM",
+      "unidad": "Por confirmar",
+      "funcion": "Entrega de antecedentes",
+      "area_relacion": "Instalaciones energéticas",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-080",
+      "nombre": "Fabiola Pinochet Retamal",
+      "tipo": "Municipal",
+      "institucion": "Salud",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de antecedentes",
+      "area_relacion": "Sustancias peligrosas en CESFAM",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-081",
+      "nombre": "Hernán Aravena",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Entrega de información territorial",
+      "area_relacion": "Geolocalización OIRS",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-082",
+      "nombre": "Hernán González",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Seguimiento de plan de acción",
+      "area_relacion": "Coordinación municipal",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-083",
+      "nombre": "Marcia Barrera",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de antecedentes",
+      "area_relacion": "Reciclaje de aceite",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-084",
+      "nombre": "Teresa Vallespín López",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Establecimiento educacional",
+      "funcion": "Contraparte de visita",
+      "area_relacion": "Contenedores de reciclaje",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-085",
+      "nombre": "Gonzalo Beltrán Salazar",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Establecimiento educacional",
+      "funcion": "Contraparte de visita",
+      "area_relacion": "Contenedores de reciclaje",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-086",
+      "nombre": "Solange Seguel",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Registro de actividades económicas",
+      "area_relacion": "Consulta empresas textiles",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-087",
+      "nombre": "Elisa Sánchez Alfaro",
+      "tipo": "Municipal",
+      "institucion": "Atención al Contribuyente",
+      "unidad": "Por confirmar",
+      "funcion": "Derivación de consultas",
+      "area_relacion": "Patentes y cobros",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-088",
+      "nombre": "Héctor Zavala",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de retiro",
+      "area_relacion": "Bienes dados de baja",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-089",
+      "nombre": "Marta Cavieres Camu",
+      "tipo": "Municipal",
+      "institucion": "SECPLA",
+      "unidad": "Por confirmar",
+      "funcion": "Seguimiento PLADECO",
+      "area_relacion": "Iniciativas comunales",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-090",
+      "nombre": "Miguel Zúñiga Zúñiga",
+      "tipo": "Municipal",
+      "institucion": "Asesoría Jurídica",
+      "unidad": "Oficina de Transparencia",
+      "funcion": "Gestión de transparencia",
+      "area_relacion": "Solicitudes de información",
+      "estado": "Función según firma"
+    },
+    {
+      "id": "PER-091",
+      "nombre": "Oriana Carvallo Avendaño",
+      "tipo": "Municipal",
+      "institucion": "Gestión de Personas",
+      "unidad": "Bienestar",
+      "funcion": "Asistente social",
+      "area_relacion": "Nombramientos y bienestar",
+      "estado": "Función según firma"
+    },
+    {
+      "id": "PER-092",
+      "nombre": "Salvador Delgadillo Bascuñán",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de retiro",
+      "area_relacion": "Bienes dados de baja",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-093",
+      "nombre": "Myriam Norambuena Álvarez",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Apoyo operativo",
+      "area_relacion": "Retiro de bienes",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-094",
+      "nombre": "Paola Flores Cabrera",
+      "tipo": "Municipal",
+      "institucion": "SECPLA",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación institucional",
+      "area_relacion": "Solicitudes de planificación",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-095",
+      "nombre": "Vanessa Aguad Manríquez",
+      "tipo": "Municipal",
+      "institucion": "Gestión de Personas",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de capacitación",
+      "area_relacion": "Capacitación institucional",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-096",
+      "nombre": "Paulina Aravena Cruz",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación institucional",
+      "area_relacion": "Congreso Barrial",
+      "estado": "Adscripción por confirmar"
+    },
+    {
+      "id": "PER-097",
+      "nombre": "Manuel Alejandro Gómez Ramírez",
+      "tipo": "Externa",
+      "institucion": "Ministerio del Medio Ambiente",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte encuesta REP",
+      "area_relacion": "Ley REP",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-098",
+      "nombre": "René Alles",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación administrativa",
+      "area_relacion": "Facturación de carros",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-099",
+      "nombre": "Mónica Valdebenito",
+      "tipo": "Externa",
+      "institucion": "Recifast",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Gestión de residuos",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-100",
+      "nombre": "Carlos Seitz",
+      "tipo": "Externa",
+      "institucion": "Paniwe",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "SINADER",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-101",
+      "nombre": "Viviana González",
+      "tipo": "Externa",
+      "institucion": "Projazz",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Contenedores de reciclaje",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-102",
+      "nombre": "Paula Lillo Cea",
+      "tipo": "Externa",
+      "institucion": "Gobierno de Santiago",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte programa compostaje",
+      "area_relacion": "Nos Compostamos Bien",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-103",
+      "nombre": "Natalia Garay",
+      "tipo": "Externa",
+      "institucion": "Gobierno de Santiago",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte programa compostaje",
+      "area_relacion": "Nos Compostamos Bien",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-104",
+      "nombre": "María Valdés",
+      "tipo": "Externa",
+      "institucion": "Gobierno de Santiago",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Red de Puntos Hídricos",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-105",
+      "nombre": "Fernando Prissing Duarte",
+      "tipo": "Externa",
+      "institucion": "Gobierno de Santiago",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte institucional",
+      "area_relacion": "Providencias GORE",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-106",
+      "nombre": "Carolina Manríquez",
+      "tipo": "Externa",
+      "institucion": "Gobierno de Santiago",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación temática",
+      "area_relacion": "Teletón del Reciclaje",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-107",
+      "nombre": "Nayadeth Reyes Villablanca",
+      "tipo": "Externa",
+      "institucion": "Ministerio de Energía",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Catastro de electromovilidad",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-108",
+      "nombre": "Marcela Ibarra",
+      "tipo": "Externa",
+      "institucion": "RUBTEC",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Economía circular",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-109",
+      "nombre": "Edson Adolfo Vergara Rojas",
+      "tipo": "Externa",
+      "institucion": "Clínica Dávila",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Huella de carbono y plantación",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-110",
+      "nombre": "Hugo Oliva Becerra",
+      "tipo": "Externa",
+      "institucion": "SMU",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de retiro",
+      "area_relacion": "Carros de supermercado",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-111",
+      "nombre": "Isabel Cabrera",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Feria escolar ambiental",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-112",
+      "nombre": "Manuel Nova Lamperti",
+      "tipo": "Externa",
+      "institucion": "KDM Tratamiento",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Disposición de residuos",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-113",
+      "nombre": "Pablo Gatica",
+      "tipo": "Externa",
+      "institucion": "Cementerio General",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Retiro de basura",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-114",
+      "nombre": "Víctor Manuel Grandón Cerda",
+      "tipo": "Externa",
+      "institucion": "SII",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Avalúos",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-115",
+      "nombre": "Paulina Farías",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Coordinación Ley del Lobby",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-116",
+      "nombre": "Cristóbal Meriño",
+      "tipo": "Externa",
+      "institucion": "Santa Marta",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "NFU",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-117",
+      "nombre": "Elizabeth Castillo Bustamante",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Feria integral",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-118",
+      "nombre": "Cinthy Miskulini Araya",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Feria integral",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-119",
+      "nombre": "Valeska Vera",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Feria integral",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-120",
+      "nombre": "Kippy Csengery",
+      "tipo": "Externa",
+      "institucion": "Emeres",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Comité técnico de residuos",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-121",
+      "nombre": "Alex Gutiérrez Carvajal",
+      "tipo": "Externa",
+      "institucion": "Ciudad Limpia",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Mitigación de calor extremo",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-122",
+      "nombre": "Paula Carrasco Molina",
+      "tipo": "Externa",
+      "institucion": "FAO",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Sistemas alimentarios",
+      "estado": "Relación documentada"
+    },
+    {
+      "id": "PER-123",
+      "nombre": "Kemeny Meneses",
+      "tipo": "Municipal",
+      "institucion": "Secretaría Municipal",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación documental",
+      "area_relacion": "OIRS y documentación",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-124",
+      "nombre": "Débora Durán",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación OIRS",
+      "area_relacion": "Solicitudes OIRS",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-125",
+      "nombre": "Verónica Rodríguez Melgosa",
+      "tipo": "Externa",
+      "institucion": "Ministerio del Medio Ambiente",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "SINADER",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-126",
+      "nombre": "Javier",
+      "tipo": "Externa",
+      "institucion": "GIRO Recicla",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "SINADER",
+      "estado": "Nombre incompleto"
+    },
+    {
+      "id": "PER-127",
+      "nombre": "María Sánchez Romero",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de retiro",
+      "area_relacion": "Bienes en desuso",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-128",
+      "nombre": "Guillermo Tapia Díaz",
+      "tipo": "Municipal",
+      "institucion": "Operaciones y GRD",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de proyectos",
+      "area_relacion": "Veredas",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-129",
+      "nombre": "Exequiel Valdés Toro",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de punto verde",
+      "area_relacion": "Reciclaje",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-130",
+      "nombre": "Aldo Tapia Troncoso",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de difusión",
+      "area_relacion": "Ruta del Aceite",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-131",
+      "nombre": "Galvarino Iván Melo Sepúlveda",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación institucional",
+      "area_relacion": "Alerta Mapocho",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-132",
+      "nombre": "Valentina González Catalán",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación temática",
+      "area_relacion": "Calor extremo",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-133",
+      "nombre": "Isabel Patricia Romero Trafilaf",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación administrativa",
+      "area_relacion": "Asistencia",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-134",
+      "nombre": "Doris Arévalo Macías",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de antecedentes",
+      "area_relacion": "Bajas y asbesto",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-135",
+      "nombre": "Claudia Barriga",
+      "tipo": "Municipal",
+      "institucion": "Operaciones y GRD",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación documental",
+      "area_relacion": "Bitácora de operaciones",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-136",
+      "nombre": "Loreto Solís-Rosas Villagra",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación técnica",
+      "area_relacion": "Consumo de agua",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-137",
+      "nombre": "Álvaro Porzio Sandoval",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación presupuestaria",
+      "area_relacion": "Presupuesto 2027",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-138",
+      "nombre": "Tomás Eduardo Alfaro Martín",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de iniciativas",
+      "area_relacion": "PLADECO",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-139",
+      "nombre": "Bastián",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Censo arbóreo",
+      "estado": "Nombre incompleto"
+    },
+    {
+      "id": "PER-140",
+      "nombre": "Andrés",
+      "tipo": "Externa",
+      "institucion": "Innova Recoleta",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Censo arbóreo",
+      "estado": "Nombre incompleto"
+    },
+    {
+      "id": "PER-141",
+      "nombre": "Bastián Hidalgo Aranda",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de información",
+      "area_relacion": "Censo arbóreo",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-142",
+      "nombre": "Hanny Jeria Bravo",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación educativa",
+      "area_relacion": "Reconocimiento ambiental",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-143",
+      "nombre": "Richard Odgers Rubio",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de reciclaje",
+      "area_relacion": "Edificios municipales",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-144",
+      "nombre": "Oscar Rojas Torres",
+      "tipo": "Municipal",
+      "institucion": "Salud",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de antecedentes",
+      "area_relacion": "Consumos energéticos",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-145",
+      "nombre": "Gustavo Loyola Pedreros",
+      "tipo": "Municipal",
+      "institucion": "Salud",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de antecedentes",
+      "area_relacion": "Consumos energéticos",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-146",
+      "nombre": "María Alejandra Benavides",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de visita",
+      "area_relacion": "Feria científica",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-147",
+      "nombre": "Karina Maturana Aguilar",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Coordinación de capacitación",
+      "area_relacion": "Seminario electromovilidad",
+      "estado": "Mencionado en envío"
+    },
+    {
+      "id": "PER-148",
+      "nombre": "Juan Véliz",
+      "tipo": "Municipal",
+      "institucion": "Por confirmar",
+      "unidad": "Por confirmar",
+      "funcion": "Contraparte",
+      "area_relacion": "Fiscalización municipal",
+      "estado": "Mencionado en envío"
+    }
+  ]
+}
