@@ -201,15 +201,37 @@ function sources(){
 function mapView(r){
  return trail([['Ámbitos',home],['Mapa']])+`<div class="heading"><div><h1>Mapa de mis ámbitos</h1><p>Abre un ámbito y después una línea. Usa + y − para ajustar la vista.</p></div>${link({...r,view:r.line?'linea':'tareas'},'Ver selección en lista','btn')}</div>${filterTags(r)}<div class="panel">${r.line?'<label><input type="checkbox" id="show-dependencies" checked> Mostrar dependencias</label>':''}<div id="graph"></div></div>`
 }
+let actoresDatos=null,actoresGrupo='',actoresBusqueda='',actoresPagina=0,actorId='';
+const acNormal=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function equipos(){
- const u='https://drive.google.com/file/d/1tkO4gQkZwEcJoL_Wz30V5VzJKGc0MJzw/preview';
- const sheet='https://docs.google.com/spreadsheets/d/1tkO4gQkZwEcJoL_Wz30V5VzJKGc0MJzw/edit';
- return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Equipos']])+ `<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Equipos y mapa de actores</h1><p>Explora personas, funciones e instituciones con las que trabajamos.</p></div></div>
- <section class="panel"><h2>Cómo explorar</h2><p>En el directorio puedes identificar la dirección o institución, la unidad, la función y el área de relación. Los datos señalados como pendientes requieren revisión.</p>
- <p>La vista corresponde a una copia de la base del 21 de diciembre de 2026. Las actualizaciones de la base original no se reflejan automáticamente.</p>
- <p><a class="btn primary" href="${sheet}" target="_blank" rel="noopener noreferrer">Abrir y filtrar el directorio privado</a></p>
- <iframe title="Directorio privado de equipos" src="${u}" loading="lazy" style="width:100%;height:720px;border:1px solid #d5e4df;border-radius:12px"></iframe>
- <p>Si la vista no carga, abre el directorio con el botón e inicia sesión en la cuenta con acceso.</p></section>`;
+ return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Equipos']])+`<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Mapa de actores</h1><p>Explora personas e instituciones relacionadas con el trabajo ambiental.</p></div></div>
+ <section class="panel"><p>Selecciona una institución y luego una persona. La cercanía visual agrupa por institución y no mide frecuencia, jerarquía ni intensidad de la relación.</p>
+ <div id="actores"><p>Cargando mapa…</p></div>
+ <p><small>Base de trabajo con corte al 21 de diciembre de 2026. Las funciones y adscripciones que indican revisión deben confirmarse. Las actualizaciones de la planilla no son automáticas.</small></p></section>`;
+}
+function montarActores(){
+ const host=el('actores');if(!host)return;
+ if(!actoresDatos){fetch('./actores.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{actoresDatos=x.personas;montarActores()}).catch(()=>{if(el('actores'))el('actores').innerHTML='<p>No fue posible cargar la base de actores.</p>'});return}
+ let arr=actoresDatos.filter(p=>!actoresBusqueda||acNormal([p.nombre,p.institucion,p.unidad,p.funcion,p.area_relacion].join(' ')).includes(acNormal(actoresBusqueda)));
+ const grupos=[...new Set(actoresDatos.map(p=>p.institucion||'Por confirmar'))].sort((a,b)=>a.localeCompare(b,'es'));
+ if(actoresGrupo)arr=arr.filter(p=>(p.institucion||'Por confirmar')===actoresGrupo);
+ let totalPages=Math.max(1,Math.ceil(arr.length/24));actoresPagina=Math.min(actoresPagina,totalPages-1);
+ let shown=arr.slice(actoresPagina*24,(actoresPagina+1)*24), selected=arr.find(p=>p.id===actorId);
+ const nodes=shown.map((p,i)=>{let ring=i<8?1:i<24?2:3, n=ring===1?8:16, pos=ring===1?i:i-8, angle=2*Math.PI*pos/n-Math.PI/2, x=430+Math.cos(angle)*(ring===1?140:280),y=330+Math.sin(angle)*(ring===1?105:230);
+ return `<g class="actor-node" role="button" tabindex="0" data-actor="${esc(p.id)}" aria-label="Ver ${esc(p.nombre)}"><circle cx="${x}" cy="${y}" r="14" fill="${p.id===actorId?'#dc8b34':'#4b8b79'}"/><text x="${x}" y="${y+28}" text-anchor="middle" font-size="12" fill="#173d39">${esc(p.nombre.split(' ').slice(0,2).join(' '))}</text></g>`}).join('');
+ const links=shown.map((p,i)=>{let ring=i<8?1:2,n=ring===1?8:16,pos=ring===1?i:i-8,angle=2*Math.PI*pos/n-Math.PI/2,x=430+Math.cos(angle)*(ring===1?140:280),y=330+Math.sin(angle)*(ring===1?105:230);return `<line x1="430" y1="330" x2="${x}" y2="${y}" stroke="#c9ddd5" stroke-width="1.5"/>`}).join('');
+ host.innerHTML=`<div class="chips"><label>Institución <select id="actor-grupo"><option value="">Todas las instituciones</option>${grupos.map(g=>`<option value="${esc(g)}" ${actoresGrupo===g?'selected':''}>${esc(g)}</option>`).join('')}</select></label> <label>Buscar <input id="actor-buscar" type="search" value="${esc(actoresBusqueda)}" placeholder="Nombre, función o tema"></label> <button class="btn" id="actor-limpiar">Limpiar</button></div>
+ <p>${arr.length} personas encontradas · vista ${actoresPagina+1} de ${totalPages}</p>
+ <svg viewBox="0 0 860 660" role="img" aria-label="Mapa de actores por institución" style="width:100%;max-height:660px;background:#f4f9f6;border-radius:14px">${links}<circle cx="430" cy="330" r="48" fill="#174e45"/><text x="430" y="326" text-anchor="middle" fill="white" font-size="13">${esc(actoresGrupo||'Gestión')}</text><text x="430" y="344" text-anchor="middle" fill="white" font-size="12">${actoresGrupo?'Institución':'Ambiental'}</text>${nodes}</svg>
+ <div class="chips"><button class="btn" id="actor-prev" ${actoresPagina===0?'disabled':''}>Anterior</button><button class="btn" id="actor-next" ${actoresPagina>=totalPages-1?'disabled':''}>Siguientes personas</button></div>
+ <div class="panel" aria-live="polite">${selected?`<h2>${esc(selected.nombre)}</h2><p><b>Institución</b> · ${esc(selected.institucion||'Por confirmar')}<br><b>Unidad</b> · ${esc(selected.unidad||'Por confirmar')}<br><b>Función</b> · ${esc(selected.funcion||'Por confirmar')}<br><b>Área de relación</b> · ${esc(selected.area_relacion||'Por confirmar')}<br><b>Estado</b> · ${esc(selected.estado||'Por revisar')}</p>`:'<h2>Selecciona una persona</h2><p>Su ficha aparecerá aquí. También puedes buscar por área o filtrar por institución.</p>'}</div>`;
+ el('actor-grupo').onchange=e=>{actoresGrupo=e.target.value;actoresPagina=0;actorId='';montarActores()};
+ el('actor-buscar').onchange=e=>{actoresBusqueda=e.target.value.trim();actoresPagina=0;actorId='';montarActores()};
+ el('actor-buscar').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();actoresBusqueda=e.target.value.trim();actoresPagina=0;actorId='';montarActores()}};
+ el('actor-limpiar').onclick=()=>{actoresGrupo='';actoresBusqueda='';actoresPagina=0;actorId='';montarActores()};
+ el('actor-prev').onclick=()=>{actoresPagina--;actorId='';montarActores()};
+ el('actor-next').onclick=()=>{actoresPagina++;actorId='';montarActores()};
+ host.querySelectorAll('[data-actor]').forEach(n=>{let f=()=>{actorId=n.dataset.actor;montarActores()};n.addEventListener('click',f);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
 }
 function page(r){
  if(r.view==='general')return Object.keys(keep(r)).length||r.scope||r.area||r.activity||r.subline?listing({...r,view:'tareas'}):landing();
@@ -228,8 +250,9 @@ const saved=new Map();
 function render(){
  const r=parseRoute(location.hash,data),target=el('contenido');
  target.innerHTML=page(r);
+ if(r.view==='equipos')montarActores();
  document.title=target.querySelector('.hero')?'Memoria de trabajo de '+owner:(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.1.2 · Datos '+data.release;
+ el('version').textContent='Memoria de trabajo · 2.1.3 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');
