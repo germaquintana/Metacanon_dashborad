@@ -60,3 +60,7 @@ Con permisos de lectura en el origen, recupera el índice y el árbol Git recurs
 ## Asistencia · acceso privado
 
 La sección Asistencia del ámbito laboral ofrece búsquedas genéricas en Drive y Gmail. Los registros y documentos permanecen en sus servicios de origen y dependen de la sesión y los permisos del visitante. El tablero no almacena marcas ni fuentes individuales y las búsquedas no constituyen sincronización automática.
+
+## Mapa de actores · 22-12-2026
+
+La sección Equipos contiene un mapa navegable con foco, búsqueda, ficha, zoom y desplazamiento. Utiliza la proyección de 148 personas existente con corte 21-12-2026, sin sincronización automática. Las aristas agrupan por institución y unidad registrada; no prueban jerarquía ni relación interpersonal. La nueva versión de la planilla interna no se ha incorporado. [Alcance y pruebas](runs/RUN-20261222-DASHBOARD-MAPA-ACTORES-002.md).
