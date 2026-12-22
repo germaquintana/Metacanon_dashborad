@@ -206,8 +206,31 @@ function mapView(r){
 function equipos(){
  return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Equipos']])+`<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Mapa de actores</h1><p>Explora personas, unidades e instituciones relacionadas con el trabajo ambiental.</p></div></div><section class="panel"><div id="actores"><p>Cargando mapa…</p></div><p><small>Base con corte al 21 de diciembre de 2026. Las funciones y adscripciones que indican revisión deben confirmarse. Las actualizaciones de la planilla no son automáticas.</small></p></section>`;
 }
+// Proyección mínima autorizada por el titular; no contiene horarios ni documentos.
+const marcasAsistencia=["X","✓","✓","X","—","—","✓","—","✓","✓","X","—","—","✓","X","✓","X","✓","—","—","✓","—","—","—","—","—","—","—","—","—","—"];
 function asistencia(){
- return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Asistencia']])+`<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Asistencia</h1><p>Consulta los registros y sus respaldos en la cuenta autorizada.</p></div></div><div class="chips"><a class="btn primary" href="https://drive.google.com/drive/u/0/search?q=Registro%20de%20asistencia" target="_blank" rel="noopener noreferrer">Buscar registro en Drive</a><a class="btn" href="https://mail.google.com/mail/u/0/#search/from%3Aenviomarcaciones%40mg.bionicvision.cl" target="_blank" rel="noopener noreferrer">Consultar avisos del reloj</a></div><p>Selecciona la cuenta de Google con acceso a los antecedentes. La información privada se conserva en Drive y Gmail.</p>`;
+ const nombres=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+ const cajas=Array(35).fill(null);marcasAsistencia.forEach((marca,i)=>{cajas[i+1]={dia:i+1,marca}});
+ const etiquetas={'✓':'dos marcas informadas','X':'antecedentes por revisar','—':'sin clasificación o por transcurrir'};
+ const semanas=Array.from({length:5},(_,semana)=>'<tr>'+cajas.slice(semana*7,semana*7+7).map(c=>c?`<td><div class="ac-dia ${c.marca==='✓'?'ac-ok':c.marca==='X'?'ac-revision':'ac-neutral'}" aria-label="${c.dia} de diciembre: ${etiquetas[c.marca]}"><span class="ac-numero">${c.dia}</span><strong class="ac-marca" aria-hidden="true">${c.marca}</strong></div></td>`:'<td></td>').join('')+'</tr>').join('');
+ return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Asistencia']])+`
+ <style>
+ .ac-panel{background:#fff;border:1px solid #d9e8e1;border-radius:18px;padding:clamp(14px,3vw,26px);margin:18px 0 24px;box-shadow:0 8px 28px #173d390d}
+ .ac-encabezado{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px}
+ .ac-encabezado h2{margin:0;color:#173d39}.ac-encabezado small{color:#58716b}
+ .ac-table{width:100%;border-collapse:separate;border-spacing:5px;table-layout:fixed}.ac-table th{font-size:.82rem;color:#526c64;padding:6px 0;text-align:center}
+ .ac-table td{padding:0;vertical-align:top}.ac-dia{min-height:72px;border-radius:10px;padding:8px;display:flex;flex-direction:column;justify-content:space-between}
+ .ac-numero{font-size:.9rem;font-weight:700}.ac-marca{font-size:1.45rem;align-self:center;line-height:1}.ac-ok{background:#e6f5e9;color:#246e41}.ac-revision{background:#fdebe8;color:#a13a30}.ac-neutral{background:#f2f5f3;color:#788b83}
+ .ac-leyenda{display:flex;flex-wrap:wrap;gap:8px 20px;margin:16px 0 10px;color:#3e5c52;font-size:.92rem}.ac-leyenda strong{font-size:1.1rem}
+ .ac-nota{font-size:.88rem;color:#58716b;line-height:1.5}.ac-accesos{margin-top:20px}
+ @media(max-width:560px){.ac-panel{padding:12px 7px}.ac-table{border-spacing:3px}.ac-dia{min-height:54px;padding:5px}.ac-table th{font-size:.64rem}.ac-marca{font-size:1.15rem}}
+ </style>
+ <div class="heading"><div><div class="over">Laboral e institucional</div><h1>Asistencia</h1><p>Una vista mensual para revisar tus marcaciones y antecedentes.</p></div></div>
+ <section class="ac-panel" aria-labelledby="ac-titulo"><div class="ac-encabezado"><h2 id="ac-titulo">Diciembre 2026</h2><small>Corte del registro: 22 de diciembre de 2026, 15:00 · hora de Santiago</small></div>
+ <table class="ac-table" aria-label="Calendario de asistencia, diciembre de 2026"><thead><tr>${nombres.map(n=>`<th scope="col">${n.slice(0,3)}</th>`).join('')}</tr></thead><tbody>${semanas}</tbody></table>
+ <div class="ac-leyenda"><span><strong>✓</strong> Entrada y salida informadas</span><span><strong>X</strong> Antecedentes por revisar</span><span><strong>—</strong> Sin clasificar o por transcurrir</span></div>
+ <p class="ac-nota">✓ identifica dos avisos del reloj; no verifica puntualidad ni aprobación oficial. X indica información incompleta y no acredita una falta. La vista es un corte manual y no se actualiza automáticamente.</p></section>
+ <div class="chips ac-accesos"><a class="btn primary" href="https://drive.google.com/drive/u/0/search?q=Registro%20de%20asistencia" target="_blank" rel="noopener noreferrer">Buscar registro en Drive</a><a class="btn" href="https://mail.google.com/mail/u/0/#search/from%3Aenviomarcaciones%40mg.bionicvision.cl" target="_blank" rel="noopener noreferrer">Consultar avisos del reloj</a></div><p class="ac-nota">Los horarios y documentos permanecen en Drive y Gmail, sujetos a sus permisos.</p>`;
 }
 function page(r){
  if(r.view==='general')return Object.keys(keep(r)).length||r.scope||r.area||r.activity||r.subline?listing({...r,view:'tareas'}):landing();
@@ -229,7 +252,7 @@ function render(){
  target.innerHTML=page(r);
  if(r.view==='equipos')mountActorMap(el('actores')); 
  document.title=target.querySelector('.hero')?'Memoria de trabajo de '+owner:(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.1.5 · Datos '+data.release;
+ el('version').textContent='Memoria de trabajo · 2.1.6 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');

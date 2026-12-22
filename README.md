@@ -64,3 +64,8 @@ La sección Asistencia del ámbito laboral ofrece búsquedas genéricas en Drive
 ## Mapa de actores · 22-12-2026
 
 La sección Equipos contiene un mapa navegable con foco, búsqueda, ficha, zoom y desplazamiento. Utiliza la proyección de 148 personas existente con corte 21-12-2026, sin sincronización automática. Las aristas agrupan por institución y unidad registrada; no prueban jerarquía ni relación interpersonal. La nueva versión de la planilla interna no se ha incorporado. [Alcance y pruebas](runs/RUN-20261222-DASHBOARD-MAPA-ACTORES-002.md).
+
+
+## Calendario de asistencia · diciembre de 2026
+
+Por autorización expresa del titular, la sección pública de asistencia incorpora exclusivamente el estado diario ✓/X/— del corte de diciembre, sin horas de marcación, documentos ni enlaces a fuentes privadas. ✓ significa dos avisos de reloj; X indica antecedentes por revisar, no una falta acreditada. La proyección es manual y no sincroniza Gmail ni Drive.
