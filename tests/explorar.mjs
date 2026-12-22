@@ -37,6 +37,11 @@ assert.match(render(workMap.nodes.find(n=>n.id==='gestion-ambiental').href),/Ges
 assert.equal(links(top).filter(x=>/scope=\w+$/.test(x)).length,6);
 const rows=url=>links(render(url),'row').map(x=>parseRoute(x,d).task);
 const job=follow(home,/scope=laboral$/),ga=follow(job,/area=gestion-ambiental$/);
+const asistencia=render(follow(job,/^#\/asistencia$/));
+assert.match(asistencia,/<h1>Asistencia<\/h1>/);
+assert.match(asistencia,/drive\.google\.com\/drive\/u\/0\/search/);
+assert.match(asistencia,/mail\.google\.com\/mail\/u\/0\/#search/);
+assert.doesNotMatch(asistencia,/1E2HlcNpAW_jpksqxaU3WD0hi4YAfeKIQlU4-juaAL5Q|09:08|22\/12\/2026/);
 assert.equal(rows(follow(ga,/metric=p0/)).length,8);
 assert.equal(rows(follow('#/jornada',/metric=p0/)).length,8);
 assert.match(render('#/tareas?metric=p0'),/Gestión Ambiental/);

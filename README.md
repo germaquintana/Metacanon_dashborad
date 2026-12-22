@@ -55,3 +55,8 @@ Con permisos de lectura en el origen, recupera el índice y el árbol Git recurs
 [Pruebas de la actualización del 14 de diciembre](runs/RUN-20261214-DASHBOARD-CARTERA-001.md).
 
 [Auditoría y pruebas de navegación](runs/RUN-20261214-DASHBOARD-NAVEGACION-002.md)
+
+
+## Asistencia · acceso privado
+
+La sección Asistencia del ámbito laboral ofrece búsquedas genéricas en Drive y Gmail. Los registros y documentos permanecen en sus servicios de origen y dependen de la sesión y los permisos del visitante. El tablero no almacena marcas ni fuentes individuales y las búsquedas no constituyen sincronización automática.

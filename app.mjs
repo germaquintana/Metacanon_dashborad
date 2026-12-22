@@ -105,6 +105,7 @@ function explore(r){
   if(sc.id==='laboral')choices.unshift([GA.title,{area:GA.id}]);
   body=choices.map(([name,p])=>levelCard({...r,...p},name,selectItems(data,{...r,...p}),'',sc.id==='transversal'?'punteros':'registros')).join('');
   if(sc.id==='laboral')body+=link('#/equipos',`<span class="number">${icon('folder')}</span><span><b>Equipos y mapa de actores</b><small>Personas, instituciones y áreas de relación</small></span>${icon('plus',17)}`,'level');
+  if(sc.id==='laboral')body+=link('#/asistencia',`<span class="number">${icon('folder')}</span><span><b>Asistencia</b><small>Registro y documentación privada</small></span>${icon('plus',17)}`,'level');
  }else if(area){
   body=[false,true].map(b=>`<h2 class="group">${b?'Gestiones transversales':'Áreas temáticas'}</h2>`+subs.filter(a=>a.transversal===b).map(a=>levelCard({...r,subline:a.id},a.title,ts.filter(t=>t.subline===a.id),a.id,'expedientes')).join('')).join('');
  }else{
@@ -233,10 +234,14 @@ function montarActores(){
  el('actor-next').onclick=()=>{actoresPagina++;actorId='';montarActores()};
  host.querySelectorAll('[data-actor]').forEach(n=>{let f=()=>{actorId=n.dataset.actor;montarActores()};n.addEventListener('click',f);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
 }
+function asistencia(){
+ return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Asistencia']])+`<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Asistencia</h1><p>Consulta los registros y sus respaldos en la cuenta autorizada.</p></div></div><div class="chips"><a class="btn primary" href="https://drive.google.com/drive/u/0/search?q=Registro%20de%20asistencia" target="_blank" rel="noopener noreferrer">Buscar registro en Drive</a><a class="btn" href="https://mail.google.com/mail/u/0/#search/from%3Aenviomarcaciones%40mg.bionicvision.cl" target="_blank" rel="noopener noreferrer">Consultar avisos del reloj</a></div><p>Selecciona la cuenta de Google con acceso a los antecedentes. La información privada se conserva en Drive y Gmail.</p>`;
+}
 function page(r){
  if(r.view==='general')return Object.keys(keep(r)).length||r.scope||r.area||r.activity||r.subline?listing({...r,view:'tareas'}):landing();
  if(r.view==='jornada')return day();
  if(r.view==='equipos')return equipos();
+ if(r.view==='asistencia')return asistencia();
  if(r.view==='recorrido')return explore(r);
  if(['tarea','tarjeta'].includes(r.view))return detail(r);
  if(['linea','tareas'].includes(r.view))return listing(r);
@@ -252,7 +257,7 @@ function render(){
  target.innerHTML=page(r);
  if(r.view==='equipos')montarActores();
  document.title=target.querySelector('.hero')?'Memoria de trabajo de '+owner:(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.1.3 · Datos '+data.release;
+ el('version').textContent='Memoria de trabajo · 2.1.4 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');
