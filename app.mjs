@@ -1,3 +1,4 @@
+import {mountOrgChart} from './organigrama.mjs?v=1';
 import {mountActorMap} from './actors.mjs?v=1';
 import {relevance,statuses,modes,allItems,selectItems,parseRoute,routeURL,inventory} from './model.mjs?v=2';
 import {environmentalArea as GA,environmentalSublines as subs,findSubline} from './structure.mjs?v=1.4.0';
@@ -204,7 +205,7 @@ function mapView(r){
  return trail([['Ámbitos',home],['Mapa']])+`<div class="heading"><div><h1>Mapa de mis ámbitos</h1><p>Abre un ámbito y después una línea. Usa + y − para ajustar la vista.</p></div>${link({...r,view:r.line?'linea':'tareas'},'Ver selección en lista','btn')}</div>${filterTags(r)}<div class="panel">${r.line?'<label><input type="checkbox" id="show-dependencies" checked> Mostrar dependencias</label>':''}<div id="graph"></div></div>`
 }
 function equipos(){
- return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Equipos']])+`<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Mapa de actores</h1><p>Explora personas, unidades e instituciones relacionadas con el trabajo ambiental.</p></div></div><section class="panel"><div id="actores"><p>Cargando mapa…</p></div><p><small>Base con corte al 21 de diciembre de 2026. Las funciones y adscripciones que indican revisión deben confirmarse. Las actualizaciones de la planilla no son automáticas.</small></p></section>`;
+ return trail([['Ámbitos',home],['Laboral e institucional',{view:'recorrido',scope:'laboral'}],['Equipos']])+`<div class="heading"><div><div class="over">Laboral e institucional</div><h1>Mapa de actores</h1><p>Explora personas, unidades e instituciones relacionadas con el trabajo ambiental.</p></div></div><section class="panel"><div id="organigrama"></div></section><section class="panel"><h2>Mapa de personas y equipos</h2><div id="actores"><p>Cargando mapa…</p></div><p><small>Base con corte al 21 de diciembre de 2026. Las funciones y adscripciones que indican revisión deben confirmarse. Las actualizaciones de la planilla no son automáticas.</small></p></section>`;
 }
 // Proyección mínima autorizada por el titular; no contiene horarios ni documentos.
 const marcasAsistencia=["X","✓","✓","X","—","—","✓","—","✓","✓","X","—","—","✓","X","✓","X","✓","—","—","✓","—","—","—","—","—","—","—","—","—","—"];
@@ -250,9 +251,9 @@ const saved=new Map();
 function render(){
  const r=parseRoute(location.hash,data),target=el('contenido');
  target.innerHTML=page(r);
- if(r.view==='equipos')mountActorMap(el('actores')); 
+ if(r.view==='equipos'){mountOrgChart(el('organigrama'));mountActorMap(el('actores'));} 
  document.title=target.querySelector('.hero')?'Memoria de trabajo de '+owner:(target.querySelector('h1')?.textContent||'Panorama')+' · Memoria de trabajo';
- el('version').textContent='Memoria de trabajo · 2.1.6 · Datos '+data.release;
+ el('version').textContent='Memoria de trabajo · 2.1.7 · Datos '+data.release;
  el('query').value=r.q||'';
  for(const id of ['home','tasks'])el(id).removeAttribute('aria-current');
  el(['linea','tareas','tarea','tarjeta'].includes(r.view)?'tasks':'home').setAttribute('aria-current','page');

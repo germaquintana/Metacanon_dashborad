@@ -69,3 +69,7 @@ La sección Equipos contiene un mapa navegable con foco, búsqueda, ficha, zoom 
 ## Calendario de asistencia · diciembre de 2026
 
 Por autorización expresa del titular, la sección pública de asistencia incorpora exclusivamente el estado diario ✓/X/— del corte de diciembre, sin horas de marcación, documentos ni enlaces a fuentes privadas. ✓ significa dos avisos de reloj; X indica antecedentes por revisar, no una falta acreditada. La proyección es manual y no sincroniza Gmail ni Drive.
+
+## Organigrama municipal y DIMAO · 23-12-2026
+
+La sección Equipos agrega una navegación por unidades basada en los artículos 8 y 9 del Acuerdo Municipal N.º 120 de 28-05-2024. Incluye las unidades del nivel municipal, una primera capa de sus dependencias y detalle de DIMAO. Es una referencia histórica; no se ha verificado su vigencia ni modificaciones posteriores. La vista funcional de Gestión de Espacios Públicos existente en Drive se mantiene separada y no se convierte en jerarquía formal ni se transfiere al dashboard. Los actores siguen la proyección publicada del 21-12-2026; no se asignan titulares ni nuevas dependencias personales.

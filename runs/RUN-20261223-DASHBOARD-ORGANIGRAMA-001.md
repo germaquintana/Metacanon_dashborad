@@ -1,0 +1,5 @@
+# Organigrama municipal y DIMAO · 23-12-2026
+
+Se agrega navegación por 82 unidades organizacionales seleccionadas del Acuerdo Municipal 120, artículos 8 y 9, 28-05-2024: 17 unidades del primer nivel, departamentos de la mayoría de las direcciones y detalle de DIMAO. Fuente pública: https://www.recoletatransparente.cl/archivos_2022/marco_normativo/ACUERDO%20120..pdf. No se ha verificado vigencia o modificaciones posteriores; no se representa como estructura vigente. Las unidades sin detalle desplegado no se asumen sin dependencias. El mapa conceptual y matriz funcional en Drive no se usan para inferir jerarquía formal; no se publica información nueva de esas fuentes internas. No cambia actores.json ni adscripciones de personas.
+
+Base: da9903172bb24598f5374460de9f12fba6d80ab6. QA local: `node --check` de módulos, tests/check.mjs, tests/guide.mjs, tests/explorar.mjs, tests/quality.mjs; validación de IDs, padres, 17 unidades del primer nivel y cinco departamentos de DIMAO. Verificación visual y despliegue: pendientes. No se afirma actualización automática.
